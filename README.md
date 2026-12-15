@@ -39,6 +39,13 @@ Python ≥ 3.11, standard library only: nothing to install.
 | `chemistry-seminars` | Chemistry seminars | `ics`: the Google Calendar embedded on the department page |
 | `economics-seminars` | Economics workshops | `ics`: the Google Calendar embedded on the department page |
 | `bauer-finance-seminars` | Bauer Finance seminars (speaker + college only) | `page` / `bauer_finance` |
+| `biology-seminars`, `eas-seminars` | Biology & Biochemistry; Earth & Atmospheric Sciences | `page` / `seminar_table` (configurable `columns`) |
+| `bme-`, `me-`, `ise-`, `materials-`, `ece-seminars`, `cee-beyer-lecture` | Cullen department sites (same Drupal layout) | `page` / `cullen_dept` |
+| `ist-seminars` | Information Science Technology | `ece_speakers` (same layout as the ECE Speaker Series) |
+| `bauer-marketing-seminars` | Bauer Marketing Research Seminars | `bauer_disc` (same layout as DISC) |
+| `eti-seminars` | Energy Transition Institute "Energy in Action" | `page` / `dated_text` |
+| `honors-lyceum` | Honors College Lyceum Lecture Series | `page` / `dated_text` |
+| `hdcs-foresight` | HDCS Professional Certificate in Foresight sessions | `page` / `foresight` |
 | `manual` | Anything without a feed | `manual_events.toml` |
 
 Notes from the source survey (Dec 2026):
@@ -62,6 +69,14 @@ Adding a page: if it embeds a Google Calendar, use `type = "ics"` with the calen
 `.../ical/<id>/public/basic.ics` URL. Otherwise add a `parse_*` function to
 `aggregator/sources/pages.py` (helpers for dates/times are in `_util.py`), and set
 `default_time` / `location` from the page's "Fridays 2–3 PM in …" line.
+
+Covered without a separate source: the College of Education calendar (`uh.edu/education/calendar-coe/`)
+embeds the UH calendar (category `COE - College of Education`). Not read: `uh.edu/education/about/comm-events/`
+(news/social links, no event listing), `uhcode.red` (CodeRED hackathon; no upcoming date posted),
+and CougarCS (excluded at the maintainers' request).
+
+Several pages say "(no upcoming seminar)" between terms; those sources set `allow_empty = true`
+so they don't trigger health alerts.
 
 ## Classification
 

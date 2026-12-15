@@ -30,14 +30,14 @@ AI = _rx(
     r"large language models?", r"language models?", r"generative", r"foundation models?",
     r"diffusion models?", r"denoising diffusion", r"transformers?", r"reinforcement learning", r"computer vision",
     r"natural language processing", r"vision[- ]language", r"chat ?gpt", r"copilot", r"chatbots?",
-    r"agentic", r"prompt(?:ing| engineering)", r"data science", r"data mining", r"robot(?:s|ics)?",
+    r"agentic", r"prompt(?:ing| engineering)", r"algorithmic", r"augmented intelligence", r"data science", r"data mining", r"robot(?:s|ics)?",
     r"physics[- ]informed", r"neuro[- ]symbolic", r"vibe coding", r"predictive model(?:s|ing)?",
 )
 COMPUTING_CASED = _rx(r"IT", r"MIS", case=True)  # "IT complexity"; ignored for ALL-CAPS titles
 COMPUTING = _rx(
     r"computer science", r"computing", r"computational", r"computers?", r"cyber\w*",
     r"information technolog\w*", r"information systems?",
-    r"information security", r"cryptograph(?:y|ic)", r"algorithms?", r"software", r"programming",
+    r"information security", r"cryptograph(?:y|ic)", r"algorithms?", r"software", r"(?<!RNA )(?<!DNA )(?<!cell )(?<!genetic )(?<!gene )programming",
     r"coding", r"hackathon", r"ICPC", r"quantum comput\w*", r"high[- ]performance computing", r"HPC",
     r"supercomput\w*", r"data cent(?:er|re)s?", r"distributed (?:systems?|algorithms?)",
     r"cloud", r"databases?", r"informatics", r"visuali[sz]ation", r"blockchain", r"compilers?",

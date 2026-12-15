@@ -36,7 +36,7 @@ def _year_hint(page: str, now: datetime | None) -> int:
 
 
 def _is_placeholder(s: str) -> bool:
-    return not s or re.fullmatch(r"(?i)(tba|tbd|reserved|open|no seminar|spring break|thanksgiving.*|holiday.*)", s.strip()) is not None
+    return not s or re.fullmatch(r"(?i)(tba|tbd|n/a|reserved|open|no seminar|spring break|thanksgiving.*|holiday.*)", s.strip()) is not None
 
 
 # --- NSM Computer Science: www.uh.edu/nsm/computer-science/events/seminars/ -------------------
@@ -87,22 +87,122 @@ def parse_physics_colloquium(page: str, cfg: dict, now=None) -> list[Event]:
     return [e for e in out if in_window(e, cfg, now)]
 
 
-# --- Generic date | speaker | title | host table (NSM CNRCS) ------------------------------------
+# --- Generic seminar table: columns configurable (Biology, EAS, CNRCS) ---------------------------
+def _year_for(d_text: str, page: str, now) -> int:
+    """Year for dates like 'Sept. 9': from the page's 'Fall 2026' / 'Spring 2027' heading."""
+    m = re.search(r"(Fall|Spring|Summer)\s+(\d{4})", page)
+    if not m:
+        return (now or datetime.now()).year
+    year = int(m.group(2))
+    mm = re.match(rf"\s*({MONTH_RX})", d_text, re.I)
+    if mm and m.group(1) == "Fall" and re.match(r"(?i)jan|feb|mar|apr|may|jun|jul", mm.group(1)):
+        year += 1
+    return year
+
+
 def parse_seminar_table(page: str, cfg: dict, now=None) -> list[Event]:
+    series = cfg.get("series", "Seminar")
+    columns = cfg.get("columns", ["date", "speaker", "title", "host"])
+    out = []
+    for row in re.findall(r"<tr[^>]*>(.*?)</tr>", page, re.S):
+        raw = re.findall(r"<td[^>]*>(.*?)</td>", row, re.S)
+        if len(raw) < 2:
+            continue
+        c = {name: " / ".join(lines(cell)) for name, cell in zip(columns, raw)}
+        d = parse_date(c.get("date", ""), _year_for(c.get("date", ""), page, now))
+        speaker = c.get("speaker", "")
+        if c.get("affiliation"):
+            speaker = f"{speaker} / {c['affiliation']}"
+        topic = text(raw[columns.index("title")]) if "title" in columns and columns.index("title") < len(raw) else ""
+        if not d or _is_placeholder(speaker) or "no seminar" in " ".join(c.values()).lower():
+            continue
+        name = speaker.split(" / ")[0]
+        title = topic.rstrip(".") if not _is_placeholder(topic) else f"{series}: {name}"
+        desc = f"{series}. Speaker: {speaker.replace(' / ', ', ')}"
+        if c.get("host"):
+            desc += f". Host: {c['host']}"
+        out.append(make_event(cfg, title=title, d=d, default_times=_defaults(cfg), description=desc, key=name))
+    return [e for e in out if in_window(e, cfg, now)]
+
+
+# --- Cullen department sites (BME, ME, ISE, Materials, ECE, CEE): Drupal "views" tables ----------
+def parse_cullen_dept(page: str, cfg: dict, now=None) -> list[Event]:
     series = cfg.get("series", "Seminar")
     out = []
     for row in re.findall(r"<tr[^>]*>(.*?)</tr>", page, re.S):
-        cells = [text(c) for c in re.findall(r"<td[^>]*>(.*?)</td>", row, re.S)]
-        if len(cells) < 2:
+        m = re.search(r"(\d{1,2}/\d{1,2}/\d{4})\s*-\s*(\d{1,2}:\d\d\s*[ap]m)", row, re.I)
+        cell = re.search(r'class="views-field views-field-title[^"]*">(.*?)</td>', row, re.S)
+        if not (m and cell):
             continue
-        d = parse_date(cells[0])
-        speaker = cells[1] if len(cells) > 1 else ""
-        topic = cells[2] if len(cells) > 2 else ""
-        if not d or _is_placeholder(speaker) or "no seminar" in " ".join(cells).lower():
-            continue
+        a = re.search(r'<a href="([^"]+)"[^>]*>(.*?)</a>', cell.group(1), re.S)
+        topic = text(a.group(2)) if a else text(cell.group(1))
+        sp = re.search(r'class="[^"]*views-field-field-[a-z-]*speaker[^"]*">(.*?)</td>', row, re.S)
+        speaker = text(sp.group(1)) if sp else ""
         title = topic if not _is_placeholder(topic) else f"{series}: {speaker}"
-        desc = f"{series}. Speaker: {speaker}" + (f". Host: {cells[3]}" if len(cells) > 3 and cells[3] else "")
-        out.append(make_event(cfg, title=title, d=d, default_times=_defaults(cfg), description=desc, key=speaker))
+        if _is_placeholder(title):
+            continue
+        out.append(make_event(
+            cfg, title=title, d=parse_date(m.group(1)), times=parse_times(m.group(2)),
+            default_times=_defaults(cfg), url=_abs(a.group(1), cfg["url"]) if a else "",
+            description=f"{series}. Speaker: {speaker}" if speaker else series, key=speaker or topic))
+    return [e for e in out if in_window(e, cfg, now)]
+
+
+# --- Dated text: paragraphs or lines starting with a date (ETI, Honors Lyceum) --------------------
+_DATE_START = re.compile(rf"^(?:(?:mon|tues|wednes|thurs|fri|satur|sun)day,?\s*)?({MONTH_RX})\s*\d{{1,2}}(?:st|nd|rd|th)?,?\s*\d{{4}}", re.I)
+
+
+def parse_dated_text(page: str, cfg: dict, now=None) -> list[Event]:
+    series = cfg.get("series", "Seminar")
+    ls = lines(page)
+    if cfg.get("start_marker"):
+        ls = ls[next((i for i, x in enumerate(ls) if cfg["start_marker"] in x), 0):]
+    blocks: list[list[str]] = []
+    for x in ls:
+        if _DATE_START.match(x):
+            blocks.append([x])
+        elif blocks:
+            blocks[-1].append(x)
+    out = []
+    for b in blocks:
+        head = b[0]
+        d = parse_date(head)
+        rest = _DATE_START.sub("", head).strip(" :–-")
+        body = b[1:8]
+        quoted = next((re.sub(r"^[“\"]|[”\"]$", "", x) for x in body if re.match(r"^[“\"]", x)), "")
+        speaker = next((x for x in body if re.search(r"Ph\.?D|^Dr\.|^Prof", x)), "")
+        title = quoted or rest or (f"{series}: {speaker.split(',')[0]}" if speaker else "")
+        if not d or _is_placeholder(title):
+            continue
+        label = next((x for x in body[:1] if x != speaker and not quoted.startswith(x)), "")
+        desc = series + (f" ({label})" if label and label != quoted else "") + (f". Speaker: {speaker}" if speaker else "")
+        out.append(make_event(cfg, title=title, d=d, default_times=_defaults(cfg), description=desc,
+                              key=speaker or title))
+    return [e for e in out if in_window(e, cfg, now)]
+
+
+# --- HDCS Foresight certificate: "Virtual*: October 6 – Nov 3, 2026, Tuesdays 9:00 AM – 12:30 PM" --
+def parse_foresight(page: str, cfg: dict, now=None) -> list[Event]:
+    out = []
+    rng = re.compile(rf"^(Virtual|In-person)\*?:\s*({MONTH_RX})\s*(\d{{1,2}})\s*[–-]\s*(?:({MONTH_RX})\s*)?(\d{{1,2}}),\s*(\d{{4}})(.*)$", re.I)
+    for x in lines(page):
+        m = rng.match(x)
+        if not m:
+            continue
+        mode, m1, d1, m2, d2, yr, tail = m.groups()
+        start = parse_date(f"{m1} {d1}, {yr}")
+        end = parse_date(f"{m2 or m1} {d2}, {yr}")
+        if not (start and end):
+            continue
+        if end < start:
+            start = start.replace(year=start.year - 1)
+        mode = "Virtual" if mode.lower() == "virtual" else "In-person"
+        ev = make_event(cfg, title=f"Professional Certificate in Foresight ({mode})", d=start,
+                        location="Zoom" if mode == "Virtual" else tail.strip(" ,").split(",")[0],
+                        description=f"HDCS foresight certificate seminar, {x.split(':', 1)[1].strip()}",
+                        kind="workshop", key=mode)
+        ev.end = datetime(end.year, end.month, end.day, tzinfo=ev.start.tzinfo)
+        out.append(ev)
     return [e for e in out if in_window(e, cfg, now)]
 
 
@@ -219,6 +319,9 @@ PARSERS = {
     "des_seminar": parse_des_seminar,
     "stats_seminar": parse_stats_seminar,
     "bauer_finance": parse_bauer_finance,
+    "cullen_dept": parse_cullen_dept,
+    "dated_text": parse_dated_text,
+    "foresight": parse_foresight,
 }
 
 

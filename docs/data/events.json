@@ -1,6 +1,6 @@
 {
  "title": "UH Computing & AI Events",
- "generated": "2026-12-15T10:07:25.386796-06:00",
+ "generated": "2026-12-15T10:11:59.368216-06:00",
  "timezone": "America/Chicago",
  "repo_url": "https://github.com/uhaics/uhaics.github.io",
  "site_url": "https://uhaics.github.io/",
@@ -27,7 +27,7 @@
    "first_seen": "2026-12-15T10:07:09.806419-06:00"
   },
   {
-   "uid": "ece:2c8b6e61d8bef29f",
+   "uid": "ece-speaker-series:2c8b6e61d8bef29f",
    "title": "Constrained Conditional Denoising Diffusion for Hyperspectral-Multispectral Fusion",
    "start": "2026-08-28T11:15:00-05:00",
    "url": "https://www.ece.uh.edu/sites/www.ece/files/speakers/2026/fowler_james.pdf",
@@ -71,7 +71,28 @@
    "first_seen": "2026-12-15T10:07:09.806419-06:00"
   },
   {
-   "uid": "ece:3ab12de8006713d3",
+   "uid": "eas-seminars:1ceaad4818d91730",
+   "title": "City Digital Twins",
+   "start": "2026-09-04T11:00:00-05:00",
+   "url": "https://www.uh.edu/nsm/earth-atmospheric/news-events/seminar-schedule/",
+   "source": "eas-seminars",
+   "unit": "NSM - Earth & Atmospheric Sciences",
+   "end": "2026-09-04T12:00:00-05:00",
+   "all_day": false,
+   "location": "SR1 634",
+   "description": "EAS Seminar. Speaker: Dev Niyogi, UT Austin. Host: Youtong Zheng",
+   "tags": [],
+   "kind": "seminar",
+   "topics": [],
+   "relevance": 0.8,
+   "reason": "computing term in title",
+   "sources": [
+    "eas-seminars"
+   ],
+   "first_seen": "2026-12-15T10:11:59.368216-06:00"
+  },
+  {
+   "uid": "ece-speaker-series:3ab12de8006713d3",
    "title": "The Human Signal: How AI and Measurement Science Can Help Us Understand Flourishing",
    "start": "2026-09-11T11:15:00-05:00",
    "url": "https://www.ece.uh.edu/sites/www.ece/files/speakers/2026/khan_ali_0.pdf",
@@ -259,7 +280,30 @@
    "first_seen": "2026-12-15T10:07:09.806419-06:00"
   },
   {
-   "uid": "ece:8daca895ec31e5f5",
+   "uid": "bauer-disc:5377604dcee0e01e",
+   "title": "Psychological Consequences of Algorithmic Suggestions",
+   "start": "2026-10-09T11:00:00-05:00",
+   "url": "https://www.bauer.uh.edu/departments/marketing-entrepreneurship/seminars/index.asp",
+   "source": "bauer-marketing-seminars",
+   "unit": "Bauer - Marketing",
+   "end": "2026-10-09T12:30:00-05:00",
+   "all_day": false,
+   "location": "Melcher Hall 365A",
+   "description": "Bauer Marketing Research Seminar. Speaker: Adrian Ward The University of Texas at Austin\n\nIn the Age of AI, humans decisions are frequently accompanied by algorithmic suggestions. A growing body of research shows that people readily defer to algorithmic suggestions in matters of logic (Shaw and Nave 2026) and prediction (Albright 2026), domains where machines may plausibly know better than humans. But do these suggestions also sway decisions in highly personal domains, where people are ostensibly the authorities on their own preferences? And, if so, might they change not just what people choose, but also what they think and feel? We examine these questions in the context of ''smart replies'' – algorithmically generated responses to interpersonal communications. In a series of experiments, participants respond to a friend's invitation, a message from a potential romantic partner, and a paid work opportunity after being randomly assigned to see different smart replies (e.g., all positive or all negative). We find that smart replies affect choice, even in these highly personal domains for example, participants are 45% more likely to meet up with a friend, and 39% more likely to accept a date from a stranger, when presented with positive versus negative smart replies. Despite these large effects on choice, participants rarely attribute their decisions to the influence of smart replies. Moreover, smart replies also shift thoughts and feelings that are consistent with internal motivations for choice, such as the belief that one will enjoy time with a friend and perceived compatibility with a potential romantic partner. These findings provide the first evidence that humans may adopt algorithmic suggestions as their own preferences, even in highly personal domains.",
+   "tags": [],
+   "kind": "seminar",
+   "topics": [
+    "AI & ML"
+   ],
+   "relevance": 0.95,
+   "reason": "AI term in title",
+   "sources": [
+    "bauer-marketing-seminars"
+   ],
+   "first_seen": "2026-12-15T10:11:59.368216-06:00"
+  },
+  {
+   "uid": "ece-speaker-series:8daca895ec31e5f5",
    "title": "From Wound care to Regeneration: How Sensing, 3D Printing, Robotics, and Process Control are Redefining Healthcare",
    "start": "2026-10-09T11:15:00-05:00",
    "url": "https://www.ece.uh.edu/sites/www.ece/files/speakers/2026/bhansali_shekhar.pdf",
@@ -272,8 +316,8 @@
    "tags": [],
    "kind": "seminar",
    "topics": [
-    "Vision & Robotics",
-    "Health & Bio"
+    "Health & Bio",
+    "Vision & Robotics"
    ],
    "relevance": 0.95,
    "reason": "AI term in title",
@@ -355,7 +399,7 @@
    "first_seen": "2026-12-15T10:07:09.806419-06:00"
   },
   {
-   "uid": "ece:4b827f35e2dffe72",
+   "uid": "ece-speaker-series:4b827f35e2dffe72",
    "title": "Advancing Instruction through Computer Vision and AI",
    "start": "2026-10-16T11:15:00-05:00",
    "url": "https://www.ece.uh.edu/sites/www.ece/files/speakers/2026/acton_scott.pdf",
@@ -404,7 +448,7 @@
    "first_seen": "2026-12-15T10:07:09.806419-06:00"
   },
   {
-   "uid": "ece:1f93bd73777192f4",
+   "uid": "ece-speaker-series:1f93bd73777192f4",
    "title": "Domain Specific Accelerator (DSA) Architectures for Signal Processing, Communications, and Machine Learning",
    "start": "2026-10-21T11:15:00-05:00",
    "url": "https://www.ece.uh.edu/sites/www.ece/files/speakers/2026/gunnam_kiran.pdf",
@@ -451,7 +495,7 @@
    "first_seen": "2026-12-15T10:02:20.729794-06:00"
   },
   {
-   "uid": "ece:901a5209b19f6a04",
+   "uid": "ece-speaker-series:901a5209b19f6a04",
    "title": "Wireless Federated Learning",
    "start": "2026-10-23T11:15:00-05:00",
    "url": "https://www.ece.uh.edu/sites/www.ece/files/speakers/2026/poor_h_vincent.pdf",
@@ -472,6 +516,29 @@
     "ece-speaker-series"
    ],
    "first_seen": "2026-12-15T09:57:59.802796-06:00"
+  },
+  {
+   "uid": "me-seminars:7b3b2f61ee79c135",
+   "title": "Clinical Digital Twin: Computational Approaches Towards Personalized Healthcare",
+   "start": "2026-10-29T14:30:00-05:00",
+   "url": "https://www.me.uh.edu/research/seminars/202610/clinical-digital-twin-computational-approaches-towards-personalized",
+   "source": "me-seminars",
+   "unit": "Cullen - ME",
+   "end": "2026-10-29T15:30:00-05:00",
+   "all_day": false,
+   "location": "",
+   "description": "Mechanical Engineering Seminar. Speaker: Pratik Nag",
+   "tags": [],
+   "kind": "seminar",
+   "topics": [
+    "Health & Bio"
+   ],
+   "relevance": 0.8,
+   "reason": "computing term in title",
+   "sources": [
+    "me-seminars"
+   ],
+   "first_seen": "2026-12-15T10:11:59.368216-06:00"
   },
   {
    "uid": "cs-seminars:db8feeb781ea2115",
@@ -495,6 +562,29 @@
     "cs-seminars"
    ],
    "first_seen": "2026-12-15T10:07:09.806419-06:00"
+  },
+  {
+   "uid": "bauer-disc:9ff6455c5e1e1d8a",
+   "title": "Bounding Human Effort in Augmented Intelligence Systems",
+   "start": "2026-11-06T11:00:00-06:00",
+   "url": "https://www.bauer.uh.edu/departments/marketing-entrepreneurship/seminars/index.asp",
+   "source": "bauer-marketing-seminars",
+   "unit": "Bauer - Marketing",
+   "end": "2026-11-06T12:30:00-06:00",
+   "all_day": false,
+   "location": "Melcher Hall 365A",
+   "description": "Bauer Marketing Research Seminar. Speaker: Emaad Manzoor Cornell University\n\nAugmented intelligence systems leverage human-algorithm collaboration to improve decision-making in various settings. The performance of such systems hinges on both the algorithm's accuracy and the effort required by humans to correct the algorithm's mistakes. Yet, human correction effort has been ignored in the design of augmented intelligence systems thus far. In this work, the authors propose a framework that provably endows algorithms in augmented intelligence systems with bounds on the expected human effort required to correct their mistakes. They collaborate with a large social media firm to expand its advertising interest taxonomy using augmented intelligence, and show that bounding human correction effort, while keeping algorithmic accuracy fixed, significantly improves overall system performance by increasing taxonomists' decision-making speed and accuracy. More generally, the research reveals a novel human-centric dimension of optimization for imperfect algorithms commonly embedded in augmented intelligence systems.",
+   "tags": [],
+   "kind": "seminar",
+   "topics": [
+    "Theory"
+   ],
+   "relevance": 0.95,
+   "reason": "AI term in title",
+   "sources": [
+    "bauer-marketing-seminars"
+   ],
+   "first_seen": "2026-12-15T10:11:59.368216-06:00"
   },
   {
    "uid": "cs-seminars:84e257677ea31abd",
@@ -593,7 +683,7 @@
    "first_seen": "2026-12-15T10:07:09.806419-06:00"
   },
   {
-   "uid": "ece:3d4f0cf27b8c60b7",
+   "uid": "ece-speaker-series:3d4f0cf27b8c60b7",
    "title": "When Deep Learning Meets Cryptography: Toward Secure and Efficient Inference",
    "start": "2026-11-20T11:15:00-06:00",
    "url": "https://www.ece.uh.edu/sites/www.ece/files/speakers/2026/wu_hongyi_michael.pdf",

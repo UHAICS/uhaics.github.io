@@ -4,8 +4,11 @@ Not listed in the Cullen events table. Each entry has the speaker, the talk titl
 (linking to a PDF flyer), a date and a location. The page goes back to 2014, so
 only entries newer than days_back are kept.
 
-Gotcha: <time datetime="2026-11-20T11:15:00Z"> carries a "Z" but is local
-Houston time (the page shows 11:15am), so the offset is ignored.
+Also used for IST (www.ist.uh.edu/research/seminars), which has the same layout.
+
+Gotcha: the <time datetime="..."> attribute is unreliable: ECE writes local time
+with a "Z" (11:15:00Z shown as 11:15am) while IST writes real UTC (15:30:00Z
+shown as 10:30am). The displayed text "MM/DD/YYYY - h:mmam" is used instead.
 """
 
 from __future__ import annotations
@@ -17,12 +20,13 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 from ..http import get
-from ..model import TZ, Event
+from ..model import Event
+from ._util import at, parse_date, parse_times
 
-ITEM = re.compile(r'<li class="row[^"]*">(.*?)</li>', re.S)
+ITEM = re.compile(r'<li class="row[^"]*">(.*?)</li>|<tr[^>]*>(.*?)</tr>', re.S)  # ECE: <li>, IST: <tr>
 NAME = re.compile(r'class="people-name">(.*?)</div>', re.S)
 LINK = re.compile(r'<a href="([^"]+)"[^>]*>(.*?)</a>', re.S)
-TIME = re.compile(r'<time datetime="(\d{4}-\d\d-\d\dT\d\d:\d\d)')
+TIME = re.compile(r'<time [^>]*>\s*(\d{1,2}/\d{1,2}/\d{4})\s*-\s*(\d{1,2}:\d\d\s*[ap]m)', re.I)
 LOCATION = re.compile(r'field__label">Location</span>(.*?)</div>', re.S)
 
 
@@ -31,14 +35,17 @@ def _text(s: str) -> str:
 
 
 def parse(page: str, cfg: dict, now: datetime | None = None) -> list[Event]:
-    base = cfg.get("base_url", "https://www.ece.uh.edu")
+    m = re.match(r"https?://[^/]+", cfg["url"])
+    base = cfg.get("base_url") or (m.group(0) if m else "https://www.ece.uh.edu")
     cutoff = now - timedelta(days=cfg.get("days_back", 120)) if now else None
     events = []
-    for item in ITEM.findall(page):
+    for li, tr in ITEM.findall(page):
+        item = li or tr
         t, link = TIME.search(item), LINK.search(item)
         if not (t and link):
             continue
-        start = datetime.fromisoformat(t.group(1)).replace(tzinfo=TZ)
+        hm = parse_times(t.group(2))[0]
+        start = at(parse_date(t.group(1)), hm)
         if cutoff and start < cutoff:
             continue
         url = html.unescape(link.group(1))
@@ -46,7 +53,7 @@ def parse(page: str, cfg: dict, now: datetime | None = None) -> list[Event]:
             url = base + url
         speaker = _text(NAME.search(item).group(1)) if NAME.search(item) else ""
         loc = LOCATION.search(item)
-        uid = "ece:" + hashlib.sha1(f"{url}|{start.isoformat()}".encode()).hexdigest()[:16]
+        uid = f"{cfg['name']}:" + hashlib.sha1(f"{url}|{start.isoformat()}".encode()).hexdigest()[:16]
         events.append(
             Event(
                 uid=uid,
@@ -57,7 +64,7 @@ def parse(page: str, cfg: dict, now: datetime | None = None) -> list[Event]:
                 source=cfg["name"],
                 unit=cfg.get("unit", "Cullen - ECE"),
                 location=_text(loc.group(1)) if loc else "",
-                description=f"ECE Speaker Series. Speaker: {speaker}" if speaker else "ECE Speaker Series",
+                description=f"{cfg.get('series', 'ECE Speaker Series')}. Speaker: {speaker}" if speaker else cfg.get("series", "ECE Speaker Series"),
                 kind="seminar",
             )
         )

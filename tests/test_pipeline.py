@@ -160,6 +160,55 @@ class PagesTest(unittest.TestCase):
         self.assertEqual(evs[0].start, datetime(2022, 9, 26, 16, tzinfo=TZ))  # 21:00Z = 4 PM CDT
 
 
+class MorePagesTest(unittest.TestCase):
+    def cfg(self, **kw):
+        return {"name": "t", "url": "https://www.me.uh.edu/research/seminars", **kw}
+
+    def test_cullen_dept_tbd_titles_use_speaker(self):
+        evs = pages.parse_cullen_dept((FIX / "cullen_dept_me.html").read_text(), self.cfg(series="ME Seminar"))
+        titles = {e.start.date().isoformat(): e.title for e in evs}
+        self.assertEqual(titles["2027-01-21"], "ME Seminar: Gregory Jackson")
+        self.assertEqual(titles["2027-02-11"], "An Engineering Approach to Modeling Wildland Fire")
+        self.assertEqual(evs[0].start.hour, 14)
+
+    def test_table_without_year_and_wrapped_title(self):
+        evs = pages.parse_seminar_table((FIX / "biology_table.html").read_text(),
+                                        self.cfg(default_time="10:00 AM - 11:00 AM"))
+        by = {e.start.date().isoformat(): e for e in evs}
+        self.assertEqual(by["2026-09-09"].start.hour, 10)
+        self.assertEqual(by["2026-09-30"].title, "Structure, function and evolution of viral nuclease-resistant RNAs")
+        self.assertLess(rule_score(by["2026-09-09"], CCFG)[0], 0.5)  # "RNA programming" is not software
+
+    def test_table_columns(self):
+        evs = pages.parse_seminar_table((FIX / "eas_table.html").read_text(), self.cfg(
+            series="EAS Seminar", columns=["date", "speaker", "affiliation", "title", "format", "host"]))
+        by = {e.start.date().isoformat(): e for e in evs}
+        self.assertEqual(by["2026-09-04"].title, "City Digital Twins")
+        self.assertIn("UT Austin", by["2026-09-04"].description)
+        self.assertEqual(by["2026-08-28"].title, "EAS Seminar: EAS Faculty Lightning Talks")  # title "N/A"
+
+    def test_ist_uses_displayed_time(self):
+        evs = ece_speakers.parse((FIX / "ist_seminars.html").read_text(),
+                                 {"name": "ist", "url": "https://www.ist.uh.edu/research/seminars"})
+        self.assertEqual(evs[0].start, datetime(2026, 4, 27, 10, 30, tzinfo=TZ))  # attribute says 15:30Z
+        self.assertTrue(evs[0].url.startswith("https://www.ist.uh.edu/"))
+
+    def test_dated_text(self):
+        evs = pages.parse_dated_text((FIX / "lyceum.html").read_text(), self.cfg(default_time="1:00 PM - 2:00 PM"))
+        self.assertEqual(evs[0].title, "The Declaration as Foundation for the Constitution")
+        self.assertEqual(evs[0].start, datetime(2026, 9, 18, 13, tzinfo=TZ))
+        self.assertIn("Steven Skultety", evs[0].description)
+        eti = pages.parse_dated_text((FIX / "eti.html").read_text(), self.cfg(start_marker="Upcoming Seminars"))
+        self.assertEqual([e.title for e in eti][:1], ["AI, Energy, and Data Centers"])
+        self.assertEqual(eti[0].start.date().isoformat(), "2025-11-17")
+
+    def test_foresight_ranges(self):
+        evs = pages.parse_foresight((FIX / "foresight.html").read_text(), self.cfg())
+        first = evs[0]
+        self.assertEqual((first.start.date().isoformat(), first.end.date().isoformat()), ("2026-10-06", "2026-11-03"))
+        self.assertTrue(first.all_day)
+
+
 class ClassifyTest(unittest.TestCase):
     def test_ai_title_is_kept(self):
         self.assertGreaterEqual(rule_score(ev("Vision-Language Models for Robotics"), CCFG)[0], 0.5)

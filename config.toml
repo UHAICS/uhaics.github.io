@@ -20,7 +20,8 @@ trusted_units = [
 review_unit_patterns = [
   "^Honors", "^DOR - ", "^EI - (Innovation|Startups)$", "^Graduate School$", "^Provost - FED$",
   "^NSM$", "^NSM - Math", "^Cullen - (ECE|ET|IST)$", "^Bauer",
-  "^NSM - (Physics|Chemistry|CNRCS)$", "^CLASS - Economics$",
+  "^NSM - (Physics|Chemistry|CNRCS|Biology & Biochemistry|Earth & Atmospheric Sciences)$",
+  "^CLASS - Economics$", "^Cullen - ", "^Energy Transition Institute$", "^HDCS",
 ]
 review_title_patterns = ["Bauer", "Honors", "Undergraduate Research", "Hackathon", "Innovation"]
 exclude_title_patterns = [
@@ -169,6 +170,128 @@ url = "https://www.bauer.uh.edu/departments/finance/seminars/"
 unit = "Bauer - Finance"
 location = "Melcher Hall 213"
 allow_empty = true   # the page lists no talks after May 2026 yet; don't report it as broken
+
+[[source]]
+name = "biology-seminars"
+type = "page"
+parser = "seminar_table"
+url = "https://www.uh.edu/nsm/biology-biochemistry/news-events/seminars/"
+unit = "NSM - Biology & Biochemistry"
+series = "Biology & Biochemistry Seminar"
+columns = ["date", "speaker", "title", "host"]
+default_time = "10:00 AM - 11:00 AM"   # "held at the Houston Science Center (HSC), Room 102, at 10:00 AM"
+location = "HSC 102"
+
+[[source]]
+name = "eas-seminars"
+type = "page"
+parser = "seminar_table"
+url = "https://www.uh.edu/nsm/earth-atmospheric/news-events/seminar-schedule/"
+unit = "NSM - Earth & Atmospheric Sciences"
+series = "EAS Seminar"
+columns = ["date", "speaker", "affiliation", "title", "format", "host"]
+default_time = "11:00 AM - 12:00 PM"   # "most Friday mornings, 11:00 am to 12:00 pm ... Room 634, S&R1"
+location = "SR1 634"
+
+# Cullen College department sites (same Drupal layout). Most list "(no upcoming seminar)" between terms.
+[[source]]
+name = "bme-seminars"
+type = "page"
+parser = "cullen_dept"
+url = "https://www.bme.uh.edu/research/seminars"
+unit = "Cullen - BME"
+series = "BME Seminar"
+location = "SR2 130"
+
+[[source]]
+name = "me-seminars"
+type = "page"
+parser = "cullen_dept"
+url = "https://www.me.uh.edu/research/seminars"
+unit = "Cullen - ME"
+series = "Mechanical Engineering Seminar"
+
+[[source]]
+name = "ise-seminars"
+type = "page"
+parser = "cullen_dept"
+url = "https://www.ise.uh.edu/research/seminars"
+unit = "Cullen - ISE"
+series = "Industrial & Systems Engineering Seminar"
+allow_empty = true
+
+[[source]]
+name = "materials-seminars"
+type = "page"
+parser = "cullen_dept"
+url = "https://materials.egr.uh.edu/research/seminars"
+unit = "Cullen - Materials"
+series = "Materials Science & Engineering Seminar"
+allow_empty = true
+
+[[source]]
+name = "ece-seminars"
+type = "page"
+parser = "cullen_dept"
+url = "https://www.ece.uh.edu/research/seminars"
+unit = "Cullen - ECE"
+series = "ECE Seminar"
+allow_empty = true   # current ECE talks are on the speaker-series page
+
+[[source]]
+name = "cee-beyer-lecture"
+type = "page"
+parser = "cullen_dept"
+url = "https://www.cee.uh.edu/research/seminars/beyer-distinguished-lecture"
+unit = "Cullen - CEE"
+series = "Beyer Distinguished Lecture"
+default_time = "2:30 PM - 4:00 PM"
+location = "CBB 118"
+allow_empty = true
+
+[[source]]
+# Information Science Technology: same layout as the ECE Speaker Series page.
+name = "ist-seminars"
+type = "ece_speakers"
+url = "https://www.ist.uh.edu/research/seminars"
+unit = "Cullen - IST"
+series = "IST Research Seminar"
+allow_empty = true
+
+[[source]]
+name = "hdcs-foresight"
+type = "page"
+parser = "foresight"
+url = "https://www.hdcs.uh.edu/programs/certificates/foresight/seminar"
+unit = "HDCS - Foresight"
+
+[[source]]
+name = "bauer-marketing-seminars"
+type = "bauer_disc"   # same table layout as the DISC page
+url = "https://www.bauer.uh.edu/departments/marketing-entrepreneurship/seminars/index.asp"
+unit = "Bauer - Marketing"
+series = "Marketing Research Seminar"
+
+[[source]]
+# Energy Transition Institute "Energy in Action" seminars (often on AI and energy).
+name = "eti-seminars"
+type = "page"
+parser = "dated_text"
+url = "https://www.uh.edu/energy/eti/lectures/seminars/"
+unit = "Energy Transition Institute"
+series = "Energy in Action Seminar"
+start_marker = "Upcoming Seminars"
+allow_empty = true
+
+[[source]]
+name = "honors-lyceum"
+type = "page"
+parser = "dated_text"
+url = "https://www.uh.edu/honors/programs-minors/honors-minors/phronesis/lyceum-initiative/lyceum-lecture-series/"
+unit = "Honors - Lyceum"
+series = "Lyceum Lecture Series"
+default_time = "1:00 PM - 2:00 PM"   # "in The Honors College Commons, 1 p.m. – 2 p.m."
+location = "Honors College Commons"
 
 [[source]]
 # Hand-entered events for units without a usable feed (Bauer, student orgs, ...).

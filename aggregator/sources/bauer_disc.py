@@ -20,11 +20,11 @@ from pathlib import Path
 
 from ..http import get
 from ..model import TZ, Event
+from ._util import parse_times
 
 ROW = re.compile(r"<tr[^>]*>(.*?)</tr>", re.S)
 CELL = re.compile(r"<td[^>]*>(.*?)</td>", re.S)
 DATE = re.compile(r"(\d{1,2})/(\d{1,2})/(\d{4})")
-TIMES = re.compile(r"(\d{1,2}):(\d{2})\s*[-–]\s*(\d{1,2}):(\d{2})")
 
 
 def _text(s: str) -> str:
@@ -35,10 +35,6 @@ def _room(room: str) -> str:
     """ "MH 118" / "118 MH" -> "Melcher Hall 118" """
     m = re.fullmatch(r"MH\s+(\S+)|(\S+)\s+MH", room)
     return f"Melcher Hall {m.group(1) or m.group(2)}" if m else room
-
-
-def _hour(h: int) -> int:
-    return h + 12 if h < 8 else h  # "1:00-2:30" means afternoon
 
 
 def parse(page: str, cfg: dict, now: datetime | None = None) -> list[Event]:
@@ -55,11 +51,10 @@ def parse(page: str, cfg: dict, now: datetime | None = None) -> list[Event]:
         month, day, year = map(int, d.groups())
         parts = [_text(p) for p in re.split(r"<br\s*/?>", cells[0])]
         room = parts[1] if len(parts) > 1 else ""
-        t = TIMES.search(cells[0])
+        t = parse_times(" ".join(parts[1:]))  # "10:30-12:00" (DISC) or "11:00AM-12:30PM" (Marketing)
         if t:
-            h1, m1, h2, m2 = map(int, t.groups())
-            start = datetime(year, month, day, _hour(h1), m1, tzinfo=TZ)
-            end = datetime(year, month, day, _hour(h2), m2, tzinfo=TZ)
+            start = datetime(year, month, day, *t[0], tzinfo=TZ)
+            end = datetime(year, month, day, *t[1], tzinfo=TZ) if t[1] else start + timedelta(hours=1)
         else:
             start = datetime(year, month, day, tzinfo=TZ)
             end = None
@@ -77,9 +72,10 @@ def parse(page: str, cfg: dict, now: datetime | None = None) -> list[Event]:
             abstract = abstract.lstrip(">").strip()
             abstract = "" if abstract.upper() == "TBA" else abstract
         speaker_short = speaker.split(",")[0]
-        title = topic if topic and topic.upper() != "TBA" else f"DISC Research Seminar: {speaker_short}"
+        series = cfg.get("series", "DISC Research Seminar")
+        title = topic if topic and topic.upper() not in ("TBA", "TBD") else f"{series}: {speaker_short}"
 
-        desc = f"Bauer DISC Research Seminar. Speaker: {speaker}"
+        desc = f"Bauer {series}. Speaker: {speaker}"
         if affiliation:
             desc += f", {affiliation}"
         if abstract:
