@@ -20,7 +20,7 @@ The site (`docs/index.html`, `app.js`, `style.css`) is static: it reads
 `data/events.json` and offers search, filters by type and topic, past/upcoming,
 a subscribable calendar (`events.ics`) and an RSS feed of newly announced events.
 
-Python ≥ 3.11, standard library only: nothing to install.
+Python ≥ 3.11 with the standard library only, or Python 3.10 plus `tomli` (`python3 -m pip install --user tomli`), which babylon needs.
 
 ## Sources
 

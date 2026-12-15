@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 import hashlib
-import tomllib
+from .._compat import tomllib
 from datetime import datetime
 from pathlib import Path
 

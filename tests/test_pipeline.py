@@ -1,5 +1,5 @@
 import json
-import tomllib
+from aggregator._compat import tomllib
 import unittest
 from datetime import datetime, timedelta
 from pathlib import Path

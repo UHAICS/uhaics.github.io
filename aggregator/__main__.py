@@ -6,7 +6,7 @@ import argparse
 import json
 import logging
 import sys
-import tomllib
+from ._compat import tomllib
 from pathlib import Path
 
 from .pipeline import run
