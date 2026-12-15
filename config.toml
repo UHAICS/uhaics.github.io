@@ -19,7 +19,7 @@ trusted_units = [
 # with the LLM enabled, all their events are reviewed; with rules only, they need a keyword match.
 review_unit_patterns = [
   "^Honors", "^DOR - ", "^EI - (Innovation|Startups)$", "^Graduate School$", "^Provost - FED$",
-  "^NSM$", "^NSM - Math", "^Cullen - (ECE|ET|IST)$",
+  "^NSM$", "^NSM - Math", "^Cullen - (ECE|ET|IST)$", "^Bauer",
 ]
 review_title_patterns = ["Bauer", "Honors", "Undergraduate Research", "Hackathon", "Innovation"]
 exclude_title_patterns = [
@@ -75,6 +75,14 @@ type = "ece_speakers"
 url = "https://www.ece.uh.edu/research/ece-speaker-series"
 unit = "Cullen - ECE"
 days_back = 120   # the page lists talks back to 2014
+
+[[source]]
+# Bauer Decision & Information Sciences research seminars (MIS, analytics, operations).
+name = "bauer-disc-seminars"
+type = "bauer_disc"
+url = "https://www.bauer.uh.edu/departments/disc/seminars/"
+unit = "Bauer - DISC"
+days_back = 120
 
 [[source]]
 # Hand-entered events for units without a usable feed (Bauer, student orgs, ...).

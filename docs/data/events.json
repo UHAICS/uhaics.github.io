@@ -1,6 +1,6 @@
 {
  "title": "UH Computing & AI Events",
- "generated": "2026-12-15T09:57:59.802796-06:00",
+ "generated": "2026-12-15T10:02:20.729794-06:00",
  "timezone": "America/Chicago",
  "repo_url": "https://github.com/uhaics/uhaics.github.io",
  "site_url": "https://uhaics.github.io/",
@@ -52,6 +52,52 @@
    "first_seen": "2026-12-15T09:57:59.802796-06:00"
   },
   {
+   "uid": "bauer-disc:fad7bb6c19eb319c",
+   "title": "Will AI Take Our Jobs? Tuning the Temperature on Human Capital",
+   "start": "2026-09-25T10:30:00-05:00",
+   "url": "https://www.bauer.uh.edu/departments/disc/seminars/",
+   "source": "bauer-disc-seminars",
+   "unit": "Bauer - DISC",
+   "end": "2026-09-25T12:00:00-05:00",
+   "all_day": false,
+   "location": "Melcher Hall 118",
+   "description": "Bauer DISC Research Seminar. Speaker: Tinglong Dai Bernard T. Ferrari Professor at the Johns Hopkins Carey Business School\n\nWill AI take our jobs? Perhaps. But a more immediate question is what AI is doing to our human capital: the expertise and judgment organizations rely on when the machine is unavailable, uncertain, or wrong. In many cases, AI’s effect on human capital is a design choice. Designed well, AI can put mathematical optimization and decision support directly in the hands of frontline workers and senior decision-makers, extending capabilities that have traditionally been concentrated among middle managers and specialists. In a cluster-randomized trial I helped design, for example, autonomous AI increased specialist productivity by 40 percent while expanding access in a resource-constrained setting. Left to default, with little attention to design, the same tools can erode expertise, weaken judgment, and even penalize the professionals who adopt them, thinning the human fallback organizations still need. Drawing on recent work in operations and healthcare, I will examine when AI strengthens human capability, when it weakens it, and how incentives, engagement, and verification shape the outcome.",
+   "tags": [],
+   "kind": "seminar",
+   "topics": [
+    "AI & ML"
+   ],
+   "relevance": 0.95,
+   "reason": "AI term in title",
+   "sources": [
+    "bauer-disc-seminars"
+   ],
+   "first_seen": "2026-12-15T10:02:20.729794-06:00"
+  },
+  {
+   "uid": "bauer-disc:8f0e60c0d6d86cf1",
+   "title": "From Cyber Risk to Green Operations: How Security Investments Shape Environmental Performance",
+   "start": "2026-10-02T10:30:00-05:00",
+   "url": "https://www.bauer.uh.edu/departments/disc/seminars/",
+   "source": "bauer-disc-seminars",
+   "unit": "Bauer - DISC",
+   "end": "2026-10-02T12:00:00-05:00",
+   "all_day": false,
+   "location": "Melcher Hall 116",
+   "description": "Bauer DISC Research Seminar. Speaker: Sunil Wattal, Associate Dean of Research and PhD Programs, Professor of MIS Fox School of Business, Temple University\n\nAs operational sustainability becomes a strategic imperative across industries, firms are striving to manage both environmental performance and operational risk simultaneously. While prior research has identified various drivers of environmental performance, the influence of cybersecurity as an operational risk capability remains largely overlooked. We argue that since environmental sustainability relies on effective management of operational risks, investing in cybersecurity reshapes firms’ production and services processes, generating environmental consequences. Guided by shared value theory, this study examines how cybersecurity investment influences firms’ environmental performance using panel data from S&P 1500 firms between 2015 and 2022. Our results show that higher cybersecurity investment is associated with improved environmental performance. We identify three operational mechanisms driving this relationship: (1) phasing out legacy systems, (2) reconfiguring service delivery through outsourcing of energy-intensive services, and (3) enhancing cybersecurity operations. Importantly, the environmental impact of outsourcing is heterogenous—i.e., cloud services reduce environmental performance, while remote work systems enhance it. We further show that the positive effect of cybersecurity investment on environmental performance is more pronounced in firms with higher sensitivity to consumer public perception (i.e., B2C firms) than those that are less sensitive (i.e., B2B firms). Our findings contribute to the productions and operations management literature by identifying cybersecurity as a key operational capability that links operational risk management with environmental outcomes. We extend existing work on operational sustainability, cybersecurity, and green IT by demonstrating that cybersecurity investme",
+   "tags": [],
+   "kind": "seminar",
+   "topics": [
+    "Security & Privacy"
+   ],
+   "relevance": 0.8,
+   "reason": "computing term in title",
+   "sources": [
+    "bauer-disc-seminars"
+   ],
+   "first_seen": "2026-12-15T10:02:20.729794-06:00"
+  },
+  {
    "uid": "ece:8daca895ec31e5f5",
    "title": "From Wound care to Regeneration: How Sensing, 3D Printing, Robotics, and Process Control are Redefining Healthcare",
    "start": "2026-10-09T11:15:00-05:00",
@@ -74,6 +120,29 @@
     "ece-speaker-series"
    ],
    "first_seen": "2026-12-15T09:57:59.802796-06:00"
+  },
+  {
+   "uid": "bauer-disc:ee03be8f3ba0eb40",
+   "title": "The Economics of AI Intermediaries: Delegation, Strategic Responses, and AI Governance",
+   "start": "2026-10-16T10:30:00-05:00",
+   "url": "https://www.bauer.uh.edu/departments/disc/seminars/",
+   "source": "bauer-disc-seminars",
+   "unit": "Bauer - DISC",
+   "end": "2026-10-16T12:00:00-05:00",
+   "all_day": false,
+   "location": "Melcher Hall 118",
+   "description": "Bauer DISC Research Seminar. Speaker: DJ Wu, Ernest Scheller Jr. Chair, Area Chair and Professor in ITM Scheller College of Business, Georgia Institute of Technology\n\nGenerative AI is evolving from a decision support technology into an economic intermediary that searches, learns, recommends, and acts on behalf of users. This talk presents two game-theoretic studies of how firms strategically respond to AI intermediation and how those responses shape welfare and governance. The first examines agentic commerce, showing how sellers use generative engine optimization (GEO) and pricing to influence AI shopping agents, potentially overturning the matching benefits of consumer delegation. Consumer sophistication, particularly under human-in-the-loop oversight, can discipline these strategies, but the welfare effects remain heterogeneous, with mid-quality markets most affected. The second examines AI providers’ access to websites, where current congestion must be balanced against information acquisition that improves future AI services. A small access allowance can be worse than an outright ban because commercial expansion can become profitable before it becomes socially beneficial. Moreover, subsequent monopoly repricing can make better AI serve fewer tasks. Together, the studies highlight firms’ strategic responses as a central challenge in governing AI-mediated markets.",
+   "tags": [],
+   "kind": "seminar",
+   "topics": [
+    "AI & ML"
+   ],
+   "relevance": 0.95,
+   "reason": "AI term in title",
+   "sources": [
+    "bauer-disc-seminars"
+   ],
+   "first_seen": "2026-12-15T10:02:20.729794-06:00"
   },
   {
    "uid": "ece:4b827f35e2dffe72",
@@ -123,6 +192,30 @@
    "first_seen": "2026-12-15T09:57:59.802796-06:00"
   },
   {
+   "uid": "bauer-disc:f1c9b3b8862b2587",
+   "title": "How Complex Is Too Complex? The Threshold Effect of IT Complexity on Data Breach Risk",
+   "start": "2026-10-23T10:30:00-05:00",
+   "url": "https://www.bauer.uh.edu/departments/disc/seminars/",
+   "source": "bauer-disc-seminars",
+   "unit": "Bauer - DISC",
+   "end": "2026-10-23T12:00:00-05:00",
+   "all_day": false,
+   "location": "Melcher Hall 118",
+   "description": "Bauer DISC Research Seminar. Speaker: Huigang Liang, Professor and FedEx Chair of Excellence in MIS Fogelman College of Business and Economics, University of Memphis\n\nWhile it is widely recognized that “complexity is the worst enemy of security,” prior research offers limited insight into when and how information technology complexity (ITC) elevates cybersecurity risk. Drawing on Complexity Theory, we propose that ITC, the diversity and interconnectedness of a firm’s IT ecosystem, is positively associated with data breach risk only after exceeding a threshold. Applying Resource Dependence Theory, we further argue that the breach risk associated with ITC is amplified by vendor diversity, the breadth of a firm’s reliance on external IT vendors. Using a nine-year panel of 15,879 firms (2010–2018), we uncover a threshold below which ITC is not significantly associated with breach risk, but above which the association becomes positive. Moreover, vendor diversity strengthens the positive relationship between ITC and breach risk only when ITC exceeds the threshold. Our mechanism exploration further suggests that reduced visibility and control over IT systems may serve as channels linking ITC to increased data breach risk. This study contributes to the information systems literature by revealing a nonlinear relationship between ITC and cybersecurity risk and by exploring its boundary conditions and mechanisms. Our findings offer practical insights for firms to mitigate breach risk and improve cyber resilience by adopting threshold-aware governance and managing vendor portfolios.",
+   "tags": [],
+   "kind": "seminar",
+   "topics": [
+    "Security & Privacy",
+    "Theory"
+   ],
+   "relevance": 0.8,
+   "reason": "computing term in title",
+   "sources": [
+    "bauer-disc-seminars"
+   ],
+   "first_seen": "2026-12-15T10:02:20.729794-06:00"
+  },
+  {
    "uid": "ece:901a5209b19f6a04",
    "title": "Wireless Federated Learning",
    "start": "2026-10-23T11:15:00-05:00",
@@ -144,6 +237,53 @@
     "ece-speaker-series"
    ],
    "first_seen": "2026-12-15T09:57:59.802796-06:00"
+  },
+  {
+   "uid": "bauer-disc:0cf24cdc028d4f9e",
+   "title": "Better AI, Less Human Value Added? Evidence from a Randomized Field Experiment with Early-Career Knowledge Workers",
+   "start": "2026-11-13T10:30:00-06:00",
+   "url": "https://www.bauer.uh.edu/departments/disc/seminars/",
+   "source": "bauer-disc-seminars",
+   "unit": "Bauer - DISC",
+   "end": "2026-11-13T12:00:00-06:00",
+   "all_day": false,
+   "location": "Melcher Hall 118",
+   "description": "Bauer DISC Research Seminar. Speaker: Ashish Agarwal, Bank of American Centennial Professor of IROM McCombs School of Business\n\nAs AI capabilities advance, organizations must determine what value human involvement adds to AI-enabled work. Improvements in human–AI output do not necessarily indicate greater human contribution, because they may reflect advances in AI itself. We examine how incremental human contribution changes with AI capability in a randomized field experiment involving 521 early-career professionals at KPMG LLP, assigned to use either GPT-3.5 Turbo or GPT-5.1 to complete realistic consulting tasks designed by company domain experts. We assess performance through expert evaluations of output quality and define human value addition as the difference between human–AI performance and the standalone performance of the corresponding AI model. We find a divergence between joint performance and incremental human contribution: more capable AI improves output quality while reducing human value addition. This decline persists after accounting for the smaller room for improvement above the stronger AI-alone baseline. Greater AI capability also reduces the quality of human guidance and alters the allocation of human effort across problem-solving activities, particularly reducing effort devoted to analysis. Lower-quality guidance and less analytical effort are associated with lower human value addition. These findings distinguish improvements in collaborative output from the value of human involvement and suggest that behavioral adaptation helps account for changes in incremental human contribution. They highlight the importance of assessing human contribution alongside joint output quality and developing the guidance and problem-solving skills that help employees add value when working with increasingly capable AI.",
+   "tags": [],
+   "kind": "seminar",
+   "topics": [
+    "AI & ML"
+   ],
+   "relevance": 0.95,
+   "reason": "AI term in title",
+   "sources": [
+    "bauer-disc-seminars"
+   ],
+   "first_seen": "2026-12-15T10:02:20.729794-06:00"
+  },
+  {
+   "uid": "bauer-disc:85774d2c25d8d7fe",
+   "title": "GenAI Misinformation, Trust, and News Consumption: Evidence from a Field Experiment",
+   "start": "2026-11-20T10:30:00-06:00",
+   "url": "https://www.bauer.uh.edu/departments/disc/seminars/",
+   "source": "bauer-disc-seminars",
+   "unit": "Bauer - DISC",
+   "end": "2026-11-20T12:00:00-06:00",
+   "all_day": false,
+   "location": "Melcher Hall 118",
+   "description": "Bauer DISC Research Seminar. Speaker: Ananya Sen, Associate Professor Heinz College, Carnegie Mellon University\n\nWe study how AI-generated misinformation affects demand for trustworthy news, using data from a field experiment by Süddeutsche Zeitung (SZ), a major German newspaper. Readers were randomly assigned to a treatment that highlighted the difficulty of distinguishing real from AI-generated images. The treatment increased concern over misinformation (+0.3 s.d.) and reduced trust in all news sources (-0.05 to -0.1 s.d.), including SZ itself. Crucially, it also affected post-survey browsing behavior: daily visits to SZ digital content rose by 2.5% in the days following the treatment. In addition, subscriber retention increased by 1.2% over the following five months, corresponding to about a 30% reduction in the attrition rate. These results are consistent with a model in which the relative value of trustworthy news sources rises with the prevalence of misinformation, boosting engagement with these sources even as trust in news content declines.",
+   "tags": [],
+   "kind": "seminar",
+   "topics": [
+    "AI & ML",
+    "Security & Privacy"
+   ],
+   "relevance": 0.95,
+   "reason": "AI term in title",
+   "sources": [
+    "bauer-disc-seminars"
+   ],
+   "first_seen": "2026-12-15T10:02:20.729794-06:00"
   },
   {
    "uid": "ece:3d4f0cf27b8c60b7",
@@ -550,6 +690,54 @@
     "uh-calendar"
    ],
    "first_seen": "2026-11-15T09:49:39.389566-06:00"
+  },
+  {
+   "uid": "bauer-disc:dd2050b518946cbf",
+   "title": "Pricing in the Age of AI",
+   "start": "2027-03-03T10:30:00-06:00",
+   "url": "https://www.bauer.uh.edu/departments/disc/seminars/",
+   "source": "bauer-disc-seminars",
+   "unit": "Bauer - DISC",
+   "end": "2027-03-03T12:00:00-06:00",
+   "all_day": false,
+   "location": "TBD",
+   "description": "Bauer DISC Research Seminar. Speaker: Maxime Cohen, Scale AI Chair Professor and the Academic Director of the Bensadoun School of Retail Management at McGill University\n\nHow is AI transforming pricing decisions, and what opportunities, challenges, and risks does this transformation bring? This book traces the evolution of pricing from traditional approaches to today's AI-powered strategies, showing how big data, machine learning, and generative AI are reshaping the way organizations set prices. Pricing decisions can now be adjusted in real time, personalized to individual consumers, and optimized at an unprecedented scale. The book examines the behavioral principles underlying modern pricing, explores how AI enables managers to automate and enhance pricing decisions, and discusses the ethical, legal, and societal challenges raised by these innovations, including concerns about competition, consumer protection, and discrimination. Ultimately, the book argues that AI is not merely changing how prices are set—it is redefining the role of pricing itself, requiring organizations to balance profitability, fairness, and consumer trust.",
+   "tags": [],
+   "kind": "seminar",
+   "topics": [
+    "AI & ML"
+   ],
+   "relevance": 0.95,
+   "reason": "AI term in title",
+   "sources": [
+    "bauer-disc-seminars"
+   ],
+   "first_seen": "2026-12-15T10:02:20.729794-06:00"
+  },
+  {
+   "uid": "bauer-disc:9df34bcf854cf27e",
+   "title": "AI × OM: Decode, Distill, Design, Discover",
+   "start": "2027-03-05T10:30:00-06:00",
+   "url": "https://www.bauer.uh.edu/departments/disc/seminars/",
+   "source": "bauer-disc-seminars",
+   "unit": "Bauer - DISC",
+   "end": "2027-03-05T12:00:00-06:00",
+   "all_day": false,
+   "location": "Melcher Hall 118",
+   "description": "Bauer DISC Research Seminar. Speaker: Ming Hu, Distinguished Professor of Business Operations and Analytics at the University of Toronto\n\nI will discuss a few research directions at the intersection of AI and operations management. I will begin with the technical foundations of LLMs and their connections to operational optimization and AI simulation. I will then discuss stylized models of new economic and operational dynamics arising from AI use, illustrated by conversational purchasing. Next, I will consider how OR formulations can guide agent design and implementation. Finally, I will share experiences using AI to tackle classical open problems in stochastic inventory theory.",
+   "tags": [],
+   "kind": "seminar",
+   "topics": [
+    "AI & ML",
+    "Data Science",
+    "NLP"
+   ],
+   "relevance": 0.95,
+   "reason": "AI term in title",
+   "sources": [
+    "bauer-disc-seminars"
+   ],
+   "first_seen": "2026-12-15T10:02:20.729794-06:00"
   }
  ]
 }

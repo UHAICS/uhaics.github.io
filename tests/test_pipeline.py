@@ -8,7 +8,7 @@ from aggregator import output
 from aggregator.classify import classify, detect_kind, rule_score
 from aggregator.model import TZ, Event
 from aggregator.pipeline import dedupe, run
-from aggregator.sources import cullen, ece_speakers, moderncampus
+from aggregator.sources import bauer_disc, cullen, ece_speakers, moderncampus
 
 ROOT = Path(__file__).resolve().parent.parent
 FIX = Path(__file__).parent / "fixtures"
@@ -68,6 +68,27 @@ class EceSpeakersTest(unittest.TestCase):
         self.assertEqual(wu.kind, "seminar")
 
 
+class BauerDiscTest(unittest.TestCase):
+    def setUp(self):
+        page = (FIX / "bauer_disc_seminars.html").read_text()
+        self.events = {e.description.split("Speaker: ")[1].split(",")[0].split(" Assoc")[0]: e
+                       for e in bauer_disc.parse(page, {"name": "disc", "url": "u"})}
+
+    def test_topic_time_room_and_abstract(self):
+        hu = self.events["Ming Hu"]
+        self.assertEqual(hu.title, "AI × OM: Decode, Distill, Design, Discover")
+        self.assertEqual(hu.start, datetime(2027, 3, 5, 10, 30, tzinfo=TZ))
+        self.assertEqual(hu.end, datetime(2027, 3, 5, 12, 0, tzinfo=TZ))
+        self.assertEqual(hu.location, "Melcher Hall 118")
+        self.assertIn("operations management", hu.description)
+
+    def test_missing_topic_uses_speaker(self):
+        self.assertEqual(self.events["Liwei Chen"].title, "DISC Research Seminar: Liwei Chen")
+
+    def test_room_written_backwards(self):
+        self.assertEqual(self.events["Sunil Wattal"].location, "Melcher Hall 116")
+
+
 class ClassifyTest(unittest.TestCase):
     def test_ai_title_is_kept(self):
         self.assertGreaterEqual(rule_score(ev("Vision-Language Models for Robotics"), CCFG)[0], 0.5)
@@ -79,6 +100,10 @@ class ClassifyTest(unittest.TestCase):
     def test_trusted_unit_is_kept_unless_excluded(self):
         self.assertGreaterEqual(rule_score(ev("Lunch with the Chair", unit="NSM - CS"), CCFG)[0], 0.5)
         self.assertEqual(rule_score(ev("NSM Commencement / Graduation", unit="NSM - CS"), CCFG)[0], 0)
+
+    def test_it_acronym(self):
+        self.assertGreaterEqual(rule_score(ev("The Threshold Effect of IT Complexity"), CCFG)[0], 0.5)
+        self.assertLess(rule_score(ev("WHAT IS IT LIKE TO STUDY ABROAD"), CCFG)[0], 0.5)
 
     def test_unrelated_event_is_dropped(self):
         self.assertEqual(rule_score(ev("Coffee With A Cop"), CCFG)[0], 0)

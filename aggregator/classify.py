@@ -33,8 +33,10 @@ AI = _rx(
     r"agentic", r"prompt(?:ing| engineering)", r"data science", r"data mining", r"robot(?:s|ics)?",
     r"physics[- ]informed", r"neuro[- ]symbolic", r"vibe coding", r"predictive model(?:s|ing)?",
 )
+COMPUTING_CASED = _rx(r"IT", r"MIS", case=True)  # "IT complexity"; ignored for ALL-CAPS titles
 COMPUTING = _rx(
-    r"computer science", r"computing", r"computational", r"computers?", r"cyber ?security",
+    r"computer science", r"computing", r"computational", r"computers?", r"cyber\w*",
+    r"information technolog\w*", r"information systems?",
     r"information security", r"cryptograph(?:y|ic)", r"algorithms?", r"software", r"programming",
     r"coding", r"hackathon", r"ICPC", r"quantum comput\w*", r"high[- ]performance computing", r"HPC",
     r"supercomput\w*", r"data cent(?:er|re)s?", r"distributed (?:systems?|algorithms?)",
@@ -108,9 +110,10 @@ def rule_score(ev: Event, cfg: dict) -> tuple[float, str]:
     ):
         # Units that sometimes host computing events: let the LLM look even without keywords.
         candidates.append((cfg.get("llm_lower_bound", 0.25), f"{ev.unit} event, needs review"))
-    if AI.search(title) or AI_CASED.search(title):
+    cased_ok = not title.isupper()  # in "WHAT IS IT" every word looks like an acronym
+    if AI.search(title) or (cased_ok and AI_CASED.search(title)):
         candidates.append((0.95, "AI term in title"))
-    if COMPUTING.search(title):
+    if COMPUTING.search(title) or (cased_ok and COMPUTING_CASED.search(title)):
         candidates.append((0.8, "computing term in title"))
     ai_desc = AI.search(desc) or AI_CASED.search(desc)
     comp_desc = COMPUTING.search(desc)

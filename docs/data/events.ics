@@ -8,8 +8,35 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
+UID:bauer-disc:85774d2c25d8d7fe@uh-computing-events
+DTSTAMP:20261215T160220Z
+DTSTART:20261120T163000Z
+DTEND:20261120T180000Z
+SUMMARY:GenAI Misinformation\, Trust\, and News Consumption: Evidence from 
+ a Field Experiment
+LOCATION:Melcher Hall 118
+URL:https://www.bauer.uh.edu/departments/disc/seminars/
+DESCRIPTION:Bauer DISC Research Seminar. Speaker: Ananya Sen\, Associate Pr
+ ofessor Heinz College\, Carnegie Mellon University\n\nWe study how AI-gene
+ rated misinformation affects demand for trustworthy news\, using data from
+  a field experiment by Süddeutsche Zeitung (SZ)\, a major German newspape
+ r. Readers were randomly assigned to a treatment that highlighted the diff
+ iculty of distinguishing real from AI-generated images. The treatment incr
+ eased concern over misinformation (+0.3 s.d.) and reduced trust in all new
+ s sources (-0.05 to -0.1 s.d.)\, including SZ itself. Crucially\, it also 
+ affected post-survey browsing behavior: daily visits to SZ digital content
+  rose by 2.5% in the days following the treatment. In addition\, subscribe
+ r retention increased by 1.2% over the following five months\, correspondi
+ ng to about a 30% reduction in the attrition rate. These results are consi
+ stent with a model in which the relative value of trustworthy news sources
+  rises with the prevalence of misinformation\, boosting engagement with th
+ ese sources even as trust in news content declines.\n\nPosted by: Bauer - 
+ DISC\n\nhttps://www.bauer.uh.edu/departments/disc/seminars/
+CATEGORIES:seminar,AI & ML,Security & Privacy
+END:VEVENT
+BEGIN:VEVENT
 UID:ece:3d4f0cf27b8c60b7@uh-computing-events
-DTSTAMP:20261215T155759Z
+DTSTAMP:20261215T160220Z
 DTSTART:20261120T171500Z
 DTEND:20261120T181500Z
 SUMMARY:When Deep Learning Meets Cryptography: Toward Secure and Efficient 
@@ -25,7 +52,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:uhcal:4d94f0b8-75b7-428f-b1cb-07054fe45f6a:20261203T1000@uh-computing-e
  vents
-DTSTAMP:20261215T155759Z
+DTSTAMP:20261215T160220Z
 DTSTART:20261203T160000Z
 DTEND:20261203T190000Z
 SUMMARY:Microsoft Agent-a-thon: Level 1 Explorer – Build your first AI Ag
@@ -45,7 +72,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:uhcal:3464c43e-10e6-46c7-b2fb-3f0a87b9d81e:20261203T1000@uh-computing-e
  vents
-DTSTAMP:20261215T155759Z
+DTSTAMP:20261215T160220Z
 DTSTART:20261203T160000Z
 DTEND:20261203T190000Z
 SUMMARY:Microsoft Agent-a-thon: Level 2 Explorer – Build powerful AI Agen
@@ -65,7 +92,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:uhcal:7f55f120-b09d-4738-8b75-72eb7724accb:20261203T1200@uh-computing-e
  vents
-DTSTAMP:20261215T155759Z
+DTSTAMP:20261215T160220Z
 DTSTART:20261203T180000Z
 DTEND:20261203T190000Z
 SUMMARY:AI at Work: Copilot and Agents Inside Finance
@@ -82,7 +109,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:uhcal:abe31027-71ba-48f0-a5ee-7dc1f57b1b0b:20261204T1100@uh-computing-e
  vents
-DTSTAMP:20261215T155759Z
+DTSTAMP:20261215T160220Z
 DTSTART:20261204T170000Z
 DTEND:20261204T180000Z
 SUMMARY:[Seminar] Formal Verification of Numerical Methods
@@ -120,7 +147,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:uhcal:70e05a28-3c7f-43e9-8d52-d3736595a5ba:20261204T1300@uh-computing-e
  vents
-DTSTAMP:20261215T155759Z
+DTSTAMP:20261215T160220Z
 DTSTART:20261204T190000Z
 DTEND:20261204T200000Z
 SUMMARY:[Proposal Defense] Course-Grounded\, Expertise-Tailored LLM Tutorin
@@ -163,7 +190,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:uhcal:10ddd5dc-ccc5-4bfd-8efb-bf815140b52c:20261207T1000@uh-computing-e
  vents
-DTSTAMP:20261215T155759Z
+DTSTAMP:20261215T160220Z
 DTSTART:20261207T160000Z
 DTEND:20261207T200000Z
 SUMMARY:AI and Data Science Showcase
@@ -188,7 +215,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:uhcal:d4365d8c-350b-46b2-a9b2-6a315b6ae8d8:20261208T1000@uh-computing-e
  vents
-DTSTAMP:20261215T155759Z
+DTSTAMP:20261215T160220Z
 DTSTART:20261208T160000Z
 DTEND:20261208T170000Z
 SUMMARY:Faculty AI Sandbox: Kristi Santi
@@ -211,7 +238,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:uhcal:1acf6c90-2580-407e-b944-04659a99472e:20261209T0800@uh-computing-e
  vents
-DTSTAMP:20261215T155759Z
+DTSTAMP:20261215T160220Z
 DTSTART:20261209T140000Z
 DTEND:20261209T150000Z
 SUMMARY:High-value Copilot scenarios for teaching\, research\, and operatio
@@ -231,7 +258,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:uhcal:88ffac1d-37de-4c3b-9d96-5b3b30fe7b82:20261209T1200@uh-computing-e
  vents
-DTSTAMP:20261215T155759Z
+DTSTAMP:20261215T160220Z
 DTSTART:20261209T180000Z
 DTEND:20261209T190000Z
 SUMMARY:AI at Work: Copilot and Agents Inside Executive Leadership
@@ -249,7 +276,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:uhcal:53d5101b-c3d2-42c9-b1cc-c226b6dc862d:20261209T1300@uh-computing-e
  vents
-DTSTAMP:20261215T155759Z
+DTSTAMP:20261215T160220Z
 DTSTART:20261209T190000Z
 DTEND:20261209T200000Z
 SUMMARY:Ask the Expert: How Microsoft AI is Transforming Finance
@@ -266,7 +293,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:uhcal:65b4fa12-8a71-48ce-a544-34f52f390d82:20261210T1400@uh-computing-e
  vents
-DTSTAMP:20261215T155759Z
+DTSTAMP:20261215T160220Z
 DTSTART:20261210T200000Z
 DTEND:20261210T210000Z
 SUMMARY:[Proposal Defense] Spectral-HGAI: A Continuous-Discrete Neuro-Symbo
@@ -310,7 +337,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:uhcal:48d09e16-f06e-4931-8d87-ac7b80de0c83:20261210T1600@uh-computing-e
  vents
-DTSTAMP:20261215T155759Z
+DTSTAMP:20261215T160220Z
 DTSTART:20261210T220000Z
 DTEND:20261210T230000Z
 SUMMARY:[Proposal Defense] 	Density Landscape Frameworks for Cluster Evalua
@@ -353,7 +380,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:uhcal:002ea220-4cda-48ed-ac6c-54a1151e993f:20261215T1200@uh-computing-e
  vents
-DTSTAMP:20261215T155759Z
+DTSTAMP:20261215T160220Z
 DTSTART:20261215T180000Z
 DTEND:20261215T190000Z
 SUMMARY:AI at Work: Copilot and Agents Inside HR
@@ -371,7 +398,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:uhcal:d78b7bb2-5047-487a-a644-85e68a774e7e:20261216T1300@uh-computing-e
  vents
-DTSTAMP:20261215T155759Z
+DTSTAMP:20261215T160220Z
 DTSTART:20261216T190000Z
 DTEND:20261216T200000Z
 SUMMARY:Vibe Coding Basics: From Idea to Working Tool
@@ -393,7 +420,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:uhcal:099b27b7-1ddc-4ba9-be88-1d376ac18043:20270127T1215@uh-computing-e
  vents
-DTSTAMP:20261215T155759Z
+DTSTAMP:20261215T160220Z
 DTSTART:20270127T181500Z
 DTEND:20270127T191500Z
 SUMMARY:APeX Talk: Dr. Mim Rahimi - "Why Critical Minerals Matter for Ameri
@@ -422,7 +449,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:uhcal:d69093dd-0604-488d-9af9-c282c922e92f:20270226T0800@uh-computing-e
  vents
-DTSTAMP:20261215T155759Z
+DTSTAMP:20261215T160220Z
 DTSTART:20270226T140000Z
 DTEND:20270226T210000Z
 SUMMARY:Workforce of the Future: Robotics in Energy
@@ -440,5 +467,54 @@ DESCRIPTION:Workforce of the Future: Robotics in Energy connects students\,
  nPosted by: EI - Energy\n\nhttps://www.uh.edu/calendar/#event-details/d690
  93dd-0604-488d-9af9-c282c922e92f
 CATEGORIES:event,AI & ML,Vision & Robotics,Education
+END:VEVENT
+BEGIN:VEVENT
+UID:bauer-disc:dd2050b518946cbf@uh-computing-events
+DTSTAMP:20261215T160220Z
+DTSTART:20270303T163000Z
+DTEND:20270303T180000Z
+SUMMARY:Pricing in the Age of AI
+LOCATION:TBD
+URL:https://www.bauer.uh.edu/departments/disc/seminars/
+DESCRIPTION:Bauer DISC Research Seminar. Speaker: Maxime Cohen\, Scale AI C
+ hair Professor and the Academic Director of the Bensadoun School of Retail
+  Management at McGill University\n\nHow is AI transforming pricing decisio
+ ns\, and what opportunities\, challenges\, and risks does this transformat
+ ion bring? This book traces the evolution of pricing from traditional appr
+ oaches to today's AI-powered strategies\, showing how big data\, machine l
+ earning\, and generative AI are reshaping the way organizations set prices
+ . Pricing decisions can now be adjusted in real time\, personalized to ind
+ ividual consumers\, and optimized at an unprecedented scale. The book exam
+ ines the behavioral principles underlying modern pricing\, explores how AI
+  enables managers to automate and enhance pricing decisions\, and discusse
+ s the ethical\, legal\, and societal challenges raised by these innovation
+ s\, including concerns about competition\, consumer protection\, and discr
+ imination. Ultimately\, the book argues that AI is not merely changing how
+  prices are set—it is redefining the role of pricing itself\, requiring 
+ organizations to balance profitability\, fairness\, and consumer trust.\n\
+ nPosted by: Bauer - DISC\n\nhttps://www.bauer.uh.edu/departments/disc/semi
+ nars/
+CATEGORIES:seminar,AI & ML
+END:VEVENT
+BEGIN:VEVENT
+UID:bauer-disc:9df34bcf854cf27e@uh-computing-events
+DTSTAMP:20261215T160220Z
+DTSTART:20270305T163000Z
+DTEND:20270305T180000Z
+SUMMARY:AI × OM: Decode\, Distill\, Design\, Discover
+LOCATION:Melcher Hall 118
+URL:https://www.bauer.uh.edu/departments/disc/seminars/
+DESCRIPTION:Bauer DISC Research Seminar. Speaker: Ming Hu\, Distinguished P
+ rofessor of Business Operations and Analytics at the University of Toronto
+ \n\nI will discuss a few research directions at the intersection of AI and
+  operations management. I will begin with the technical foundations of LLM
+ s and their connections to operational optimization and AI simulation. I w
+ ill then discuss stylized models of new economic and operational dynamics 
+ arising from AI use\, illustrated by conversational purchasing. Next\, I w
+ ill consider how OR formulations can guide agent design and implementation
+ . Finally\, I will share experiences using AI to tackle classical open pro
+ blems in stochastic inventory theory.\n\nPosted by: Bauer - DISC\n\nhttps:
+ //www.bauer.uh.edu/departments/disc/seminars/
+CATEGORIES:seminar,AI & ML,Data Science,NLP
 END:VEVENT
 END:VCALENDAR
