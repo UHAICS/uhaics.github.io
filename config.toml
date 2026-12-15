@@ -1,0 +1,75 @@
+# UH Computing & AI Events: aggregator configuration.
+
+[site]
+title = "UH Computing & AI Events"
+base_url = "https://uhaics.github.io/"   # used in RSS and subscribe links
+repo_url = "https://github.com/uhaics/uhaics.github.io"   # enables the "Suggest an event" link
+archive_days = 365   # how long past events stay on the site
+
+[classifier]
+include_threshold = 0.5
+llm_lower_bound = 0.25   # rule scores in [0.25, 0.5) are sent to the LLM, when enabled
+# Everything these units post is considered relevant (unless excluded below).
+trusted_units = [
+  "NSM - CS",
+  "UIT - AI Events & Training",
+  "DOR - HPE DSI",
+]
+# Units that host some computing/AI events (Honors research, Bauer, research office, innovation):
+# with the LLM enabled, all their events are reviewed; with rules only, they need a keyword match.
+review_unit_patterns = [
+  "^Honors", "^DOR - ", "^EI - (Innovation|Startups)$", "^Graduate School$", "^Provost - FED$",
+  "^NSM$", "^NSM - Math",
+]
+review_title_patterns = ["Bauer", "Honors", "Undergraduate Research", "Hackathon", "Innovation"]
+exclude_title_patterns = [
+  "commencement",
+  "graduation",
+  "\\bpriority registration\\b",
+  "research competency exam",
+]
+
+[classifier.llm]
+# OpenAI-compatible chat endpoint, e.g. vLLM / Ollama on babylon.
+# Environment variables LLM_BASE_URL and LLM_MODEL override these values;
+# the API key (if any) is read from the variable named by api_key_env.
+enabled = false
+base_url = "http://localhost:8000/v1"
+model = ""
+api_key_env = "LLM_API_KEY"
+mode = "borderline"   # "borderline": only uncertain items; "all": every candidate
+timeout = 120
+
+# ---------------------------------------------------------------- sources
+
+[[source]]
+# UH-wide public calendar. Departments (CS, Honors, Research, UIT, ...) are categories in it,
+# so we read everything and let the classifier decide.
+name = "uh-calendar"
+type = "moderncampus"
+calendar_id = "a5416dfe-c9ae-4be3-a3e0-f4dbf2a14e34"
+days_back = 14
+days_ahead = 180
+event_url = "https://www.uh.edu/calendar/#event-details/{id}"
+# Units that never post computing events; skipping them saves LLM calls.
+exclude_category_patterns = [
+  "^Athletics$", "^Parking$", "^KGMCA", "^Cullen Performance Hall$", "^NSO - ", "^CP - ",
+  "^AA - ", "Test", "^EI - Demo$", "^HR - Benefits$", "^DSA - (Recreation|Homecoming|Frontier Fiesta|SHRL)$",
+]
+
+[source.category_urls]
+"NSM - CS" = "https://www.uh.edu/nsm/computer-science/events/calendar/index.php#event-details/{id}"
+"DOR - HPE DSI" = "https://www.uh.edu/research/calendar/#event-details/{id}"
+"DOR - Research" = "https://www.uh.edu/research/calendar/#event-details/{id}"
+
+[[source]]
+# Cullen College of Engineering: ECE, Engineering Technology (computer engineering tech), IST, ...
+name = "cullen-engineering"
+type = "cullen"
+url = "https://www.egr.uh.edu/events"
+
+[[source]]
+# Hand-entered events for units without a usable feed (Bauer, student orgs, ...).
+name = "manual"
+type = "manual"
+path = "manual_events.toml"

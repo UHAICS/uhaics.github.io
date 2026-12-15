@@ -1,0 +1,429 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//uh-computing-events//aggregator//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UH Computing & AI Events
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:uhcal:4d94f0b8-75b7-428f-b1cb-07054fe45f6a:20261203T1000@uh-computing-e
+ vents
+DTSTAMP:20261215T154939Z
+DTSTART:20261203T160000Z
+DTEND:20261203T190000Z
+SUMMARY:Microsoft Agent-a-thon: Level 1 Explorer – Build your first AI Ag
+ ent
+URL:https://www.uh.edu/calendar/#event-details/4d94f0b8-75b7-428f-b1cb-0705
+ 4fe45f6a
+DESCRIPTION:Ready to build your first AI agent? In this live\, hands-on vir
+ tual event\, learn how to create an AI agent using Agent Builder in Micros
+ oft 365 Copilot\, no coding required. Complete pre-event learning to prepa
+ re\, then build alongside Microsoft experts during the live Agent-a-thon a
+ nd gain practical experience creating an agent you can put to work. Access
+  pre-learning here: aka.ms/FounderzRegister\n\nPosted by: UIT - AI Events 
+ & Training\n\nhttps://www.uh.edu/calendar/#event-details/4d94f0b8-75b7-428
+ f-b1cb-07054fe45f6a
+CATEGORIES:workshop,AI & ML
+END:VEVENT
+BEGIN:VEVENT
+UID:uhcal:3464c43e-10e6-46c7-b2fb-3f0a87b9d81e:20261203T1000@uh-computing-e
+ vents
+DTSTAMP:20261215T154939Z
+DTSTART:20261203T160000Z
+DTEND:20261203T190000Z
+SUMMARY:Microsoft Agent-a-thon: Level 2 Explorer – Build powerful AI Agen
+ ts
+URL:https://www.uh.edu/calendar/#event-details/3464c43e-10e6-46c7-b2fb-3f0a
+ 87b9d81e
+DESCRIPTION:Put your Copilot Studio skills into practice during this hands-
+ on virtual Agent-a-thon. Build no-code AI agents\, tackle real-world chall
+ enges\, and get support from Microsoft experts while learning how agents c
+ an streamline work and processes. Pre-event learning is required so attend
+ ees are ready to build during the live session. Access pre-learning here: 
+ https://aka.ms/FounderzRegister\n\nPosted by: UIT - AI Events & Training\n
+ \nhttps://www.uh.edu/calendar/#event-details/3464c43e-10e6-46c7-b2fb-3f0a8
+ 7b9d81e
+CATEGORIES:workshop,AI & ML
+END:VEVENT
+BEGIN:VEVENT
+UID:uhcal:7f55f120-b09d-4738-8b75-72eb7724accb:20261203T1200@uh-computing-e
+ vents
+DTSTAMP:20261215T154939Z
+DTSTART:20261203T180000Z
+DTEND:20261203T190000Z
+SUMMARY:AI at Work: Copilot and Agents Inside Finance
+URL:https://www.uh.edu/calendar/#event-details/7f55f120-b09d-4738-8b75-72eb
+ 7724accb
+DESCRIPTION:See how Microsoft teams are putting Microsoft 365 Copilot and a
+ gents to work in finance. Through live demonstrations\, explore real workf
+ lows\, the prompts behind them\, lessons learned\, and practical approache
+ s for identifying high-value opportunities and building long-term adoption
+ .\n\nPosted by: UIT - AI Events & Training\n\nhttps://www.uh.edu/calendar/
+ #event-details/7f55f120-b09d-4738-8b75-72eb7724accb
+CATEGORIES:workshop,AI & ML
+END:VEVENT
+BEGIN:VEVENT
+UID:uhcal:abe31027-71ba-48f0-a5ee-7dc1f57b1b0b:20261204T1100@uh-computing-e
+ vents
+DTSTAMP:20261215T154939Z
+DTSTART:20261204T170000Z
+DTEND:20261204T180000Z
+SUMMARY:[Seminar] Formal Verification of Numerical Methods
+LOCATION:PGH - Philip Guthrie Hoffman Hall 563
+URL:https://www.uh.edu/nsm/computer-science/events/calendar/index.php#event
+ -details/abe31027-71ba-48f0-a5ee-7dc1f57b1b0b
+DESCRIPTION:Details Friday\, December 4\, 2026 11:00 AM - 12:00 PM PGH 563 
+ Speaker Jean-Baptiste Jeannin\, University of Michigan Abstract: The behav
+ ior of physical systems is typically modeled using differential equations\
+ , which are often too complex to solve analytically. In practical problems
+ \, these equations are discretized on a computational domain\, and numeric
+ al solutions are computed using various numerical methods. In this talk I 
+ will present our ongoing effort on providing end-to-end formal guarantees\
+ , in the Rocq theorem prover\, of the correctness\, accuracy and convergen
+ ce of certain numerical methods. I will first present our formalization of
+  the Lax equivalence theorem\, which links the solutions of the differenti
+ al equation\, and of the associated finite difference equation. I will the
+ n show our formalization of the Jacobi iterative method for solving linear
+  systems\, and ongoing efforts on formalizing the more modern Block Jacobi
+  and Conjugate Gradient methods. These formalizations are machine-checked 
+ in Rocq\, and accurate with respect to the C semantics and the IEEE floati
+ ng-point arithmetic. Finally\, I will present a method to probabilisticall
+ y bound floating-point errors using concentration inequalities. About the 
+ Speaker: Jean-Baptiste Jeannin is an Associate Professor of Aerospace Engi
+ neering at the University of Michigan\, where he is also affiliated with C
+ omputer Science and Engineering. His research interests are in programming
+  languages and formal verification\, with a particular focus on formal ver
+ ification of numerical methods\, and on formal verification of aerospace a
+ nd cyber-physical systems. He holds a Ph.D. in computer science from Corne
+ ll University.\n\nPosted by: NSM - CS\n\nhttps://www.uh.edu/nsm/computer-s
+ cience/events/calendar/index.php#event-details/abe31027-71ba-48f0-a5ee-7dc
+ 1f57b1b0b
+CATEGORIES:seminar,Theory
+END:VEVENT
+BEGIN:VEVENT
+UID:uhcal:70e05a28-3c7f-43e9-8d52-d3736595a5ba:20261204T1300@uh-computing-e
+ vents
+DTSTAMP:20261215T154939Z
+DTSTART:20261204T190000Z
+DTEND:20261204T200000Z
+SUMMARY:[Proposal Defense] Course-Grounded\, Expertise-Tailored LLM Tutorin
+ g for Introductory Programming
+LOCATION:PGH - Philip Guthrie Hoffman Hall 392
+URL:https://www.uh.edu/nsm/computer-science/events/calendar/index.php#event
+ -details/70e05a28-3c7f-43e9-8d52-d3736595a5ba
+DESCRIPTION:In Partial Fulfillment of the Requirements for the Degree of Do
+ ctor of Philosophy Somaia Alhazmi will defend her proposal Course-Grounded
+ \, Expertise-Tailored LLM Tutoring for Introductory Programming Abstract L
+ arge language model (LLM) tools are rapidly entering programming courses\,
+  but most answer every student the same way and readily produce complete c
+ ode. For novices\, generic answers may use unfamiliar terminology or skip 
+ the productive struggle that learning to program requires. Instructors\, m
+ eanwhile\, want AI help that follows how their course teaches the material
+  and matches what students have learned so far. To personalize tutoring wh
+ ile keeping pedagogical guardrails\, this research extends CodeHelp\, a tu
+ tor that guides without writing code\, with student-selected expertise lev
+ els and retrieval-augmented generation that grounds responses in the cours
+ e textbook. Completed work includes a deployment in three introductory pro
+ gramming course sections at the University of Houston\, where students rat
+ ed responses as clear and course-aligned\, and a preliminary comparison of
+  textbook-grounded and ungrounded responses. Proposed work will have instr
+ uctors and students compare responses with and without textbook grounding 
+ at different expertise levels to derive design principles for course-aware
+ \, expertise-tailored AI tutors. Biography Somaia Alhazmi is a Ph.D. stude
+ nt in the Department of Computer Science at the University of Houston\, ad
+ vised by Dr. Jaspal Subhlok\, and a Lecturer in the Department of Computer
+  Science at Najran University\, Saudi Arabia. She holds a B.S. in Computer
+  Science from Taibah University\, Saudi Arabia\, and an M.S. in Computer S
+ cience from the University of Colorado\, USA. Her research focuses on cust
+ omized AI tutors for introductory computer science courses and on how stud
+ ents engage with them. She designs tutors that tailor responses to each st
+ udent’s expertise level\, ground them in course materials\, and use guar
+ drails so the tutor guides student\n\nPosted by: NSM - CS\n\nhttps://www.u
+ h.edu/nsm/computer-science/events/calendar/index.php#event-details/70e05a2
+ 8-3c7f-43e9-8d52-d3736595a5ba
+CATEGORIES:defense,AI & ML,NLP,Education
+END:VEVENT
+BEGIN:VEVENT
+UID:uhcal:10ddd5dc-ccc5-4bfd-8efb-bf815140b52c:20261207T1000@uh-computing-e
+ vents
+DTSTAMP:20261215T154939Z
+DTSTART:20261207T160000Z
+DTEND:20261207T200000Z
+SUMMARY:AI and Data Science Showcase
+LOCATION:PGH - Philip Guthrie Hoffman Hall 563
+URL:https://www.uh.edu/nsm/computer-science/events/calendar/index.php#event
+ -details/10ddd5dc-ccc5-4bfd-8efb-bf815140b52c
+DESCRIPTION:Hosted by the Department of Computer Science and the HPE Data S
+ cience Institute\, the AI and Data Science Showcase recognizes outstanding
+  young researchers who have shown a commitment to the fields of computing 
+ and data science. All team members must be undergraduate students or gradu
+ ate students\, currently enrolled within the University of Houston System.
+  Students from all academic disciplines are welcome. Cross-disciplinary te
+ ams and projects employing artificial intelligence\, machine learning\, de
+ ep learning\, and neural networks are especially encouraged. Registration 
+ Deadline: Sunday\, November 1\, 2026. Event Date: Monday\, December 7\, 20
+ 26. Visit https://hpedsi.uh.edu/partnerships/sponsored-events/data-science
+ -showcase for details and to register.\n\nPosted by: NSM - CS\n\nhttps://w
+ ww.uh.edu/nsm/computer-science/events/calendar/index.php#event-details/10d
+ dd5dc-ccc5-4bfd-8efb-bf815140b52c
+CATEGORIES:showcase,AI & ML,Data Science,Education
+END:VEVENT
+BEGIN:VEVENT
+UID:uhcal:d4365d8c-350b-46b2-a9b2-6a315b6ae8d8:20261208T1000@uh-computing-e
+ vents
+DTSTAMP:20261215T154939Z
+DTSTART:20261208T160000Z
+DTEND:20261208T170000Z
+SUMMARY:Faculty AI Sandbox: Kristi Santi
+LOCATION:Zoom
+URL:https://www.uh.edu/calendar/#event-details/d4365d8c-350b-46b2-a9b2-6a31
+ 5b6ae8d8
+DESCRIPTION:Join Dr. Kristi Santi\, Professor of Special Populations in the
+  Department of Educational Leadership and Policy Studies\, for a hands-on 
+ AI Sandbox designed to help faculty explore practical applications of arti
+ ficial intelligence in teaching and learning. Participants will engage wit
+ h an AI tool through guided activities and explore possibilities such as c
+ reating a personalized AI bot or using AI to support grading. This interac
+ tive session offers an opportunity to experiment\, learn\, and discover wa
+ ys AI can enhance faculty work. Tuesday\, December 8\, 2026 | 10:00 AM –
+  11:00 AM Join Zoom: https://us02web.zoom.us/j/89094881376\n\nPosted by: P
+ rovost - FED\n\nhttps://www.uh.edu/calendar/#event-details/d4365d8c-350b-4
+ 6b2-a9b2-6a315b6ae8d8
+CATEGORIES:event,AI & ML,Education
+END:VEVENT
+BEGIN:VEVENT
+UID:uhcal:1acf6c90-2580-407e-b944-04659a99472e:20261209T0800@uh-computing-e
+ vents
+DTSTAMP:20261215T154939Z
+DTSTART:20261209T140000Z
+DTEND:20261209T150000Z
+SUMMARY:High-value Copilot scenarios for teaching\, research\, and operatio
+ ns
+URL:https://www.uh.edu/calendar/#event-details/1acf6c90-2580-407e-b944-0465
+ 9a99472e
+DESCRIPTION:See where Microsoft Copilot can make a meaningful difference ac
+ ross higher education. This webinar explores practical AI scenarios for te
+ aching\, research\, professional services\, and university operations\, wi
+ th examples of how academic and administrative teams can use Copilot to su
+ pport their everyday work. Attendees will also learn how to identify high-
+ value opportunities for Copilot across different university roles.\n\nPost
+ ed by: UIT - AI Events & Training\n\nhttps://www.uh.edu/calendar/#event-de
+ tails/1acf6c90-2580-407e-b944-04659a99472e
+CATEGORIES:workshop,AI & ML,Education
+END:VEVENT
+BEGIN:VEVENT
+UID:uhcal:88ffac1d-37de-4c3b-9d96-5b3b30fe7b82:20261209T1200@uh-computing-e
+ vents
+DTSTAMP:20261215T154939Z
+DTSTART:20261209T180000Z
+DTEND:20261209T190000Z
+SUMMARY:AI at Work: Copilot and Agents Inside Executive Leadership
+URL:https://www.uh.edu/calendar/#event-details/88ffac1d-37de-4c3b-9d96-5b3b
+ 30fe7b82
+DESCRIPTION:Explore how leaders can move beyond AI experimentation and turn
+  Microsoft 365 Copilot and agents into meaningful business transformation.
+  Through live demonstrations and practical examples\, see how Microsoft le
+ aders identify high-value workflows\, guide adoption\, and measure impact 
+ while preparing their organizations for the future of work.\n\nPosted by: 
+ UIT - AI Events & Training\n\nhttps://www.uh.edu/calendar/#event-details/8
+ 8ffac1d-37de-4c3b-9d96-5b3b30fe7b82
+CATEGORIES:workshop,AI & ML
+END:VEVENT
+BEGIN:VEVENT
+UID:uhcal:53d5101b-c3d2-42c9-b1cc-c226b6dc862d:20261209T1300@uh-computing-e
+ vents
+DTSTAMP:20261215T154939Z
+DTSTART:20261209T190000Z
+DTEND:20261209T200000Z
+SUMMARY:Ask the Expert: How Microsoft AI is Transforming Finance
+URL:https://www.uh.edu/calendar/#event-details/53d5101b-c3d2-42c9-b1cc-c226
+ b6dc862d
+DESCRIPTION:Discover how Microsoft AI\, Copilot\, and Agentic ERP are helpi
+ ng finance teams automate routine work\, gain greater insights\, and make 
+ faster\, more strategic decisions. Join Microsoft experts for practical ex
+ amples and a look at the future of AI-powered finance.\n\nPosted by: UIT -
+  AI Events & Training\n\nhttps://www.uh.edu/calendar/#event-details/53d510
+ 1b-c3d2-42c9-b1cc-c226b6dc862d
+CATEGORIES:workshop,AI & ML
+END:VEVENT
+BEGIN:VEVENT
+UID:uhcal:65b4fa12-8a71-48ce-a544-34f52f390d82:20261210T1400@uh-computing-e
+ vents
+DTSTAMP:20261215T154939Z
+DTSTART:20261210T200000Z
+DTEND:20261210T210000Z
+SUMMARY:[Proposal Defense] Spectral-HGAI: A Continuous-Discrete Neuro-Symbo
+ lic Architecture for Compositional Sequence Reasoning and Cross-Domain Pro
+ cessing
+LOCATION:PGH - Philip Guthrie Hoffman Hall 550
+URL:https://www.uh.edu/nsm/computer-science/events/calendar/index.php#event
+ -details/65b4fa12-8a71-48ce-a544-34f52f390d82
+DESCRIPTION:In Partial Fulfillment of the Requirements for the Degree of Do
+ ctor of Philosophy Jeremy Easton-Marks will defend his proposal Spectral-H
+ GAI: A Continuous-Discrete Neuro-Symbolic Architecture for Compositional S
+ equence Reasoning and Cross-Domain Processing Abstract Current artificial 
+ intelligence systems can perform many complex tasks\, but they often strug
+ gle when they encounter new combinations of rules or need to apply what th
+ ey have learned across different types of data. Many systems depend on ext
+ ensive retraining or task-specific rules to handle these situations. Devel
+ oping AI that can recognize relationships\, adapt to unfamiliar problems\,
+  and work across different data types remains an important research challe
+ nge. Existing approaches have complementary limitations. Rule-based system
+ s follow clearly defined instructions and relationships\, but they often r
+ equire extensive manual programming and have difficulty adapting to new si
+ tuations. Deep learning systems\, including large language models\, recogn
+ ize patterns in large amounts of data\, yet struggle to maintain consisten
+ t relationships when problems involve several interacting rules or unfamil
+ iar combinations. Hybrid approaches that combine these methods often conti
+ nue to depend on conventional neural-network training. This dissertation i
+ nvestigates whether a different approach to AI can address these limitatio
+ ns. The central hypothesis is that data represented and processed through 
+ continuous mathematical relationships can support compositional reasoning\
+ , unsupervised structure learning\, and cross-domain processing without re
+ lying on conventional gradient-based backpropagation. To investigate this 
+ idea\, the project proposes Spectral-HGAI (Spectral Hierarchical Geometric
+  Architecture for Inference). The architecture represents concepts using c
+ omplex-valued mathematical structures that preserve important relationship
+ s as inputs are transformed\, combining these representations with continu
+ ous processes that organ\n\nPosted by: NSM - CS\n\nhttps://www.uh.edu/nsm/
+ computer-science/events/calendar/index.php#event-details/65b4fa12-8a71-48c
+ e-a544-34f52f390d82
+CATEGORIES:defense,AI & ML
+END:VEVENT
+BEGIN:VEVENT
+UID:uhcal:48d09e16-f06e-4931-8d87-ac7b80de0c83:20261210T1600@uh-computing-e
+ vents
+DTSTAMP:20261215T154939Z
+DTSTART:20261210T220000Z
+DTEND:20261210T230000Z
+SUMMARY:[Proposal Defense] 	Density Landscape Frameworks for Cluster Evalua
+ tion and Anomaly Drift Characterization
+LOCATION:PGH - Philip Guthrie Hoffman Hall 550
+URL:https://www.uh.edu/nsm/computer-science/events/calendar/index.php#event
+ -details/48d09e16-f06e-4931-8d87-ac7b80de0c83
+DESCRIPTION:In Partial Fulfillment of the Requirements for the Degree of Do
+ ctor of Philosophy Janet Anagli will defend her proposal Density Landscape
+  Frameworks for Cluster Evaluation and Anomaly Drift Characterization Abst
+ ract Evaluating unsupervised learning results remains challenging because 
+ of the lack of ground truth. Traditional clustering validation measures of
+ ten emphasize geometric properties that do not fully capture the underlyin
+ g density structure\, while existing drift detection methods primarily foc
+ us on changes in the overall data distribution rather than on the evolutio
+ n of anomalous patterns. The key idea of this dissertation is to associate
+  a density function with the dataset at hand\, which defines a density lan
+ dscape. Computational frameworks are developed that use this density lands
+ cape for cluster evaluation and anomaly drift characterization. First\, th
+ is research introduces Dataset Density Landscape Evaluation (DDLE)\, a fra
+ mework for assessing density-based clustering results against an explicit 
+ dataset density function estimated using Kernel Density Estimation (KDE). 
+ DDLE proposes density-oriented measures for evaluating intra-cluster densi
+ ty\, density variation\, inter-cluster separation\, and identified outlier
+ s. These measures support the Dataset Density Structure Index (DDSI)\, whi
+ ch combines normalized cluster density and separation into a single evalua
+ tion score. Experiments across seven datasets using DBSCAN\, OPTICS\, and 
+ MeanShift demonstrate DDLE's ability to provide complementary insights tha
+ t go beyond traditional clustering validation measures. Second\, this rese
+ arch introduces DriftScape\, a framework for quantifying and characterizin
+ g how anomalous regions in the attribute space emerge\, continue or disapp
+ ear. DriftScape combines density estimation\, Jensen-Shannon Divergence (J
+ SD)\, and Outlier Turnover Rate (OTR) to develop the Anomaly Drift Index (
+ ADI). A separate routine-change assessment helps distinguish anomaly drift
+  from changes in the overall\n\nPosted by: NSM - CS\n\nhttps://www.uh.edu/
+ nsm/computer-science/events/calendar/index.php#event-details/48d09e16-f06e
+ -4931-8d87-ac7b80de0c83
+CATEGORIES:defense,Data Science
+END:VEVENT
+BEGIN:VEVENT
+UID:uhcal:002ea220-4cda-48ed-ac6c-54a1151e993f:20261215T1200@uh-computing-e
+ vents
+DTSTAMP:20261215T154939Z
+DTSTART:20261215T180000Z
+DTEND:20261215T190000Z
+SUMMARY:AI at Work: Copilot and Agents Inside HR
+URL:https://www.uh.edu/calendar/#event-details/002ea220-4cda-48ed-ac6c-54a1
+ 151e993f
+DESCRIPTION:See AI at work inside HR. This session explores how Microsoft 3
+ 65 Copilot and agents can support employee self-service\, recruiting\, lea
+ rning\, workforce insights\, and more. Through live demonstrations and pra
+ ctical examples\, learn how Microsoft teams identify valuable AI opportuni
+ ties and move from experimentation to lasting adoption.\n\nPosted by: UIT 
+ - AI Events & Training\n\nhttps://www.uh.edu/calendar/#event-details/002ea
+ 220-4cda-48ed-ac6c-54a1151e993f
+CATEGORIES:workshop,AI & ML
+END:VEVENT
+BEGIN:VEVENT
+UID:uhcal:d78b7bb2-5047-487a-a644-85e68a774e7e:20261216T1300@uh-computing-e
+ vents
+DTSTAMP:20261215T154939Z
+DTSTART:20261216T190000Z
+DTEND:20261216T200000Z
+SUMMARY:Vibe Coding Basics: From Idea to Working Tool
+URL:https://www.uh.edu/calendar/#event-details/d78b7bb2-5047-487a-a644-85e6
+ 8a774e7e
+DESCRIPTION:Turn a small idea into a working tool with AI—no traditional 
+ coding background required. This practical session introduces vibe coding\
+ , from refining an idea and choosing a starting tool to testing and improv
+ ing your result with simulated feedback and adversarial review. Leave with
+  a clear mental model\, a first project to try\, and guidance on when an i
+ dea needs institutional review. An EDUCAUSE profile* is required for all r
+ egistrations. *Membership is organization-wide\, which means since Univers
+ ity of Houston is a member\, everyone has access to benefits. Simply log i
+ n or create an EDUCAUSE Profile account to access membership benefits toda
+ y.\n\nPosted by: UIT - AI Events & Training\n\nhttps://www.uh.edu/calendar
+ /#event-details/d78b7bb2-5047-487a-a644-85e68a774e7e
+CATEGORIES:workshop,AI & ML
+END:VEVENT
+BEGIN:VEVENT
+UID:uhcal:099b27b7-1ddc-4ba9-be88-1d376ac18043:20270127T1215@uh-computing-e
+ vents
+DTSTAMP:20261215T154939Z
+DTSTART:20270127T181500Z
+DTEND:20270127T191500Z
+SUMMARY:APeX Talk: Dr. Mim Rahimi - "Why Critical Minerals Matter for Ameri
+ ca's Energy and AI Future"
+LOCATION:MD Anderson Library Room 306 (Faculty Council Suite & via MS Teams
+ )
+URL:https://www.uh.edu/calendar/#event-details/099b27b7-1ddc-4ba9-be88-1d37
+ 6ac18043
+DESCRIPTION:Critical minerals are essential to modern life and to the syste
+ ms that will shape the future of the United States\, including national de
+ fense\, energy technologies\, and artificial intelligence infrastructure. 
+ Yet the domestic supply of many of these materials remains vulnerable to g
+ eopolitical risk\, import dependence\, and growing demand. At the same tim
+ e\, valuable mineral resources are often discarded in waste streams\, end-
+ of-life devices\, and industrial byproducts. These challenges create an ur
+ gent need for new approaches to recovering and refining critical minerals.
+  This talk will highlight why critical mineral recovery has emerged as a s
+ trategic research priority. It will introduce the broader supply-chain\, e
+ nvironmental\, and technological challenges and discuss how electrochemica
+ l approaches may offer new opportunities to recover critical minerals with
+  lower chemical demand\, greater tunability\, and better compatibility wit
+ h a more sustainable energy future.\n\nPosted by: Faculty Council\n\nhttps
+ ://www.uh.edu/calendar/#event-details/099b27b7-1ddc-4ba9-be88-1d376ac18043
+CATEGORIES:seminar,AI & ML
+END:VEVENT
+BEGIN:VEVENT
+UID:uhcal:d69093dd-0604-488d-9af9-c282c922e92f:20270226T0800@uh-computing-e
+ vents
+DTSTAMP:20261215T154939Z
+DTSTART:20270226T140000Z
+DTEND:20270226T210000Z
+SUMMARY:Workforce of the Future: Robotics in Energy
+LOCATION:Student Center South - Houston Room
+URL:https://www.uh.edu/calendar/#event-details/d69093dd-0604-488d-9af9-c282
+ c922e92f
+DESCRIPTION:Workforce of the Future: Robotics in Energy connects students\,
+  educators\, and industry professionals to explore how robotics\, AI\, and
+  automation are transforming energy. From autonomous inspection robots and
+  intelligent operations to maintenance & repair\, attendees will discover 
+ the technologies shaping the future and the skills needed to lead it. Whet
+ her you're a student considering your career path or an industry professio
+ nal driving innovation\, this event offers a unique opportunity to learn\,
+  connect\, and be part of the next generation of energy transformation.\n\
+ nPosted by: EI - Energy\n\nhttps://www.uh.edu/calendar/#event-details/d690
+ 93dd-0604-488d-9af9-c282c922e92f
+CATEGORIES:event,AI & ML,Vision & Robotics,Education
+END:VEVENT
+END:VCALENDAR

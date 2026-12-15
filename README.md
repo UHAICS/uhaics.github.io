@@ -1,0 +1,95 @@
+# UH Computing & AI Events
+
+A listing of seminars, thesis defenses, workshops and student events on computing
+and artificial intelligence at the University of Houston, published on GitHub Pages.
+
+```
+babylon (cron, every 6 h)                       GitHub
+┌──────────────────────────────────────────┐   ┌───────────────────────────┐
+│ scripts/publish.sh                        │   │ main branch               │
+│   python -m aggregator run                │   │   docs/        ← Pages    │
+│     fetch    sources (config.toml)        │──▶│   docs/data/events.json   │
+│     classify rules + optional LLM         │   │   docs/data/events.ics    │
+│     dedupe, merge with archive            │   │   docs/data/feed.xml      │
+│     write    docs/data/*                  │   │   docs/data/status.json   │
+│   git commit + push (only if changed)     │   └───────────────────────────┘
+└──────────────────────────────────────────┘
+```
+
+The site (`docs/index.html`, `app.js`, `style.css`) is static: it reads
+`data/events.json` and offers search, filters by type and topic, past/upcoming,
+a subscribable calendar (`events.ics`) and an RSS feed of newly announced events.
+
+Python ≥ 3.11, standard library only: nothing to install.
+
+## Sources
+
+| Source | What it covers | How |
+|---|---|---|
+| `uh-calendar` | The UH-wide public calendar: CS (seminars, defenses, showcases), UIT AI Events & Training, HPE Data Science Institute, Research, Honors College, Provost, innovation, … (≈150 units) | JSON API behind the calendar widget on uh.edu: `api.calendar.moderncampus.net/pubcalendar/<id>/events` |
+| `cullen-engineering` | All Cullen College of Engineering departments: ECE, Engineering Technology (computer engineering tech), IST, … | Parses the table at `egr.uh.edu/events` |
+| `manual` | Anything without a feed | `manual_events.toml` |
+
+Notes from the source survey (Dec 2026):
+
+- The CS department's old Google Calendar ICS stopped being updated in April 2025;
+  CS now posts to the UH calendar under category `NSM - CS`, which this reads.
+- ECE's own seminars page (`ece.uh.edu/research/seminars`) is stale; ECE events go to the Cullen table.
+- **Bauer College of Business** has no public feed: its calendar requires login and its events
+  pages are rendered client-side. Some Bauer events appear in the UH calendar; others need to be
+  added to `manual_events.toml` (or ask Bauer's web team for an RSS/ICS feed).
+- The UH Newsroom RSS (`uh.edu/news-events/rss.xml`) is currently empty, so news isn't aggregated yet.
+
+## Classification
+
+`aggregator/classify.py` scores each event:
+
+- **trusted units** (`NSM - CS`, `UIT - AI Events & Training`, `DOR - HPE DSI`): kept unless excluded
+- AI terms in the title → kept; computing terms in the title → kept
+- AI/computing terms only in the description → *borderline*
+- events from **review units** (Honors, Research, innovation, Graduate School, …) or with
+  "Bauer", "Honors", "Hackathon" … in the title → *borderline* even without keywords
+- `exclude_title_patterns` (commencement, …) → dropped
+
+With rules only, borderline items are dropped. With the LLM enabled, borderline items are
+sent to an OpenAI-compatible endpoint, which decides whether they're relevant and assigns topics.
+Judgements are cached in `state/llm_cache.json`, so each event is only sent once.
+
+```toml
+[classifier.llm]
+enabled = true
+base_url = "http://localhost:8000/v1"   # vLLM / Ollama (http://localhost:11434/v1) / llama.cpp on babylon
+model = "Qwen/Qwen2.5-7B-Instruct"
+mode = "borderline"                     # or "all" to also re-tag topics of kept events
+```
+
+## Running
+
+```bash
+python3 -m aggregator run            # writes docs/data/
+python3 -m aggregator run --no-llm   # rules only
+python3 -m unittest discover -s tests -t .
+python3 -m http.server -d docs 8000  # preview at http://localhost:8000
+```
+
+Exit code 2 means at least one source failed or returned nothing. Outputs are still written,
+and a failed source's upcoming events are carried over from the previous run, so the site never empties.
+
+## Deploying on babylon
+
+1. Create the GitHub repo, push, and enable **Settings → Pages → Deploy from branch → `main` / `docs`**.
+   Fill in `site.base_url` and `site.repo_url` in `config.toml`.
+2. On babylon: clone the repo with push access (a repository **deploy key with write access** is simplest).
+3. Optional: put `LLM_BASE_URL`, `LLM_MODEL` (and `LLM_API_KEY`) in `state/env`, and set
+   `classifier.llm.enabled = true`.
+4. Add the cron job (see the header of `scripts/publish.sh`). With `MAILTO` set, cron emails
+   warnings about unhealthy sources.
+
+## Maintenance
+
+- **Missing event:** visitors use "Suggest an event" (GitHub issue form) → add it to `manual_events.toml`.
+- **New source:** add a `[[source]]` to `config.toml`; for a new format, add an adapter in
+  `aggregator/sources/` (a `fetch(cfg, now, root) -> list[Event]` function) and register it in `sources/__init__.py`.
+- **Wrong inclusions/exclusions:** adjust `trusted_units`, `review_unit_patterns`,
+  `exclude_title_patterns`, or the term lists in `classify.py`; add a test case in `tests/`.
+- `docs/data/status.json` shows per-source counts and errors for the latest run.

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UH Computing &amp; AI Events</title>
+  <meta name="description" content="Seminars, defenses, workshops and student events on computing and artificial intelligence at the University of Houston, collected from campus calendars.">
+  <link rel="alternate" type="application/rss+xml" title="UH Computing & AI Events" href="data/feed.xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <h1>UH Computing &amp; AI Events</h1>
+      <p class="lede">Seminars, thesis defenses, workshops and student events on computing and artificial intelligence across the University of Houston, collected automatically from campus calendars.</p>
+      <div class="subscribe">
+        <a class="btn primary" id="webcal" href="data/events.ics">Subscribe in your calendar</a>
+        <a class="btn" href="data/events.ics" download>Download .ics</a>
+        <a class="btn" href="data/feed.xml">RSS</a>
+      </div>
+      <p class="updated" id="updated" aria-live="polite"></p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="controls" aria-label="Filters">
+      <div class="row">
+        <label class="search">
+          <span class="sr-only">Search events</span>
+          <input id="q" type="search" placeholder="Search titles, speakers, departments…" autocomplete="off">
+        </label>
+        <div class="segmented" role="group" aria-label="Time range">
+          <button type="button" data-when="upcoming" aria-pressed="true">Upcoming</button>
+          <button type="button" data-when="past" aria-pressed="false">Past</button>
+        </div>
+      </div>
+      <div class="chips" id="kinds" role="group" aria-label="Event type"></div>
+      <div class="chips" id="topics" role="group" aria-label="Topic"></div>
+    </section>
+
+    <p class="count" id="count" aria-live="polite"></p>
+    <div id="list"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>An unofficial, student-maintained listing. Always confirm details on the linked event page.
+        Sources: the <a href="https://www.uh.edu/calendar/">UH calendar</a> and the
+        <a href="https://www.egr.uh.edu/events">Cullen College of Engineering events</a> page, plus manually added events.
+        <span id="suggest"></span></p>
+    </div>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

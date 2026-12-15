@@ -1,0 +1,129 @@
+"""fetch → classify → dedupe → merge with archive → write outputs."""
+
+from __future__ import annotations
+
+import json
+import logging
+import re
+import time
+from datetime import datetime, timedelta
+from pathlib import Path
+
+from . import output
+from .classify import LLMClassifier, classify
+from .model import TZ, Event
+from .sources import ADAPTERS
+
+log = logging.getLogger(__name__)
+
+
+def _norm_title(t: str) -> str:
+    t = re.sub(r"^\s*\[[^\]]*\]\s*", "", t.lower())  # drop "[Seminar]" style prefixes
+    t = re.sub(r"^(seminar|defense|proposal defense|webinar)\s*[:\-]\s*", "", t)
+    return re.sub(r"[^a-z0-9]+", " ", t).strip()[:60]
+
+
+def dedupe(events: list[Event]) -> list[Event]:
+    """Merge cross-listed copies of the same event (same normalized title on the same day)."""
+    best: dict[tuple, Event] = {}
+    for e in events:
+        key = (_norm_title(e.title), e.start.date())
+        cur = best.get(key)
+        if cur is None:
+            e.sources = sorted({*e.sources, e.source})
+            best[key] = e
+            continue
+        winner, other = (e, cur) if (e.relevance, len(e.description)) > (cur.relevance, len(cur.description)) else (cur, e)
+        winner.sources = sorted({*cur.sources, e.source})
+        winner.topics = sorted({*winner.topics, *other.topics})
+        seen = [x for x in (cur.first_seen, e.first_seen) if x]
+        winner.first_seen = min(seen) if seen else ""
+        best[key] = winner
+    return list(best.values())
+
+
+def _load_previous(path: Path) -> list[Event]:
+    if not path.exists():
+        return []
+    try:
+        return [Event.from_dict(d) for d in json.loads(path.read_text())["events"]]
+    except Exception as e:
+        log.warning("could not read previous %s: %s", path, e)
+        return []
+
+
+def run(config: dict, root: Path, out_dir: Path, use_llm: bool = True, now: datetime | None = None) -> dict:
+    now = now or datetime.now(TZ)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    ccfg = config.get("classifier", {})
+    status = {"generated": now.isoformat(), "sources": {}}
+
+    fetched: list[Event] = []
+    failed_sources: set[str] = set()
+    for src in config.get("source", []):
+        name, t0 = src["name"], time.monotonic()
+        try:
+            evs = ADAPTERS[src["type"]](src, now, root)
+            fetched += evs
+            status["sources"][name] = {"ok": True, "fetched": len(evs)}
+            if not evs and src["type"] != "manual":
+                status["sources"][name]["warning"] = "returned 0 events"
+        except Exception as e:
+            log.error("source %s failed: %s", name, e)
+            failed_sources.add(name)
+            status["sources"][name] = {"ok": False, "error": str(e)[:300]}
+        status["sources"][name]["seconds"] = round(time.monotonic() - t0, 1)
+
+    llm = None
+    llm_cfg = ccfg.get("llm", {})
+    if use_llm and llm_cfg.get("enabled"):
+        llm = LLMClassifier(llm_cfg, root / "state" / "llm_cache.json")
+    kept = classify(fetched, ccfg, llm)
+    if llm:
+        llm.save()
+        status["llm"] = {"calls": llm.calls, "errors": llm.errors, "model": llm.model}
+    for src_name, s in status["sources"].items():
+        if s.get("ok"):
+            s["kept"] = sum(1 for e in kept if e.source == src_name)
+
+    # Merge with the previously published list: keep first_seen dates, keep the
+    # archive of past events, and keep a failed source's events until it recovers.
+    data_path = out_dir / "events.json"
+    previous = {e.uid: e for e in _load_previous(data_path)}
+    # On the very first build nothing is "new": backdate so the site's New badge stays meaningful.
+    seen_now = now.isoformat() if previous else (now - timedelta(days=30)).isoformat()
+    for e in kept:
+        e.first_seen = previous[e.uid].first_seen if e.uid in previous and previous[e.uid].first_seen else seen_now
+    new_uids = {e.uid for e in kept}
+    archive_cutoff = now - timedelta(days=config.get("site", {}).get("archive_days", 365))
+    carried = 0
+    for uid, e in previous.items():
+        if uid in new_uids:
+            continue
+        past = e.start < now - timedelta(days=1)
+        if (past and e.start >= archive_cutoff) or (not past and e.source in failed_sources):
+            kept.append(e)
+            carried += 1
+    status["carried_over"] = carried
+
+    events = sorted(dedupe(kept), key=lambda e: (e.start, e.title))
+    status["total"] = len(events)
+    status["upcoming"] = sum(1 for e in events if e.start >= now - timedelta(hours=3))
+
+    site = config.get("site", {})
+    title = site.get("title", "UH Computing & AI Events")
+    meta = {
+        "title": title,
+        "generated": now.isoformat(),
+        "timezone": str(TZ),
+        "repo_url": site.get("repo_url", ""),
+        "site_url": site.get("base_url", ""),
+    }
+    output.write_json(data_path, events, meta)
+    recent = [e for e in events if e.start >= now - timedelta(days=30)]
+    (out_dir / "events.ics").write_text(output.to_ics(recent, title, now), newline="")
+    upcoming = [e for e in events if e.start >= now]
+    newest = sorted(upcoming, key=lambda e: e.first_seen, reverse=True)[:60]
+    (out_dir / "feed.xml").write_text(output.to_rss(newest, title, site.get("base_url", ""), now))
+    (out_dir / "status.json").write_text(json.dumps(status, indent=1))
+    return status

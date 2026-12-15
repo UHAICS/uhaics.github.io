@@ -1,0 +1,44 @@
+name: Suggest an event
+description: Add a computing / AI event at UH that the listing is missing.
+title: "[Event] "
+labels: ["event-submission"]
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Event title
+    validations:
+      required: true
+  - type: input
+    id: when
+    attributes:
+      label: Date and time
+      placeholder: "2027-02-12 11:30–12:45"
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Location
+      placeholder: "PGH 232, or Zoom"
+  - type: input
+    id: host
+    attributes:
+      label: Host (department, college, or student organization)
+      placeholder: "Bauer College of Business, ACM@UH, Honors College, …"
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Link to the event page
+  - type: textarea
+    id: description
+    attributes:
+      label: Description / abstract
+  - type: checkboxes
+    id: recurring
+    attributes:
+      label: Source
+      options:
+        - label: This host posts events regularly; consider adding their page as an automatic source.

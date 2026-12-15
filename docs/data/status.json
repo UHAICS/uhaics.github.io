@@ -1,0 +1,26 @@
+{
+ "generated": "2026-12-15T09:49:39.389566-06:00",
+ "sources": {
+  "uh-calendar": {
+   "ok": true,
+   "fetched": 463,
+   "seconds": 2.1,
+   "kept": 16
+  },
+  "cullen-engineering": {
+   "ok": true,
+   "fetched": 31,
+   "seconds": 0.1,
+   "kept": 0
+  },
+  "manual": {
+   "ok": true,
+   "fetched": 0,
+   "seconds": 0.0,
+   "kept": 0
+  }
+ },
+ "carried_over": 0,
+ "total": 16,
+ "upcoming": 4
+}

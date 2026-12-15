@@ -1,0 +1,14 @@
+# Events added by hand: for units with no machine-readable feed (e.g. Bauer College
+# of Business, student organizations) or anything the automatic sources miss.
+# Manual events are always listed. Times are Houston local time unless an offset is given.
+#
+# [[event]]
+# title = "Bauer Seminar: AI in Financial Markets"
+# start = 2027-02-12T11:30:00
+# end = 2027-02-12T12:45:00
+# location = "Melcher Hall 365"
+# unit = "Bauer College of Business"
+# url = "https://www.bauer.uh.edu/research/seminars/"
+# kind = "seminar"            # seminar | defense | workshop | competition | showcase | career | event
+# description = "Optional abstract."
+# tags = ["business", "finance"]
