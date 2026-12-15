@@ -11,22 +11,7 @@
   --chip-on-ink: #ffffff;
   --new: #0f766e;
   --radius: 10px;
-  color-scheme: light dark;
-}
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #121110;
-    --surface: #1c1a19;
-    --text: #f5f5f4;
-    --muted: #a8a29e;
-    --line: #2e2b29;
-    --accent: #f05a62;
-    --accent-ink: #1c1917;
-    --chip: #262321;
-    --chip-on: #f5f5f4;
-    --chip-on-ink: #1c1917;
-    --new: #5eead4;
-  }
+  color-scheme: light;
 }
 * { box-sizing: border-box; }
 body {
