@@ -10,7 +10,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 from . import output
-from .classify import LLMClassifier, classify
+from .classify import TOPICS, LLMClassifier, classify
 from .model import TZ, Event
 from .sources import ADAPTERS
 
@@ -35,7 +35,8 @@ def dedupe(events: list[Event]) -> list[Event]:
             continue
         winner, other = (e, cur) if (e.relevance, len(e.description)) > (cur.relevance, len(cur.description)) else (cur, e)
         winner.sources = sorted({*cur.sources, e.source})
-        winner.topics = sorted({*winner.topics, *other.topics})
+        merged = {*winner.topics, *other.topics}
+        winner.topics = [t for t in TOPICS if t in merged]  # canonical order, so output is stable
         seen = [x for x in (cur.first_seen, e.first_seen) if x]
         winner.first_seen = min(seen) if seen else ""
         best[key] = winner
