@@ -113,15 +113,20 @@ python3 -m http.server -d docs 8000  # preview at http://localhost:8000
 Exit code 2 means at least one source failed or returned nothing. Outputs are still written,
 and a failed source's upcoming events are carried over from the previous run, so the site never empties.
 
-## Deploying on babylon
+## Deployment (current setup)
 
-1. Create the GitHub repo, push, and enable **Settings → Pages → Deploy from branch → `main` / `docs`**.
-   Fill in `site.base_url` and `site.repo_url` in `config.toml`.
-2. On babylon: clone the repo with push access (a repository **deploy key with write access** is simplest).
-3. Optional: put `LLM_BASE_URL`, `LLM_MODEL` (and `LLM_API_KEY`) in `state/env`, and set
-   `classifier.llm.enabled = true`.
-4. Add the cron job (see the header of `scripts/publish.sh`). With `MAILTO` set, cron emails
-   warnings about unhealthy sources.
+- **Site:** https://uhaics.github.io/, GitHub Pages from `main` / `docs` of `UHAICS/uhaics.github.io`.
+- **Updater:** `babylon.cs.uh.edu`, clone at `~/uhaics.github.io`, cron
+  `7 */6 * * * $HOME/uhaics.github.io/scripts/publish.sh >> $HOME/uhaics.github.io/state/publish.log 2>&1`.
+  It pushes with the deploy key `~/.ssh/uhaics_deploy` (GitHub deploy key "babylon.cs.uh.edu publisher",
+  write access) and commits as "uhaics-bot (babylon)", only when events actually changed.
+- babylon runs Python 3.10, so `tomli` is installed with `python3 -m pip install --user tomli`.
+- **Health:** `state/publish.log` on babylon, and `docs/data/status.json` (per-source counts and errors).
+  For email alerts, add `MAILTO=...` above the cron line.
+- **LLM (not enabled):** babylon has no GPU or model server. To enable it, point `LLM_BASE_URL` /
+  `LLM_MODEL` (and `LLM_API_KEY`) in `state/env` on babylon at any OpenAI-compatible endpoint, and set
+  `classifier.llm.enabled = true`.
+- Because babylon commits data to `main`, run `git pull` before editing elsewhere.
 
 ## Maintenance
 
