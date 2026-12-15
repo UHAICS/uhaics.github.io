@@ -8,7 +8,8 @@ from aggregator import output
 from aggregator.classify import classify, detect_kind, rule_score
 from aggregator.model import TZ, Event
 from aggregator.pipeline import dedupe, run
-from aggregator.sources import bauer_disc, cullen, ece_speakers, moderncampus
+from aggregator.sources import bauer_disc, cullen, ece_speakers, ics, moderncampus, pages
+from aggregator.sources._util import parse_date, parse_times
 
 ROOT = Path(__file__).resolve().parent.parent
 FIX = Path(__file__).parent / "fixtures"
@@ -87,6 +88,76 @@ class BauerDiscTest(unittest.TestCase):
 
     def test_room_written_backwards(self):
         self.assertEqual(self.events["Sunil Wattal"].location, "Melcher Hall 116")
+
+
+class UtilTest(unittest.TestCase):
+    def test_dates(self):
+        from datetime import date
+        self.assertEqual(parse_date("Friday December 4, 2026 11 AM"), date(2026, 12, 4))
+        self.assertEqual(parse_date("Sep 11 2026"), date(2026, 9, 11))
+        self.assertEqual(parse_date("04/06/27"), date(2027, 4, 6))
+        self.assertEqual(parse_date("October 7", 2026), date(2026, 10, 7))
+        # "Friday January 22, 2026" is a Thursday; the Friday is in 2027.
+        self.assertEqual(parse_date("Friday January 22, 2026"), date(2027, 1, 22))
+
+    def test_times(self):
+        self.assertEqual(parse_times("11 AM"), ((11, 0), None))
+        self.assertEqual(parse_times("12:00PM – 1:00PM"), ((12, 0), (13, 0)))
+        self.assertEqual(parse_times("4-5 PM"), ((16, 0), (17, 0)))
+        self.assertEqual(parse_times("11:00 - 12:00 PM"), ((11, 0), (12, 0)))
+        self.assertEqual(parse_times("10:30-12:00"), ((10, 30), (12, 0)))
+        self.assertEqual(parse_times("Tuesdays at 2:30 PM"), ((14, 30), None))
+
+
+class PagesTest(unittest.TestCase):
+    def cfg(self, **kw):
+        return {"name": "t", "url": "https://www.uh.edu/x/", **kw}
+
+    def test_cs_seminars(self):
+        evs = pages.parse_cs_seminars((FIX / "cs_seminars.html").read_text(), self.cfg())
+        by = {e.start.date().isoformat(): e for e in evs}
+        hc = by["2026-10-16"]
+        self.assertTrue(hc.title.endswith("From Community Needs to System Development"))  # wrapped title
+        self.assertIn("Chorong Park", hc.description)
+        self.assertEqual(hc.location, "PGH 232")
+        self.assertEqual(hc.start.hour, 11)
+        self.assertEqual(by["2027-01-22"].title, "Computer Science Distinguished Seminar: Jian Pei")
+
+    def test_math_colloquium_uses_abstract_link_date(self):
+        evs = pages.parse_math_colloquium((FIX / "math_colloquium.html").read_text(),
+                                          self.cfg(default_time="3:00 PM - 4:00 PM"))
+        self.assertEqual(evs[0].start, datetime(2026, 10, 7, 15, tzinfo=TZ))
+        self.assertIn("Mars Sample Return", evs[0].title)
+        self.assertTrue(evs[0].url.endswith("talk.php?file=2026.10.07.php"))
+
+    def test_des_seminar(self):
+        evs = pages.parse_des_seminar((FIX / "des_seminar.html").read_text(), self.cfg())
+        titles = [e.title for e in evs]
+        self.assertIn("FSU Math and AI panel", titles)
+        self.assertNotIn("TBD", titles)  # placeholder talk skipped
+        panel = evs[titles.index("FSU Math and AI panel")]
+        self.assertEqual((panel.start.hour, panel.start.minute), (12, 20))
+
+    def test_physics_skips_open_slots(self):
+        evs = pages.parse_physics_colloquium((FIX / "physics_colloquium.html").read_text(),
+                                             self.cfg(default_time="2:30 PM - 3:30 PM"))
+        self.assertEqual([e.title for e in evs], ["Using Nuclear Reactors to Study Neutrino Oscillations"])
+        self.assertEqual(evs[0].start, datetime(2027, 4, 6, 14, 30, tzinfo=TZ))
+
+    def test_stats_seminar(self):
+        evs = pages.parse_stats_seminar((FIX / "stats_seminar.html").read_text(),
+                                        self.cfg(default_time="2:00 PM - 3:00 PM"))
+        by = {e.start.date().isoformat(): e for e in evs}
+        self.assertIn("Tensors", by["2026-09-25"].title)
+        self.assertEqual(by["2026-09-25"].start.hour, 14)
+        self.assertEqual(by["2026-10-07"].start.hour, 16)  # "Time: 4-5 PM" overrides the default
+        self.assertEqual(by["2026-11-12"].start.hour, 11)  # "11:00 - 12:00 PM"
+        self.assertIn("Debangan Dey", by["2026-11-12"].description)
+
+    def test_ics(self):
+        evs = ics.parse((FIX / "economics.ics").read_text(), self.cfg())
+        self.assertEqual(evs[0].title, "Lorenzo Caliendo, Yale-UH Macro Workshop")
+        self.assertEqual(evs[0].start, datetime(2022, 9, 26, 16, tzinfo=TZ))  # 21:00Z = 4 PM CDT
 
 
 class ClassifyTest(unittest.TestCase):

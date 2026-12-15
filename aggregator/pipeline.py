@@ -66,7 +66,7 @@ def run(config: dict, root: Path, out_dir: Path, use_llm: bool = True, now: date
             evs = ADAPTERS[src["type"]](src, now, root)
             fetched += evs
             status["sources"][name] = {"ok": True, "fetched": len(evs)}
-            if not evs and src["type"] != "manual":
+            if not evs and src["type"] != "manual" and not src.get("allow_empty"):
                 status["sources"][name]["warning"] = "returned 0 events"
         except Exception as e:
             log.error("source %s failed: %s", name, e)

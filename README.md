@@ -30,6 +30,15 @@ Python ≥ 3.11, standard library only: nothing to install.
 | `cullen-engineering` | All Cullen College of Engineering departments: ECE, Engineering Technology (computer engineering tech), IST, … | Parses the table at `egr.uh.edu/events` |
 | `ece-speaker-series` | ECE Speaker Series (not in the Cullen table) | Parses `ece.uh.edu/research/ece-speaker-series`; its `<time>` values say `Z` but are local time |
 | `bauer-disc-seminars` | Bauer Decision & Information Sciences research seminars (MIS, analytics, operations) | Parses the table at `bauer.uh.edu/departments/disc/seminars/` |
+| `cs-seminars` | CS seminar list (cross-listed with the UH calendar; merged) | `page` / `cs_seminars` |
+| `math-colloquium` | Math Colloquium (`math.uh.edu/colloquium`) | `page` / `math_colloquium` |
+| `math-data-enabled-science` | Data-Enabled Science & Networks Seminar | `page` / `des_seminar` |
+| `math-statistics-seminar` | Statistics Seminar (Google Sites) | `page` / `stats_seminar` |
+| `physics-colloquium` | Physics Colloquium | `page` / `physics_colloquium` |
+| `cnrcs-seminars` | Center for Nuclear Receptors & Cell Signaling | `page` / `seminar_table` |
+| `chemistry-seminars` | Chemistry seminars | `ics`: the Google Calendar embedded on the department page |
+| `economics-seminars` | Economics workshops | `ics`: the Google Calendar embedded on the department page |
+| `bauer-finance-seminars` | Bauer Finance seminars (speaker + college only) | `page` / `bauer_finance` |
 | `manual` | Anything without a feed | `manual_events.toml` |
 
 Notes from the source survey (Dec 2026):
@@ -43,6 +52,16 @@ Notes from the source survey (Dec 2026):
   calendar, others need `manual_events.toml`. DISC talks with a "TBA" topic are held back (or sent
   to the LLM) until the topic is posted.
 - The UH Newsroom RSS (`uh.edu/news-events/rss.xml`) is currently empty, so news isn't aggregated yet.
+
+The Math department's seminar page is a hub: the colloquium, Data-Enabled Science and Statistics
+seminars are read from the sites it links to. Its Scientific Computing Seminar link
+(`math.uh.edu/~pan/Seminar/seminar/`) is broken (404). The other math seminars (analysis, PDE,
+dynamics, complex geometry) aren't read.
+
+Adding a page: if it embeds a Google Calendar, use `type = "ics"` with the calendar's
+`.../ical/<id>/public/basic.ics` URL. Otherwise add a `parse_*` function to
+`aggregator/sources/pages.py` (helpers for dates/times are in `_util.py`), and set
+`default_time` / `location` from the page's "Fridays 2–3 PM in …" line.
 
 ## Classification
 

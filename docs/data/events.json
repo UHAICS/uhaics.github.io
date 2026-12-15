@@ -1,10 +1,31 @@
 {
  "title": "UH Computing & AI Events",
- "generated": "2026-12-15T10:02:20.729794-06:00",
+ "generated": "2026-12-15T10:07:25.386796-06:00",
  "timezone": "America/Chicago",
  "repo_url": "https://github.com/uhaics/uhaics.github.io",
  "site_url": "https://uhaics.github.io/",
  "events": [
+  {
+   "uid": "cs-seminars:f8ff6feb7f7337c7",
+   "title": "Data Fabric: All Encompassing Data Management Ecosystem",
+   "start": "2026-08-28T11:00:00-05:00",
+   "url": "https://www.uh.edu/nsm/computer-science/events/calendar/index.php#event-details/868e3988-507c-4242-9dd9-ed618c8d5436",
+   "source": "cs-seminars",
+   "unit": "NSM - CS",
+   "end": "2026-08-28T12:00:00-05:00",
+   "all_day": false,
+   "location": "PGH 232",
+   "description": "Computer Science Seminar. Speaker: Kamal Karlapalem, International Institute of Information Technology - Hyderabad (India)",
+   "tags": [],
+   "kind": "seminar",
+   "topics": [],
+   "relevance": 0.8,
+   "reason": "posted by NSM - CS",
+   "sources": [
+    "cs-seminars"
+   ],
+   "first_seen": "2026-12-15T10:07:09.806419-06:00"
+  },
   {
    "uid": "ece:2c8b6e61d8bef29f",
    "title": "Constrained Conditional Denoising Diffusion for Hyperspectral-Multispectral Fusion",
@@ -27,6 +48,27 @@
     "ece-speaker-series"
    ],
    "first_seen": "2026-12-15T09:57:59.802796-06:00"
+  },
+  {
+   "uid": "physics-colloquium:bf053e88ca426c28",
+   "title": "Advanced Computing for DUNE Science",
+   "start": "2026-09-01T14:30:00-05:00",
+   "url": "https://www.uh.edu/nsm/physics/news-events/colloquium/",
+   "source": "physics-colloquium",
+   "unit": "NSM - Physics",
+   "end": "2026-09-01T15:30:00-05:00",
+   "all_day": false,
+   "location": "SR1 634",
+   "description": "Physics Colloquium. Speaker: Dr. Aaron Higuera, Rice University. Host: Koerner",
+   "tags": [],
+   "kind": "seminar",
+   "topics": [],
+   "relevance": 0.8,
+   "reason": "computing term in title",
+   "sources": [
+    "physics-colloquium"
+   ],
+   "first_seen": "2026-12-15T10:07:09.806419-06:00"
   },
   {
    "uid": "ece:3ab12de8006713d3",
@@ -52,6 +94,54 @@
    "first_seen": "2026-12-15T09:57:59.802796-06:00"
   },
   {
+   "uid": "cs-seminars:2815a994cdc46576",
+   "title": "Factors Associated with Telehealth Buprenorphine Initiation: Clinical Findings and a Machine Learning Pipeline Walkthrough",
+   "start": "2026-09-14T12:00:00-05:00",
+   "url": "https://www.uh.edu/nsm/computer-science/events/calendar/index.php#event-details/800f9b10-31b4-494c-bf66-832f442ef0a6",
+   "source": "cs-seminars",
+   "unit": "NSM - CS",
+   "end": "2026-09-14T13:00:00-05:00",
+   "all_day": false,
+   "location": "PGH 563",
+   "description": "Computer Science Seminar - Health Informatics. Speaker: Sahar Yazdanfard, Humana Integrated Health Systems Sciences Institute, University of Houston",
+   "tags": [],
+   "kind": "seminar",
+   "topics": [
+    "AI & ML",
+    "Health & Bio"
+   ],
+   "relevance": 0.95,
+   "reason": "AI term in title",
+   "sources": [
+    "cs-seminars"
+   ],
+   "first_seen": "2026-12-15T10:07:09.806419-06:00"
+  },
+  {
+   "uid": "cs-seminars:1bfe48d9f489ad38",
+   "title": "From EHR to Insight: Using NLP and Structured Data in Clinical Research",
+   "start": "2026-09-21T12:00:00-05:00",
+   "url": "https://www.uh.edu/nsm/computer-science/events/calendar/index.php#event-details/59067140-c245-4b18-bcee-0ded3dcd7af9",
+   "source": "cs-seminars",
+   "unit": "NSM - CS",
+   "end": "2026-09-21T13:00:00-05:00",
+   "all_day": false,
+   "location": "PGH 563",
+   "description": "Computer Science Seminar - Health Informatics. Speaker: Heather Lyu, Department of Surgical Oncology, University of Texas MD Anderson Cancer Center",
+   "tags": [],
+   "kind": "seminar",
+   "topics": [
+    "NLP",
+    "Health & Bio"
+   ],
+   "relevance": 0.95,
+   "reason": "AI term in title",
+   "sources": [
+    "cs-seminars"
+   ],
+   "first_seen": "2026-12-15T10:07:09.806419-06:00"
+  },
+  {
    "uid": "bauer-disc:fad7bb6c19eb319c",
    "title": "Will AI Take Our Jobs? Tuning the Temperature on Human Capital",
    "start": "2026-09-25T10:30:00-05:00",
@@ -75,6 +165,53 @@
    "first_seen": "2026-12-15T10:02:20.729794-06:00"
   },
   {
+   "uid": "math-data-enabled-science:8d66ea79b6e72e41",
+   "title": "FSU Math and AI panel",
+   "start": "2026-09-25T12:20:00-05:00",
+   "url": "https://uh-data-enabled-science.github.io/seminar/",
+   "source": "math-data-enabled-science",
+   "unit": "NSM - Math",
+   "end": "2026-09-25T13:20:00-05:00",
+   "all_day": false,
+   "location": "Online panel organized and moderated by Martin Bauer (FSU)",
+   "description": "Online panel organized and moderated by Martin Bauer (FSU). Speaker: Ettore Aldrovandi, Jeremy Avigad, Tony Feng, Javier Gómez-Serrano and Alex Kontorovich",
+   "tags": [],
+   "kind": "seminar",
+   "topics": [
+    "AI & ML"
+   ],
+   "relevance": 0.95,
+   "reason": "AI term in title",
+   "sources": [
+    "math-data-enabled-science"
+   ],
+   "first_seen": "2026-12-15T10:07:09.806419-06:00"
+  },
+  {
+   "uid": "cs-seminars:91521c7dd5095e3a",
+   "title": "AI in Clinical Research: From Data to Discovery",
+   "start": "2026-09-28T12:00:00-05:00",
+   "url": "https://www.uh.edu/nsm/computer-science/events/calendar/index.php#event-details/f34f3865-d67d-48d5-8113-9543e581f999",
+   "source": "cs-seminars",
+   "unit": "NSM - CS",
+   "end": "2026-09-28T13:00:00-05:00",
+   "all_day": false,
+   "location": "PGH 563",
+   "description": "Computer Science Seminar - Health Informatics. Speaker: Jacob McPherson, Houston Methodist Academic Institute",
+   "tags": [],
+   "kind": "seminar",
+   "topics": [
+    "AI & ML",
+    "Health & Bio"
+   ],
+   "relevance": 0.95,
+   "reason": "AI term in title",
+   "sources": [
+    "cs-seminars"
+   ],
+   "first_seen": "2026-12-15T10:07:09.806419-06:00"
+  },
+  {
    "uid": "bauer-disc:8f0e60c0d6d86cf1",
    "title": "From Cyber Risk to Green Operations: How Security Investments Shape Environmental Performance",
    "start": "2026-10-02T10:30:00-05:00",
@@ -96,6 +233,30 @@
     "bauer-disc-seminars"
    ],
    "first_seen": "2026-12-15T10:02:20.729794-06:00"
+  },
+  {
+   "uid": "cs-seminars:6cbb084d85c4d3ed",
+   "title": "Molecular Advances in Breast Pathology: From Genomic Discovery to Clinical Diagnostics",
+   "start": "2026-10-05T12:00:00-05:00",
+   "url": "https://www.uh.edu/nsm/computer-science/events/calendar/index.php#event-details/ab08ef97-8951-4cc3-a318-330b4053e13f",
+   "source": "cs-seminars",
+   "unit": "NSM - CS",
+   "end": "2026-10-05T13:00:00-05:00",
+   "all_day": false,
+   "location": "PGH 563",
+   "description": "Computer Science Seminar - Health Informatics. Speaker: Di (Andy) Ai, Department of Anatomical Pathology, University of Texas MD Anderson Cancer Center",
+   "tags": [],
+   "kind": "seminar",
+   "topics": [
+    "AI & ML",
+    "Health & Bio"
+   ],
+   "relevance": 0.8,
+   "reason": "posted by NSM - CS",
+   "sources": [
+    "cs-seminars"
+   ],
+   "first_seen": "2026-12-15T10:07:09.806419-06:00"
   },
   {
    "uid": "ece:8daca895ec31e5f5",
@@ -122,6 +283,30 @@
    "first_seen": "2026-12-15T09:57:59.802796-06:00"
   },
   {
+   "uid": "cs-seminars:7484f5bdbdcf6887",
+   "title": "AI-Guided Prediction of Antigen-Binding Properties, Biotherapeutics for Cancer Treatment",
+   "start": "2026-10-12T12:00:00-05:00",
+   "url": "https://www.uh.edu/nsm/computer-science/events/calendar/index.php#event-details/2dd1e43d-29f5-476f-b067-df770401f152",
+   "source": "cs-seminars",
+   "unit": "NSM - CS",
+   "end": "2026-10-12T13:00:00-05:00",
+   "all_day": false,
+   "location": "PGH 563",
+   "description": "Computer Science Seminar - Health Informatics. Speaker: Shaun Zhang, Department of Biology and Biochemistry, University of Houston",
+   "tags": [],
+   "kind": "seminar",
+   "topics": [
+    "AI & ML",
+    "Health & Bio"
+   ],
+   "relevance": 0.95,
+   "reason": "AI term in title",
+   "sources": [
+    "cs-seminars"
+   ],
+   "first_seen": "2026-12-15T10:07:09.806419-06:00"
+  },
+  {
    "uid": "bauer-disc:ee03be8f3ba0eb40",
    "title": "The Economics of AI Intermediaries: Delegation, Strategic Responses, and AI Governance",
    "start": "2026-10-16T10:30:00-05:00",
@@ -143,6 +328,31 @@
     "bauer-disc-seminars"
    ],
    "first_seen": "2026-12-15T10:02:20.729794-06:00"
+  },
+  {
+   "uid": "cs-seminars:b7bd6abc932b1ef5",
+   "title": "Human-Centered AI and Robotics for Health and Behavior Change: From Community Needs to System Development",
+   "start": "2026-10-16T11:00:00-05:00",
+   "url": "https://www.uh.edu/nsm/computer-science/events/calendar/index.php#event-details/2b79ac34-41d9-44d3-a925-433393d5768f",
+   "source": "cs-seminars",
+   "unit": "NSM - CS",
+   "end": "2026-10-16T12:00:00-05:00",
+   "all_day": false,
+   "location": "PGH 232",
+   "description": "Computer Science Seminar. Speaker: Chorong Park, Hines College of Architecture & Design, University of Houston",
+   "tags": [],
+   "kind": "seminar",
+   "topics": [
+    "AI & ML",
+    "Vision & Robotics",
+    "Health & Bio"
+   ],
+   "relevance": 0.95,
+   "reason": "AI term in title",
+   "sources": [
+    "cs-seminars"
+   ],
+   "first_seen": "2026-12-15T10:07:09.806419-06:00"
   },
   {
    "uid": "ece:4b827f35e2dffe72",
@@ -167,6 +377,31 @@
     "ece-speaker-series"
    ],
    "first_seen": "2026-12-15T09:57:59.802796-06:00"
+  },
+  {
+   "uid": "cs-seminars:57a864396cedc854",
+   "title": "AI Guardrails and Projects in the Computational Biomedicine Lab",
+   "start": "2026-10-19T12:00:00-05:00",
+   "url": "https://www.uh.edu/nsm/computer-science/events/calendar/index.php#event-details/160646cd-e92e-42bb-b6f0-10134bbf5847",
+   "source": "cs-seminars",
+   "unit": "NSM - CS",
+   "end": "2026-10-19T13:00:00-05:00",
+   "all_day": false,
+   "location": "PGH 563",
+   "description": "Computer Science Seminar - Health Informatics. Speaker: Ioannis Kakadiaris, Department of Computer Science, University of Houston",
+   "tags": [],
+   "kind": "seminar",
+   "topics": [
+    "AI & ML",
+    "Security & Privacy",
+    "Health & Bio"
+   ],
+   "relevance": 0.95,
+   "reason": "AI term in title",
+   "sources": [
+    "cs-seminars"
+   ],
+   "first_seen": "2026-12-15T10:07:09.806419-06:00"
   },
   {
    "uid": "ece:1f93bd73777192f4",
@@ -239,6 +474,53 @@
    "first_seen": "2026-12-15T09:57:59.802796-06:00"
   },
   {
+   "uid": "cs-seminars:db8feeb781ea2115",
+   "title": "Establishing Verifiable Trust through Model Fingerprinting",
+   "start": "2026-10-30T11:00:00-05:00",
+   "url": "https://www.uh.edu/nsm/computer-science/events/calendar/index.php#event-details/ca15acc0-dd1b-4c58-a49b-5f51edbff1d5",
+   "source": "cs-seminars",
+   "unit": "NSM - CS",
+   "end": "2026-10-30T12:00:00-05:00",
+   "all_day": false,
+   "location": "PGH 232",
+   "description": "Computer Science Seminar. Speaker: Changqing Luo, Department of Information Science Technology, University of Houston",
+   "tags": [],
+   "kind": "seminar",
+   "topics": [
+    "Security & Privacy"
+   ],
+   "relevance": 0.8,
+   "reason": "posted by NSM - CS",
+   "sources": [
+    "cs-seminars"
+   ],
+   "first_seen": "2026-12-15T10:07:09.806419-06:00"
+  },
+  {
+   "uid": "cs-seminars:84e257677ea31abd",
+   "title": "The D+\\sqrt{n} Lower Bound Story of Distributed Algorithms",
+   "start": "2026-11-06T11:00:00-06:00",
+   "url": "https://www.uh.edu/nsm/computer-science/events/calendar/index.php#event-details/3d9b81bf-c0e7-441d-9c6b-f1e3f2858790",
+   "source": "cs-seminars",
+   "unit": "NSM - CS",
+   "end": "2026-11-06T12:00:00-06:00",
+   "all_day": false,
+   "location": "PGH 232",
+   "description": "Computer Science Seminar. Speaker: Gopal Pandurangan, Department of Computer Science, University of Houston",
+   "tags": [],
+   "kind": "seminar",
+   "topics": [
+    "Systems & HPC",
+    "Theory"
+   ],
+   "relevance": 0.8,
+   "reason": "posted by NSM - CS",
+   "sources": [
+    "cs-seminars"
+   ],
+   "first_seen": "2026-12-15T10:07:09.806419-06:00"
+  },
+  {
    "uid": "bauer-disc:0cf24cdc028d4f9e",
    "title": "Better AI, Less Human Value Added? Evidence from a Randomized Field Experiment with Early-Career Knowledge Workers",
    "start": "2026-11-13T10:30:00-06:00",
@@ -286,6 +568,31 @@
    "first_seen": "2026-12-15T10:02:20.729794-06:00"
   },
   {
+   "uid": "cs-seminars:32a279d38e385eaa",
+   "title": "Enforcing 3D Inductive Bias via Network Design and Regularization Losses",
+   "start": "2026-11-20T11:00:00-06:00",
+   "url": "https://www.uh.edu/nsm/computer-science/events/calendar/index.php#event-details/8cd53b22-1fc1-41bc-8338-f22196710cd8",
+   "source": "cs-seminars",
+   "unit": "NSM - CS",
+   "end": "2026-11-20T12:00:00-06:00",
+   "all_day": false,
+   "location": "PGH 232",
+   "description": "Computer Science Seminar. Speaker: Qixing Huang, The University of Texas at Austin",
+   "tags": [],
+   "kind": "seminar",
+   "topics": [
+    "AI & ML",
+    "Vision & Robotics",
+    "Systems & HPC"
+   ],
+   "relevance": 0.8,
+   "reason": "posted by NSM - CS",
+   "sources": [
+    "cs-seminars"
+   ],
+   "first_seen": "2026-12-15T10:07:09.806419-06:00"
+  },
+  {
    "uid": "ece:3d4f0cf27b8c60b7",
    "title": "When Deep Learning Meets Cryptography: Toward Secure and Efficient Inference",
    "start": "2026-11-20T11:15:00-06:00",
@@ -308,6 +615,31 @@
     "ece-speaker-series"
    ],
    "first_seen": "2026-12-15T09:57:59.802796-06:00"
+  },
+  {
+   "uid": "cs-seminars:cab6911689b3ee50",
+   "title": "Learning New Visual Concepts with Data-Efficient and Reliable Vision-Language Model Adaptation",
+   "start": "2026-11-30T11:00:00-06:00",
+   "url": "https://www.uh.edu/nsm/computer-science/events/calendar/index.php#event-details/f2e6f3ce-bd30-4bd8-be5e-2591fb8504f3",
+   "source": "cs-seminars",
+   "unit": "NSM - CS",
+   "end": "2026-11-30T12:00:00-06:00",
+   "all_day": false,
+   "location": "PGH 232",
+   "description": "Computer Science Seminar. Speaker: Masakazu Iwamura, Department of Computer Science and Intelligent Systems, Osaka Metropolitan University",
+   "tags": [],
+   "kind": "seminar",
+   "topics": [
+    "AI & ML",
+    "Vision & Robotics",
+    "NLP"
+   ],
+   "relevance": 0.95,
+   "reason": "AI term in title",
+   "sources": [
+    "cs-seminars"
+   ],
+   "first_seen": "2026-12-15T10:07:09.806419-06:00"
   },
   {
    "uid": "uhcal:4d94f0b8-75b7-428f-b1cb-07054fe45f6a:20261203T1000",
@@ -399,6 +731,7 @@
    "relevance": 0.8,
    "reason": "posted by NSM - CS",
    "sources": [
+    "cs-seminars",
     "uh-calendar"
    ],
    "first_seen": "2026-11-15T09:49:39.389566-06:00"
@@ -642,6 +975,27 @@
    "first_seen": "2026-11-15T09:49:39.389566-06:00"
   },
   {
+   "uid": "cs-seminars:f651a79ced19af1b",
+   "title": "Computer Science Distinguished Seminar: Jian Pei",
+   "start": "2027-01-22T11:00:00-06:00",
+   "url": "https://www.uh.edu/nsm/computer-science/events/seminars/",
+   "source": "cs-seminars",
+   "unit": "NSM - CS",
+   "end": "2027-01-22T12:00:00-06:00",
+   "all_day": false,
+   "location": "PGH 232",
+   "description": "Computer Science Distinguished Seminar. Speaker: Jian Pei, Department of Electrical & Computer Engineering, Duke University",
+   "tags": [],
+   "kind": "seminar",
+   "topics": [],
+   "relevance": 0.8,
+   "reason": "posted by NSM - CS",
+   "sources": [
+    "cs-seminars"
+   ],
+   "first_seen": "2026-12-15T10:07:09.806419-06:00"
+  },
+  {
    "uid": "uhcal:099b27b7-1ddc-4ba9-be88-1d376ac18043:20270127T1215",
    "title": "APeX Talk: Dr. Mim Rahimi - \"Why Critical Minerals Matter for America's Energy and AI Future\"",
    "start": "2027-01-27T12:15:00-06:00",
@@ -665,6 +1019,29 @@
     "uh-calendar"
    ],
    "first_seen": "2026-11-15T09:49:39.389566-06:00"
+  },
+  {
+   "uid": "math-data-enabled-science:131bcde64cc9a807",
+   "title": "Developing Intracortical Brain–Computer Interfaces for Complex Movements",
+   "start": "2027-01-29T12:00:00-06:00",
+   "url": "https://uh-data-enabled-science.github.io/seminar/",
+   "source": "math-data-enabled-science",
+   "unit": "NSM - Math",
+   "end": "2027-01-29T13:00:00-06:00",
+   "all_day": false,
+   "location": "",
+   "description": "Networks Seminar. Speaker: Nishal Shah, Department of Electrical and Computer Engineering, Rice University\n\nComplex movements depend on the coordinated activity of many neurons, and the principles underlying their representation can also make brain–computer interfaces (BCIs) more effective. In this talk, I will describe our recent work on how the brain represents complex movements and how understanding these representations can support intuitive neural control. First, I will present evidence for a compositional motor cortical code for combinatorial finger movements: neural representations of individual fingers combine through linear summation and magnitude normalization. I will then discuss the development of real-time, closed-loop intracortical BCIs that enable people with paralysis to control individual finger movements for typing and recreational activities (ex., flying quadcopters). Finally, I will describe ongoing work to extend these approaches to brain–robot control for activities of daily living and to incorporate cognitive signals into motor BCIs.",
+   "tags": [],
+   "kind": "seminar",
+   "topics": [
+    "Systems & HPC"
+   ],
+   "relevance": 0.8,
+   "reason": "computing term in title",
+   "sources": [
+    "math-data-enabled-science"
+   ],
+   "first_seen": "2026-12-15T10:07:09.806419-06:00"
   },
   {
    "uid": "uhcal:d69093dd-0604-488d-9af9-c282c922e92f:20270226T0800",

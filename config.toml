@@ -20,6 +20,7 @@ trusted_units = [
 review_unit_patterns = [
   "^Honors", "^DOR - ", "^EI - (Innovation|Startups)$", "^Graduate School$", "^Provost - FED$",
   "^NSM$", "^NSM - Math", "^Cullen - (ECE|ET|IST)$", "^Bauer",
+  "^NSM - (Physics|Chemistry|CNRCS)$", "^CLASS - Economics$",
 ]
 review_title_patterns = ["Bauer", "Honors", "Undergraduate Research", "Hackathon", "Innovation"]
 exclude_title_patterns = [
@@ -83,6 +84,91 @@ type = "bauer_disc"
 url = "https://www.bauer.uh.edu/departments/disc/seminars/"
 unit = "Bauer - DISC"
 days_back = 120
+
+[[source]]
+# CS seminars page (also in the UH calendar; duplicates are merged).
+name = "cs-seminars"
+type = "page"
+parser = "cs_seminars"
+url = "https://www.uh.edu/nsm/computer-science/events/seminars/"
+unit = "NSM - CS"
+
+[[source]]
+name = "math-colloquium"
+type = "page"
+parser = "math_colloquium"
+url = "https://www.math.uh.edu/colloquium/"
+page_url = "https://www.math.uh.edu/colloquium/"
+unit = "NSM - Math"
+default_time = "3:00 PM - 4:00 PM"   # "Wednesdays, 3 – 4pm"
+location = "PGH 646"
+
+[[source]]
+# Data-Enabled Science & Networks Seminar (Math), linked from the Math seminars page.
+name = "math-data-enabled-science"
+type = "page"
+parser = "des_seminar"
+url = "https://uh-data-enabled-science.github.io/seminar/"
+unit = "NSM - Math"
+default_time = "12:00 PM - 1:00 PM"
+
+[[source]]
+# Statistics Seminar (Math), linked from the Math seminars page.
+name = "math-statistics-seminar"
+type = "page"
+parser = "stats_seminar"
+url = "https://sites.google.com/view/uhstat/statistics-seminars"
+unit = "NSM - Math"
+default_time = "2:00 PM - 3:00 PM"   # "Fridays from 02:00 to 03:00 PM in PGH 648"
+location = "PGH 648"
+
+[[source]]
+name = "physics-colloquium"
+type = "page"
+parser = "physics_colloquium"
+url = "https://www.uh.edu/nsm/physics/news-events/colloquium/"
+unit = "NSM - Physics"
+default_time = "2:30 PM - 3:30 PM"   # "Tuesdays at 2:30 PM in SR1 634"
+location = "SR1 634"
+
+[[source]]
+# Center for Nuclear Receptors and Cell Signaling
+name = "cnrcs-seminars"
+type = "page"
+parser = "seminar_table"
+url = "https://www.uh.edu/nsm/cnrcs/news-events/seminars/"
+unit = "NSM - CNRCS"
+series = "CNRCS Seminar"
+default_time = "1:00 PM - 2:00 PM"   # "1:00 PM to 2:00 PM on Fridays"
+location = "SERC W3007"
+
+[[source]]
+# Chemistry: Google Calendar embedded on www.uh.edu/nsm/chemistry/news-events/seminars/
+name = "chemistry-seminars"
+type = "ics"
+url = "https://calendar.google.com/calendar/ical/9ereah60ebfujqo4ehlk31l1lo%40group.calendar.google.com/public/basic.ics"
+page_url = "https://www.uh.edu/nsm/chemistry/news-events/seminars/"
+unit = "NSM - Chemistry"
+days_back = 120
+
+[[source]]
+# Economics workshops: Google Calendar embedded on www.uh.edu/class/economics/seminars-and-conferences/
+name = "economics-seminars"
+type = "ics"
+url = "https://calendar.google.com/calendar/ical/g4snpchret586l5h5sd8dai7s8%40group.calendar.google.com/public/basic.ics"
+page_url = "https://www.uh.edu/class/economics/seminars-and-conferences/"
+unit = "CLASS - Economics"
+days_back = 120
+
+[[source]]
+# Bauer Finance seminars: speaker + college only (no talk titles), time not given.
+name = "bauer-finance-seminars"
+type = "page"
+parser = "bauer_finance"
+url = "https://www.bauer.uh.edu/departments/finance/seminars/"
+unit = "Bauer - Finance"
+location = "Melcher Hall 213"
+allow_empty = true   # the page lists no talks after May 2026 yet; don't report it as broken
 
 [[source]]
 # Hand-entered events for units without a usable feed (Bauer, student orgs, ...).

@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-15T10:02:20.729794-06:00",
+ "generated": "2026-12-15T10:07:25.386796-06:00",
  "sources": {
   "uh-calendar": {
    "ok": true,
    "fetched": 463,
-   "seconds": 2.2,
+   "seconds": 2.1,
    "kept": 16
   },
   "cullen-engineering": {
    "ok": true,
    "fetched": 31,
-   "seconds": 0.2,
+   "seconds": 0.1,
    "kept": 0
   },
   "ece-speaker-series": {
@@ -25,6 +25,60 @@
    "seconds": 0.2,
    "kept": 8
   },
+  "cs-seminars": {
+   "ok": true,
+   "fetched": 14,
+   "seconds": 0.1,
+   "kept": 14
+  },
+  "math-colloquium": {
+   "ok": true,
+   "fetched": 4,
+   "seconds": 0.1,
+   "kept": 0
+  },
+  "math-data-enabled-science": {
+   "ok": true,
+   "fetched": 13,
+   "seconds": 0.3,
+   "kept": 2
+  },
+  "math-statistics-seminar": {
+   "ok": true,
+   "fetched": 6,
+   "seconds": 0.3,
+   "kept": 0
+  },
+  "physics-colloquium": {
+   "ok": true,
+   "fetched": 20,
+   "seconds": 0.1,
+   "kept": 1
+  },
+  "cnrcs-seminars": {
+   "ok": true,
+   "fetched": 12,
+   "seconds": 0.1,
+   "kept": 0
+  },
+  "chemistry-seminars": {
+   "ok": true,
+   "fetched": 26,
+   "seconds": 0.4,
+   "kept": 0
+  },
+  "economics-seminars": {
+   "ok": true,
+   "fetched": 20,
+   "seconds": 0.5,
+   "kept": 0
+  },
+  "bauer-finance-seminars": {
+   "ok": true,
+   "fetched": 0,
+   "seconds": 0.2,
+   "kept": 0
+  },
   "manual": {
    "ok": true,
    "fetched": 0,
@@ -33,6 +87,6 @@
   }
  },
  "carried_over": 0,
- "total": 31,
- "upcoming": 6
+ "total": 47,
+ "upcoming": 8
 }
