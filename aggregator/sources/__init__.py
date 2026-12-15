@@ -1,9 +1,10 @@
 """Source adapters. Each exposes fetch(cfg: dict, now: datetime, root: Path) -> list[Event]."""
 
-from . import cullen, manual, moderncampus
+from . import cullen, ece_speakers, manual, moderncampus
 
 ADAPTERS = {
     "moderncampus": moderncampus.fetch,
     "cullen": cullen.fetch,
+    "ece_speakers": ece_speakers.fetch,
     "manual": manual.fetch,
 }

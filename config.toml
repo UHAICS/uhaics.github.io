@@ -19,7 +19,7 @@ trusted_units = [
 # with the LLM enabled, all their events are reviewed; with rules only, they need a keyword match.
 review_unit_patterns = [
   "^Honors", "^DOR - ", "^EI - (Innovation|Startups)$", "^Graduate School$", "^Provost - FED$",
-  "^NSM$", "^NSM - Math",
+  "^NSM$", "^NSM - Math", "^Cullen - (ECE|ET|IST)$",
 ]
 review_title_patterns = ["Bauer", "Honors", "Undergraduate Research", "Hackathon", "Innovation"]
 exclude_title_patterns = [
@@ -67,6 +67,14 @@ exclude_category_patterns = [
 name = "cullen-engineering"
 type = "cullen"
 url = "https://www.egr.uh.edu/events"
+
+[[source]]
+# ECE Speaker Series: not in the Cullen table above. Talk titles link to PDF flyers.
+name = "ece-speaker-series"
+type = "ece_speakers"
+url = "https://www.ece.uh.edu/research/ece-speaker-series"
+unit = "Cullen - ECE"
+days_back = 120   # the page lists talks back to 2014
 
 [[source]]
 # Hand-entered events for units without a usable feed (Bauer, student orgs, ...).

@@ -26,9 +26,9 @@ def _rx(*patterns: str, case: bool = False) -> re.Pattern:
 
 AI_CASED = _rx(r"AI", r"ML", r"LLMs?", r"NLP", r"GenAI", case=True)
 AI = _rx(
-    r"artificial intelligence", r"machine learning", r"deep learning", r"neural (?:network|net)s?",
+    r"artificial intelligence", r"machine learning", r"deep learning", r"federated learning", r"neural (?:network|net)s?",
     r"large language models?", r"language models?", r"generative", r"foundation models?",
-    r"diffusion models?", r"transformers?", r"reinforcement learning", r"computer vision",
+    r"diffusion models?", r"denoising diffusion", r"transformers?", r"reinforcement learning", r"computer vision",
     r"natural language processing", r"vision[- ]language", r"chat ?gpt", r"copilot", r"chatbots?",
     r"agentic", r"prompt(?:ing| engineering)", r"data science", r"data mining", r"robot(?:s|ics)?",
     r"physics[- ]informed", r"neuro[- ]symbolic", r"vibe coding", r"predictive model(?:s|ing)?",
@@ -42,14 +42,16 @@ COMPUTING = _rx(
     r"formal verification", r"operating systems?", r"GPUs?", r"digital twins?", r"analytics",
     r"big data", r"internet of things", r"IoT", r"human[- ]computer interaction", r"HCI",
     r"embedded systems?", r"signal processing", r"anonymity network", r"python",
+    r"accelerators?", r"hardware design", r"computer architecture", r"photonic computing",
 )
 
 TOPICS = {
     "AI & ML": _rx(
-        r"AI", r"artificial intelligence", r"machine learning", r"deep learning", r"neural",
+        r"AI", r"artificial intelligence", r"machine learning", r"deep learning", r"federated learning", r"neural",
         r"LLMs?", r"language models?", r"generative", r"foundation models?", r"diffusion",
         r"reinforcement learning", r"agentic", r"agents?", r"copilot", r"chat ?gpt",
         r"physics[- ]informed", r"neuro[- ]symbolic", r"meta[- ]learn\w*", r"inductive bias",
+        r"federated learning", r"explainab\w*",
     ),
     "Data Science": _rx(r"data science", r"data mining", r"analytics", r"big data", r"cluster\w*",
                         r"anomaly", r"statistic\w*", r"visuali[sz]ation", r"data[- ]driven", r"datasets?"),

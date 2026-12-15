@@ -28,13 +28,15 @@ Python ≥ 3.11, standard library only: nothing to install.
 |---|---|---|
 | `uh-calendar` | The UH-wide public calendar: CS (seminars, defenses, showcases), UIT AI Events & Training, HPE Data Science Institute, Research, Honors College, Provost, innovation, … (≈150 units) | JSON API behind the calendar widget on uh.edu: `api.calendar.moderncampus.net/pubcalendar/<id>/events` |
 | `cullen-engineering` | All Cullen College of Engineering departments: ECE, Engineering Technology (computer engineering tech), IST, … | Parses the table at `egr.uh.edu/events` |
+| `ece-speaker-series` | ECE Speaker Series (not in the Cullen table) | Parses `ece.uh.edu/research/ece-speaker-series`; its `<time>` values say `Z` but are local time |
 | `manual` | Anything without a feed | `manual_events.toml` |
 
 Notes from the source survey (Dec 2026):
 
 - The CS department's old Google Calendar ICS stopped being updated in April 2025;
   CS now posts to the UH calendar under category `NSM - CS`, which this reads.
-- ECE's own seminars page (`ece.uh.edu/research/seminars`) is stale; ECE events go to the Cullen table.
+- ECE's old seminars page (`ece.uh.edu/research/seminars`) and the nano speaker series are stale;
+  current ECE talks are on the **ECE Speaker Series** page, which is read separately.
 - **Bauer College of Business** has no public feed: its calendar requires login and its events
   pages are rendered client-side. Some Bauer events appear in the UH calendar; others need to be
   added to `manual_events.toml` (or ask Bauer's web team for an RSS/ICS feed).

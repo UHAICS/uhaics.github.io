@@ -1,10 +1,174 @@
 {
  "title": "UH Computing & AI Events",
- "generated": "2026-12-15T09:49:39.389566-06:00",
+ "generated": "2026-12-15T09:57:59.802796-06:00",
  "timezone": "America/Chicago",
  "repo_url": "https://github.com/uhaics/uhaics.github.io",
  "site_url": "https://uhaics.github.io/",
  "events": [
+  {
+   "uid": "ece:2c8b6e61d8bef29f",
+   "title": "Constrained Conditional Denoising Diffusion for Hyperspectral-Multispectral Fusion",
+   "start": "2026-08-28T11:15:00-05:00",
+   "url": "https://www.ece.uh.edu/sites/www.ece/files/speakers/2026/fowler_james.pdf",
+   "source": "ece-speaker-series",
+   "unit": "Cullen - ECE",
+   "end": "2026-08-28T12:15:00-05:00",
+   "all_day": false,
+   "location": "CEMO 101",
+   "description": "ECE Speaker Series. Speaker: Dr. James E. Fowler",
+   "tags": [],
+   "kind": "seminar",
+   "topics": [
+    "AI & ML"
+   ],
+   "relevance": 0.95,
+   "reason": "AI term in title",
+   "sources": [
+    "ece-speaker-series"
+   ],
+   "first_seen": "2026-12-15T09:57:59.802796-06:00"
+  },
+  {
+   "uid": "ece:3ab12de8006713d3",
+   "title": "The Human Signal: How AI and Measurement Science Can Help Us Understand Flourishing",
+   "start": "2026-09-11T11:15:00-05:00",
+   "url": "https://www.ece.uh.edu/sites/www.ece/files/speakers/2026/khan_ali_0.pdf",
+   "source": "ece-speaker-series",
+   "unit": "Cullen - ECE",
+   "end": "2026-09-11T12:15:00-05:00",
+   "all_day": false,
+   "location": "Cullen College of Engineering 2, W122 GP Auditorium Classroom",
+   "description": "ECE Speaker Series. Speaker: Dr. Ali Khan",
+   "tags": [],
+   "kind": "seminar",
+   "topics": [
+    "AI & ML"
+   ],
+   "relevance": 0.95,
+   "reason": "AI term in title",
+   "sources": [
+    "ece-speaker-series"
+   ],
+   "first_seen": "2026-12-15T09:57:59.802796-06:00"
+  },
+  {
+   "uid": "ece:8daca895ec31e5f5",
+   "title": "From Wound care to Regeneration: How Sensing, 3D Printing, Robotics, and Process Control are Redefining Healthcare",
+   "start": "2026-10-09T11:15:00-05:00",
+   "url": "https://www.ece.uh.edu/sites/www.ece/files/speakers/2026/bhansali_shekhar.pdf",
+   "source": "ece-speaker-series",
+   "unit": "Cullen - ECE",
+   "end": "2026-10-09T12:15:00-05:00",
+   "all_day": false,
+   "location": "Cullen College of Engineering 2, W122 GP Auditorium Classroom",
+   "description": "ECE Speaker Series. Speaker: Dr. Shekhar Bhansali",
+   "tags": [],
+   "kind": "seminar",
+   "topics": [
+    "Vision & Robotics",
+    "Health & Bio"
+   ],
+   "relevance": 0.95,
+   "reason": "AI term in title",
+   "sources": [
+    "ece-speaker-series"
+   ],
+   "first_seen": "2026-12-15T09:57:59.802796-06:00"
+  },
+  {
+   "uid": "ece:4b827f35e2dffe72",
+   "title": "Advancing Instruction through Computer Vision and AI",
+   "start": "2026-10-16T11:15:00-05:00",
+   "url": "https://www.ece.uh.edu/sites/www.ece/files/speakers/2026/acton_scott.pdf",
+   "source": "ece-speaker-series",
+   "unit": "Cullen - ECE",
+   "end": "2026-10-16T12:15:00-05:00",
+   "all_day": false,
+   "location": "Cullen College of Engineering 2, W122 GP Auditorium Classroom",
+   "description": "ECE Speaker Series. Speaker: Dr. Scott T. Acton",
+   "tags": [],
+   "kind": "seminar",
+   "topics": [
+    "AI & ML",
+    "Vision & Robotics"
+   ],
+   "relevance": 0.95,
+   "reason": "AI term in title",
+   "sources": [
+    "ece-speaker-series"
+   ],
+   "first_seen": "2026-12-15T09:57:59.802796-06:00"
+  },
+  {
+   "uid": "ece:1f93bd73777192f4",
+   "title": "Domain Specific Accelerator (DSA) Architectures for Signal Processing, Communications, and Machine Learning",
+   "start": "2026-10-21T11:15:00-05:00",
+   "url": "https://www.ece.uh.edu/sites/www.ece/files/speakers/2026/gunnam_kiran.pdf",
+   "source": "ece-speaker-series",
+   "unit": "Cullen - ECE",
+   "end": "2026-10-21T12:15:00-05:00",
+   "all_day": false,
+   "location": "Cullen College of Engineering 2, W122 GP Auditorium Classroom",
+   "description": "ECE Speaker Series. Speaker: Dr. Kiran Gunnam",
+   "tags": [],
+   "kind": "seminar",
+   "topics": [
+    "AI & ML"
+   ],
+   "relevance": 0.95,
+   "reason": "AI term in title",
+   "sources": [
+    "ece-speaker-series"
+   ],
+   "first_seen": "2026-12-15T09:57:59.802796-06:00"
+  },
+  {
+   "uid": "ece:901a5209b19f6a04",
+   "title": "Wireless Federated Learning",
+   "start": "2026-10-23T11:15:00-05:00",
+   "url": "https://www.ece.uh.edu/sites/www.ece/files/speakers/2026/poor_h_vincent.pdf",
+   "source": "ece-speaker-series",
+   "unit": "Cullen - ECE",
+   "end": "2026-10-23T12:15:00-05:00",
+   "all_day": false,
+   "location": "Cullen College of Engineering 2, W122 GP Auditorium Classroom",
+   "description": "ECE Speaker Series. Speaker: Dr. H. Vincent Poor",
+   "tags": [],
+   "kind": "seminar",
+   "topics": [
+    "AI & ML"
+   ],
+   "relevance": 0.95,
+   "reason": "AI term in title",
+   "sources": [
+    "ece-speaker-series"
+   ],
+   "first_seen": "2026-12-15T09:57:59.802796-06:00"
+  },
+  {
+   "uid": "ece:3d4f0cf27b8c60b7",
+   "title": "When Deep Learning Meets Cryptography: Toward Secure and Efficient Inference",
+   "start": "2026-11-20T11:15:00-06:00",
+   "url": "https://www.ece.uh.edu/sites/www.ece/files/speakers/2026/wu_hongyi_michael.pdf",
+   "source": "ece-speaker-series",
+   "unit": "Cullen - ECE",
+   "end": "2026-11-20T12:15:00-06:00",
+   "all_day": false,
+   "location": "Cullen College of Engineering 2, W122 GP Auditorium Classroom",
+   "description": "ECE Speaker Series. Speaker: Dr. Hongyi \"Michael\" Wu",
+   "tags": [],
+   "kind": "seminar",
+   "topics": [
+    "AI & ML",
+    "Security & Privacy"
+   ],
+   "relevance": 0.95,
+   "reason": "AI term in title",
+   "sources": [
+    "ece-speaker-series"
+   ],
+   "first_seen": "2026-12-15T09:57:59.802796-06:00"
+  },
   {
    "uid": "uhcal:4d94f0b8-75b7-428f-b1cb-07054fe45f6a:20261203T1000",
    "title": "Microsoft Agent-a-thon: Level 1 Explorer – Build your first AI Agent",

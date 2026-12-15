@@ -8,7 +8,7 @@ from aggregator import output
 from aggregator.classify import classify, detect_kind, rule_score
 from aggregator.model import TZ, Event
 from aggregator.pipeline import dedupe, run
-from aggregator.sources import cullen, moderncampus
+from aggregator.sources import cullen, ece_speakers, moderncampus
 
 ROOT = Path(__file__).resolve().parent.parent
 FIX = Path(__file__).parent / "fixtures"
@@ -51,6 +51,21 @@ class CullenTest(unittest.TestCase):
         self.assertEqual(mae.unit, "Cullen - MAE")
         self.assertEqual(mae.start.utcoffset(), timedelta(hours=-6))
         self.assertTrue(all(e.url.startswith("http") for e in events))
+
+
+class EceSpeakersTest(unittest.TestCase):
+    def test_parse_local_times_and_cutoff(self):
+        page = (FIX / "ece_speaker_series.html").read_text()
+        cfg = {"name": "ece", "url": "u", "days_back": 120}
+        events = ece_speakers.parse(page, cfg, now=datetime(2026, 12, 15, tzinfo=TZ))
+        self.assertEqual(len(events), 3)  # the 2014-era entry is cut off
+        wu = events[0]
+        self.assertIn("Deep Learning Meets Cryptography", wu.title)
+        # The page marks 11:15 with "Z", but it is local time.
+        self.assertEqual(wu.start, datetime(2026, 11, 20, 11, 15, tzinfo=TZ))
+        self.assertIn("Hongyi", wu.description)
+        self.assertTrue(wu.url.startswith("https://www.ece.uh.edu/"))
+        self.assertEqual(wu.kind, "seminar")
 
 
 class ClassifyTest(unittest.TestCase):

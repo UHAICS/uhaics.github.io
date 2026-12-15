@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T09:49:39.389566-06:00",
+ "generated": "2026-12-15T09:57:59.802796-06:00",
  "sources": {
   "uh-calendar": {
    "ok": true,
@@ -10,8 +10,14 @@
   "cullen-engineering": {
    "ok": true,
    "fetched": 31,
-   "seconds": 0.1,
+   "seconds": 0.2,
    "kept": 0
+  },
+  "ece-speaker-series": {
+   "ok": true,
+   "fetched": 11,
+   "seconds": 0.1,
+   "kept": 7
   },
   "manual": {
    "ok": true,
@@ -21,6 +27,6 @@
   }
  },
  "carried_over": 0,
- "total": 16,
+ "total": 23,
  "upcoming": 4
 }
