@@ -288,6 +288,9 @@ class SpeakerTest(unittest.TestCase):
         e = ev("S", speaker="Robbe Goris, Associate Professor, Department of Psychology, "
                             "The University of Texas at Austin")
         self.assertEqual(self.assign(e), ("Robbe Goris", "The University of Texas at Austin"))
+        e = ev("S", speaker="Liwei Chen", affiliation="Associate Professor of the Operations, Business Analytics, "
+                                                    "and Information Systems at the University of Cincinnati")
+        self.assertEqual(self.assign(e), ("Liwei Chen", "University of Cincinnati"))
 
     def test_slash_separates_affiliation(self):
         self.assertEqual(self.assign(ev("S", speaker="Dr. Xiangdong Lyu/UT Health")), ("Xiangdong Lyu", "UT Health"))
