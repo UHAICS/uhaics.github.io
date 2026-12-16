@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T19:16:17.557382-06:00",
+ "generated": "2026-12-15T19:18:10.170670-06:00",
  "sources": {
   "uh-calendar": {
    "ok": true,
@@ -58,7 +58,7 @@
   "cnrcs-seminars": {
    "ok": true,
    "fetched": 12,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "kept": 8
   },
   "chemistry-seminars": {
@@ -76,7 +76,7 @@
   "bauer-finance-seminars": {
    "ok": true,
    "fetched": 0,
-   "seconds": 0.0,
+   "seconds": 0.1,
    "kept": 0
   },
   "biology-seminars": {
