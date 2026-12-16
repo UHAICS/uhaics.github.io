@@ -109,7 +109,8 @@ def run(config: dict, root: Path, out_dir: Path, use_llm: bool = True, now: date
     speakers.assign(kept, llm)
     if llm:
         llm.save()
-        status["llm"] = {"calls": llm.calls, "errors": llm.errors, "model": llm.model}
+        status["llm"] = {"calls": llm.calls, "errors": llm.errors, "model": llm.model,
+                         "gave_up": llm.down}
 
     events = sorted(dedupe(kept), key=lambda e: (e.start, e.title))
     status["total"] = len(events)
