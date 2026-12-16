@@ -10,7 +10,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 from . import output
-from . import speakers
+from . import speakers, summaries
 from .classify import TOPICS, LLMClassifier, classify
 from .model import TZ, Event
 from .sources import ADAPTERS
@@ -124,6 +124,7 @@ def run(config: dict, root: Path, out_dir: Path, use_llm: bool = True, now: date
             carried += 1
     status["carried_over"] = carried
     speakers.assign(kept, llm)
+    summaries.assign(kept, llm)
     if llm:
         llm.save()
         status["llm"] = {"calls": llm.calls, "errors": llm.errors, "model": llm.model,

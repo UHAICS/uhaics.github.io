@@ -262,6 +262,23 @@ class ClassifyTest(unittest.TestCase):
             self.assertEqual(post.call_count, 3)
             self.assertTrue(llm.down)
 
+    def test_bad_replies_do_not_trip_the_breaker(self):
+        import tempfile
+
+        from unittest import mock
+
+        from aggregator.classify import LLMClassifier
+
+        reply = {"choices": [{"message": {"content": "Sure! It is relevant."}}]}
+        with tempfile.TemporaryDirectory() as d:
+            llm = LLMClassifier({"base_url": "http://x/v1", "model": "m"}, Path(d) / "c.json")
+            with mock.patch("aggregator.classify.post_json", return_value=reply) as post, \
+                    self.assertLogs("aggregator.classify", "WARNING"):
+                for i in range(5):
+                    llm.judge(ev(f"Borderline talk {i}"))
+            self.assertEqual(post.call_count, 5)
+            self.assertFalse(llm.down)
+
     def test_kinds(self):
         self.assertEqual(detect_kind("[Proposal Defense] Something"), "defense")
         self.assertEqual(detect_kind("Computer Science Distinguished Seminar"), "seminar")
@@ -345,6 +362,32 @@ class DedupeTest(unittest.TestCase):
         merged = dedupe([a, b])
         self.assertEqual(len(merged), 1)
         self.assertEqual(merged[0].sources, ["cullen", "uh-calendar"])
+
+
+class SummaryTest(unittest.TestCase):
+    class FakeLLM:
+        def __init__(self, out):
+            self.out, self.seen = out, []
+
+        def summarize(self, e, text):
+            self.seen.append(text)
+            return self.out
+
+    def test_only_long_abstracts_without_the_speaker_header(self):
+        from aggregator import summaries
+        long_ = ev("Talk", desc="CS Seminar. Speaker: Ann Lee, Rice\n\n" + "Graphs are everywhere. " * 30)
+        short = ev("Short", desc="CS Seminar. Speaker: Ann Lee")
+        llm = self.FakeLLM("A talk about graphs.")
+        summaries.assign([long_, short], llm)
+        self.assertEqual((long_.summary, short.summary), ("A talk about graphs.", ""))
+        self.assertTrue(llm.seen[0].startswith("Graphs are everywhere."))
+
+    def test_llm_down_keeps_previous_summary(self):
+        from aggregator import summaries
+        e = ev("Talk", desc="Graphs. " * 80)
+        e.summary = "From the last run."
+        summaries.assign([e], self.FakeLLM(None))
+        self.assertEqual(e.summary, "From the last run.")
 
 
 class DedupeSpeakerTest(unittest.TestCase):

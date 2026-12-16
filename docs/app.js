@@ -105,7 +105,7 @@
     if (state.kinds.size && !state.kinds.has(e.kind)) return false;
     if (state.topics.size && !e.topics.some((t) => state.topics.has(t))) return false;
     if (state.q) {
-      const hay = `${e.title} ${e.speaker || ""} ${e.unit} ${e.location} ${e.description}`.toLowerCase();
+      const hay = `${e.title} ${e.speaker || ""} ${e.summary || ""} ${e.unit} ${e.location} ${e.description}`.toLowerCase();
       if (!state.q.split(/\s+/).every((w) => hay.includes(w))) return false;
     }
     return true;
@@ -141,6 +141,7 @@
         el("h3", {}, e.url ? el("a", { href: e.url, target: "_blank", rel: "noopener" }, e.title) : e.title),
         e.speaker ? el("div", { class: "speaker" }, e.speaker, e.affiliation ? el("span", {}, ` · ${e.affiliation}`) : null) : null,
         el("div", { class: "meta" }, [e.unit, e.location].filter(Boolean).join(" · ")),
+        e.summary ? el("p", { class: "summary", title: "Automatic one-line summary of the abstract" }, e.summary) : null,
         el("div", { class: "badges" },
           el("span", { class: "badge kind" }, (KIND_LABELS[e.kind] || e.kind).replace(/ &.*| \(.*/, "")),
           e.topics.map((t) => el("span", { class: "badge" }, t)),
