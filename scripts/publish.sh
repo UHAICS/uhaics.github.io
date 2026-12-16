@@ -31,8 +31,10 @@ fi
 
 git add docs/data
 # Skip the commit when only timestamps changed, to keep history readable.
+# Not grep -q: it exits at the first match, the writers get SIGPIPE, and with pipefail a big
+# diff would read as "no changes".
 if git diff --cached -U0 docs/data | grep -E '^[+-][^+-]' \
-    | grep -vqE '"generated"|DTSTAMP|lastBuildDate|"seconds"'; then
+    | grep -vE '"generated"|DTSTAMP|lastBuildDate|"seconds"' >/dev/null; then
   git commit -q -m "Update events $(date +%Y-%m-%dT%H:%M)" && git push -q && echo "$(date -Is) published"
 else
   git reset -q docs/data
