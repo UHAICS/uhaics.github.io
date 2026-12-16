@@ -55,8 +55,16 @@ def looks_like_name(s: str) -> bool:
 
 def clean_affiliation(s: str) -> str:
     """Institution only: drop job titles and a leading "Department of X," before the institution."""
+    raw = [p.strip() for p in " ".join(s.split()).strip(" ,;:-–/").split(",")]
+    # "Associate Professor of Operations, Business Analytics, and IS at the University of Cincinnati":
+    # an "at <institution>" wins over everything before it. ("University of Texas at Austin" is kept.)
+    for i, p in enumerate(raw):
+        tail = p.rsplit(" at ", 1)[1] if " at " in p else ""
+        if tail and _ORG.search(tail):
+            raw = [re.sub(r"^the\s+", "", tail, flags=re.I)] + raw[i + 1:]
+            break
     parts = []
-    for p in " ".join(s.split()).strip(" ,;:-–/").split(","):
+    for p in raw:
         p = p.strip()
         if p and _JOB.search(p):  # "Associate Professor" -> drop; "Ferrari Professor at the X School" -> "X School"
             p = re.sub(r"^the\s+", "", p.rsplit(" at ", 1)[1], flags=re.I) if " at " in p else ""
