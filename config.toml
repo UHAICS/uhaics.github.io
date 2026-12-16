@@ -32,15 +32,17 @@ exclude_title_patterns = [
 ]
 
 [classifier.llm]
-# OpenAI-compatible chat endpoint, e.g. vLLM / Ollama on babylon.
+# OpenAI-compatible chat endpoint: vLLM on shiraz2, reachable from babylon.
 # Environment variables LLM_BASE_URL and LLM_MODEL override these values;
-# the API key (if any) is read from the variable named by api_key_env.
-enabled = false
-base_url = "http://localhost:8000/v1"
-model = ""
-api_key_env = "LLM_API_KEY"
+# the API key is read from the variable named by api_key_env (on babylon, state/env exports it).
+enabled = true
+base_url = "http://shiraz2.cs.uh.edu:8000/v1"
+model = "qwen3.6-35b-a3b"
+api_key_env = "OPENAI_API_KEY"
 mode = "borderline"   # "borderline": only uncertain items; "all": every candidate
 timeout = 120
+# Qwen3 thinks by default: ~9 s per call instead of ~0.3 s, with no gain for a yes/no judgement.
+extra_body = { chat_template_kwargs = { enable_thinking = false } }
 
 # ---------------------------------------------------------------- sources
 

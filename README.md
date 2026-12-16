@@ -96,10 +96,15 @@ Judgements are cached in `state/llm_cache.json`, so each event is only sent once
 ```toml
 [classifier.llm]
 enabled = true
-base_url = "http://localhost:8000/v1"   # vLLM / Ollama (http://localhost:11434/v1) / llama.cpp on babylon
-model = "Qwen/Qwen2.5-7B-Instruct"
-mode = "borderline"                     # or "all" to also re-tag topics of kept events
+base_url = "http://shiraz2.cs.uh.edu:8000/v1"   # any OpenAI-compatible server (vLLM, Ollama, llama.cpp)
+model = "qwen3.6-35b-a3b"
+api_key_env = "OPENAI_API_KEY"                  # env var holding the bearer token
+mode = "borderline"                             # or "all" to also re-tag topics of kept events
+extra_body = { chat_template_kwargs = { enable_thinking = false } }   # extra request fields
 ```
+
+Without the key (e.g. on a laptop), calls fail and those events fall back to the rules; use
+`--no-llm` to skip the calls entirely.
 
 ## Running
 
@@ -123,9 +128,10 @@ and a failed source's upcoming events are carried over from the previous run, so
 - babylon runs Python 3.10, so `tomli` is installed with `python3 -m pip install --user tomli`.
 - **Health:** `state/publish.log` on babylon, and `docs/data/status.json` (per-source counts and errors).
   For email alerts, add `MAILTO=...` above the cron line.
-- **LLM (not enabled):** babylon has no GPU or model server. To enable it, point `LLM_BASE_URL` /
-  `LLM_MODEL` (and `LLM_API_KEY`) in `state/env` on babylon at any OpenAI-compatible endpoint, and set
-  `classifier.llm.enabled = true`.
+- **LLM:** vLLM on `shiraz2.cs.uh.edu:8000` (Qwen3.6-35B-A3B), reached from babylon. The key is
+  `OPENAI_API_KEY`, exported in babylon's `~/.bashrc`, past its non-interactive guard, so cron doesn't
+  see it. `state/env` (not committed, sourced by `publish.sh`) loads that line from `~/.bashrc`.
+  `LLM_BASE_URL` / `LLM_MODEL` in `state/env` override the config.
 - Because babylon commits data to `main`, run `git pull` before editing elsewhere.
 
 ## Maintenance

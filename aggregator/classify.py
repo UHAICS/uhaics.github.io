@@ -142,6 +142,8 @@ class LLMClassifier:
         self.model = os.environ.get("LLM_MODEL", cfg.get("model", ""))
         self.api_key = os.environ.get(cfg.get("api_key_env", "LLM_API_KEY"), "")
         self.timeout = int(cfg.get("timeout", 120))
+        # Extra request fields, e.g. chat_template_kwargs = {enable_thinking = false} for Qwen3 on vLLM.
+        self.extra = dict(cfg.get("extra_body", {}))
         self.cache_path = cache_path
         self.cache: dict = json.loads(cache_path.read_text()) if cache_path.exists() else {}
         self.calls = self.errors = 0
@@ -161,11 +163,12 @@ class LLMClassifier:
             resp = post_json(
                 f"{self.base_url}/chat/completions",
                 {"model": self.model, "temperature": 0,
-                 "messages": [{"role": "user", "content": prompt}]},
+                 "messages": [{"role": "user", "content": prompt}], **self.extra},
                 headers=headers,
                 timeout=self.timeout,
             )
-            text = resp["choices"][0]["message"]["content"]
+            text = resp["choices"][0]["message"]["content"] or ""
+            text = re.sub(r"<think>.*?</think>", "", text, flags=re.S)  # servers without a reasoning parser
             verdict = json.loads(re.search(r"\{.*\}", text, re.S).group(0))
             verdict = {
                 "relevant": bool(verdict.get("relevant")),
