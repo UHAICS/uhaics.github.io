@@ -63,6 +63,26 @@ def dedupe(events: list[Event]) -> list[Event]:
     return list(best.values())
 
 
+def _health(status: dict, path: Path, config: dict) -> list[dict]:
+    """Count consecutive bad runs per source (and for the LLM) in state/health.json; anything bad
+    for `alert_after_runs` runs in a row becomes an alert in status.json, which the GitHub
+    "site health" workflow turns into an issue. One bad run is usually a site hiccup."""
+    try:
+        counts = json.loads(path.read_text()) if path.exists() else {}
+    except ValueError:
+        counts = {}
+    problems = {name: s.get("error") or s.get("warning") for name, s in status["sources"].items()
+                if not s.get("ok") or s.get("warning")}
+    llm = status.get("llm")
+    if llm and (llm.get("gave_up") or (llm.get("calls") and llm.get("errors") == llm.get("calls"))):
+        problems["llm"] = f"LLM server unreachable or failing ({llm.get('model')})"
+    counts = {name: counts.get(name, 0) + 1 for name in problems}
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(counts, indent=1, sort_keys=True))
+    after = config.get("site", {}).get("alert_after_runs", 2)
+    return [{"what": name, "runs": n, "detail": problems[name]} for name, n in sorted(counts.items()) if n >= after]
+
+
 def _load_previous(path: Path) -> list[Event]:
     if not path.exists():
         return []
@@ -129,6 +149,8 @@ def run(config: dict, root: Path, out_dir: Path, use_llm: bool = True, now: date
         llm.save()
         status["llm"] = {"calls": llm.calls, "errors": llm.errors, "model": llm.model,
                          "gave_up": llm.down}
+
+    status["alerts"] = _health(status, root / "state" / "health.json", config)
 
     events = sorted(dedupe(kept), key=lambda e: (e.start, e.title))
     status["total"] = len(events)

@@ -1,0 +1,35 @@
+# Opens one "site health" issue when a source or the LLM has failed 2+ runs in a row, or when
+# babylon stops publishing; updates it while the problem lasts and closes it on recovery.
+name: site health
+on:
+  push:
+    branches: [main]
+    paths: [docs/data/status.json]
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+concurrency: site-health
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check status.json and open/update/close the issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -u
+          gh label create site-health --color B60205 --description "Automatic: a source or the updater is failing" --force >/dev/null
+          open=$(gh issue list --label site-health --state open --json number --jq '.[0].number // empty')
+          if python3 scripts/health_check.py > body.md; then
+            if [ -n "$open" ]; then
+              gh issue close "$open" --comment "Recovered: all sources healthy as of $(date -u +%FT%RZ)."
+            fi
+          elif [ -n "$open" ]; then
+            gh issue edit "$open" --body-file body.md
+          else
+            gh issue create --title "Site health: something needs attention" --label site-health --body-file body.md
+          fi
