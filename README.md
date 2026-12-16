@@ -119,6 +119,46 @@ Seminars and defenses show "Name · Affiliation" under the title (`speaker` / `a
 
 A blank speaker shows nothing on the page.
 
+**Summaries:** with the LLM enabled, events with a long abstract (400+ characters) get a one-line
+summary under the title (`summary`), cached like the other LLM calls.
+
+**Duplicates:** cross-listed copies merge when they have the same normalized title on the same day,
+or the same single speaker on the same day.
+
+## Weekly digest
+
+`docs/data/digest.html` ("This week" on the site) is rebuilt on every run. To send it every Monday,
+put one or more channels in `state/env` on babylon and add the cron line in `scripts/send_digest.sh`:
+
+| Channel | Settings in `state/env` |
+|---|---|
+| Slack | `DIGEST_SLACK_WEBHOOK` (incoming webhook URL) |
+| Teams | `DIGEST_TEAMS_WEBHOOK` (Workflows: "Post to a channel when a webhook request is received") |
+| Email | `DIGEST_SMTP_HOST`, `DIGEST_SMTP_PORT` (587), `DIGEST_SMTP_USER`, `DIGEST_SMTP_PASSWORD`, `DIGEST_FROM`, `DIGEST_TO` (comma-separated, sent as Bcc) |
+
+`python3 -m aggregator digest [--format text|html|slack|teams]` previews it without sending.
+
+## Submitted events
+
+The "Suggest an event" issue form (label `event-submission`) runs `.github/workflows/event-submission.yml`.
+It reads the form with `scripts/submission.py` and opens a pull request that adds the event to
+`manual_events.toml` and closes the issue. **Merging the pull request publishes the event** at the next
+babylon run. Editing the issue updates the pull request. If the date or time can't be read, the bot
+comments on the issue instead.
+
+## Measuring the filter
+
+```bash
+python3 -m aggregator sample   # eval/labels.csv: 52 kept, 100 borderline, 60 rejected events
+# fill in the label column: y = belongs on the site, n = doesn't
+python3 -m aggregator eval     # precision / recall of rules-only and rules+LLM (run on babylon for the LLM)
+```
+
+Each labelled event is weighted by how much of its group (kept / borderline / rejected) it stands for,
+so the numbers estimate the whole fetch. The output lists the events the filter kept wrongly or missed.
+Rerun `eval` after changing rules, prompts or the model; `sample` again only when the sources change a lot
+(labels already given are kept).
+
 ## Running
 
 ```bash
@@ -140,7 +180,11 @@ and a failed source's upcoming events are carried over from the previous run, so
   write access) and commits as "uhaics-bot (babylon)", only when events actually changed.
 - babylon runs Python 3.10, so `tomli` is installed with `python3 -m pip install --user tomli`.
 - **Health:** `state/publish.log` on babylon, and `docs/data/status.json` (per-source counts and errors).
-  For email alerts, add `MAILTO=...` above the cron line.
+  A source or the LLM that fails 2 runs in a row is listed under `alerts`. The **site health** workflow
+  then opens a GitHub issue labelled `site-health`, and it does the same if `status.json` is more than
+  36 hours old. `publish.sh` commits a daily heartbeat, so a quiet week doesn't look like a dead updater.
+  The workflow closes the issue on recovery. The LLM gives up for the rest of a run after 3 failures in
+  a row (30 s timeout each).
 - **LLM:** vLLM on `shiraz2.cs.uh.edu:8000` (Qwen3.6-35B-A3B), reached from babylon. The key is
   `OPENAI_API_KEY`, exported in babylon's `~/.bashrc`, past its non-interactive guard, so cron doesn't
   see it. `state/env` (not committed, sourced by `publish.sh`) loads that line from `~/.bashrc`.
