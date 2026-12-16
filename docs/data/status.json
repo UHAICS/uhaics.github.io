@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-15T19:45:08.374549-06:00",
+ "generated": "2026-12-16T00:07:01.980293-06:00",
  "sources": {
   "uh-calendar": {
    "ok": true,
-   "fetched": 463,
+   "fetched": 450,
    "seconds": 1.1,
    "kept": 16
   },
   "cullen-engineering": {
    "ok": true,
    "fetched": 31,
-   "seconds": 0.0,
+   "seconds": 0.1,
    "kept": 0
   },
   "ece-speaker-series": {
@@ -22,13 +22,13 @@
   "bauer-disc-seminars": {
    "ok": true,
    "fetched": 17,
-   "seconds": 0.1,
+   "seconds": 0.2,
    "kept": 12
   },
   "cs-seminars": {
    "ok": true,
    "fetched": 14,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "kept": 14
   },
   "math-colloquium": {
@@ -40,7 +40,7 @@
   "math-data-enabled-science": {
    "ok": true,
    "fetched": 13,
-   "seconds": 0.1,
+   "seconds": 0.5,
    "kept": 8
   },
   "math-statistics-seminar": {
@@ -52,7 +52,7 @@
   "physics-colloquium": {
    "ok": true,
    "fetched": 20,
-   "seconds": 0.0,
+   "seconds": 0.1,
    "kept": 1
   },
   "cnrcs-seminars": {
@@ -94,7 +94,7 @@
   "bme-seminars": {
    "ok": true,
    "fetched": 13,
-   "seconds": 0.0,
+   "seconds": 0.1,
    "kept": 0
   },
   "me-seminars": {
@@ -106,13 +106,13 @@
   "ise-seminars": {
    "ok": true,
    "fetched": 0,
-   "seconds": 0.0,
+   "seconds": 0.3,
    "kept": 0
   },
   "materials-seminars": {
    "ok": true,
    "fetched": 0,
-   "seconds": 0.0,
+   "seconds": 0.1,
    "kept": 0
   },
   "ece-seminars": {
@@ -124,19 +124,19 @@
   "cee-beyer-lecture": {
    "ok": true,
    "fetched": 0,
-   "seconds": 0.0,
+   "seconds": 0.1,
    "kept": 0
   },
   "ist-seminars": {
    "ok": true,
    "fetched": 0,
-   "seconds": 0.2,
+   "seconds": 0.3,
    "kept": 0
   },
   "hdcs-foresight": {
    "ok": true,
    "fetched": 4,
-   "seconds": 0.2,
+   "seconds": 0.3,
    "kept": 0
   },
   "bauer-marketing-seminars": {
@@ -148,7 +148,7 @@
   "eti-seminars": {
    "ok": true,
    "fetched": 0,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "kept": 0
   },
   "honors-lyceum": {
@@ -166,7 +166,7 @@
  },
  "carried_over": 0,
  "llm": {
-  "calls": 23,
+  "calls": 0,
   "errors": 0,
   "model": "qwen3.6-35b-a3b",
   "gave_up": false
