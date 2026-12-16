@@ -1,29 +1,29 @@
 {
- "generated": "2026-12-15T18:07:02.045159-06:00",
+ "generated": "2026-12-15T19:16:17.557382-06:00",
  "sources": {
   "uh-calendar": {
    "ok": true,
    "fetched": 463,
-   "seconds": 1.1,
+   "seconds": 1.0,
    "kept": 16
   },
   "cullen-engineering": {
    "ok": true,
    "fetched": 31,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "kept": 0
   },
   "ece-speaker-series": {
    "ok": true,
    "fetched": 11,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "kept": 7
   },
   "bauer-disc-seminars": {
    "ok": true,
    "fetched": 17,
-   "seconds": 0.1,
-   "kept": 8
+   "seconds": 0.0,
+   "kept": 12
   },
   "cs-seminars": {
    "ok": true,
@@ -34,20 +34,20 @@
   "math-colloquium": {
    "ok": true,
    "fetched": 4,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "kept": 0
   },
   "math-data-enabled-science": {
    "ok": true,
    "fetched": 13,
-   "seconds": 0.2,
-   "kept": 2
+   "seconds": 0.1,
+   "kept": 8
   },
   "math-statistics-seminar": {
    "ok": true,
    "fetched": 6,
-   "seconds": 0.3,
-   "kept": 0
+   "seconds": 0.2,
+   "kept": 2
   },
   "physics-colloquium": {
    "ok": true,
@@ -58,8 +58,8 @@
   "cnrcs-seminars": {
    "ok": true,
    "fetched": 12,
-   "seconds": 0.0,
-   "kept": 0
+   "seconds": 0.1,
+   "kept": 8
   },
   "chemistry-seminars": {
    "ok": true,
@@ -106,49 +106,49 @@
   "ise-seminars": {
    "ok": true,
    "fetched": 0,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "kept": 0
   },
   "materials-seminars": {
    "ok": true,
    "fetched": 0,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "kept": 0
   },
   "ece-seminars": {
    "ok": true,
    "fetched": 0,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "kept": 0
   },
   "cee-beyer-lecture": {
    "ok": true,
    "fetched": 0,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "kept": 0
   },
   "ist-seminars": {
    "ok": true,
    "fetched": 0,
-   "seconds": 0.7,
+   "seconds": 0.2,
    "kept": 0
   },
   "hdcs-foresight": {
    "ok": true,
    "fetched": 4,
-   "seconds": 0.3,
+   "seconds": 0.2,
    "kept": 0
   },
   "bauer-marketing-seminars": {
    "ok": true,
    "fetched": 14,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "kept": 2
   },
   "eti-seminars": {
    "ok": true,
    "fetched": 0,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "kept": 0
   },
   "honors-lyceum": {
@@ -165,6 +165,12 @@
   }
  },
  "carried_over": 0,
- "total": 51,
- "upcoming": 7
+ "llm": {
+  "calls": 0,
+  "errors": 0,
+  "model": "qwen3.6-35b-a3b",
+  "gave_up": false
+ },
+ "total": 71,
+ "upcoming": 13
 }
