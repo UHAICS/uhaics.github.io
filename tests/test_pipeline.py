@@ -347,6 +347,28 @@ class DedupeTest(unittest.TestCase):
         self.assertEqual(merged[0].sources, ["cullen", "uh-calendar"])
 
 
+class DedupeSpeakerTest(unittest.TestCase):
+    def test_same_speaker_same_day_merges(self):
+        a = ev("Computer Science Distinguished Seminar: Jian Pei", speaker="Jian Pei", relevance=0.9)
+        a.source = "cs-seminars"
+        b = ev("[Seminar] Trustworthy Data Science at Scale", speaker="Jian Pei", relevance=0.8,
+               desc="a much longer abstract than the other copy")
+        b.uid, b.source = "cal", "uh-calendar"
+        merged = dedupe([a, b])
+        self.assertEqual(len(merged), 1)
+        self.assertEqual(merged[0].sources, ["cs-seminars", "uh-calendar"])
+
+    def test_panels_and_other_days_do_not_merge(self):
+        p1 = ev("Panel A", speaker="Ann Lee, Bo Chen and Cy Diaz")
+        p2 = ev("Panel B", speaker="Ann Lee, Bo Chen and Cy Diaz")
+        p2.uid = "p2"
+        self.assertEqual(len(dedupe([p1, p2])), 2)
+        d1 = ev("Talk one", speaker="Ann Lee")
+        d2 = ev("Talk two", speaker="Ann Lee")
+        d2.uid, d2.start = "d2", d2.start + timedelta(days=1)
+        self.assertEqual(len(dedupe([d1, d2])), 2)
+
+
 class OutputTest(unittest.TestCase):
     def test_ics_lines_are_folded_and_escaped(self):
         e = ev("A, very; long title " + "x" * 120, desc="line1\nline2")

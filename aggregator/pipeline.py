@@ -24,25 +24,42 @@ def _norm_title(t: str) -> str:
     return re.sub(r"[^a-z0-9]+", " ", t).strip()[:60]
 
 
+def _speaker_key(e: Event) -> str:
+    """One named person (not a panel), normalized; "" when there's nothing reliable to match on."""
+    if not e.speaker or re.search(r",|\band\b|&", e.speaker):
+        return ""
+    return re.sub(r"[^a-z]+", " ", e.speaker.lower()).strip()
+
+
 def dedupe(events: list[Event]) -> list[Event]:
-    """Merge cross-listed copies of the same event (same normalized title on the same day)."""
-    best: dict[tuple, Event] = {}
+    """Merge cross-listed copies of the same event: same normalized title on the same day, or the
+    same speaker on the same day ("CS Seminar: Jian Pei" vs. the full talk title elsewhere)."""
+    best: dict[int, Event] = {}
+    index: dict[tuple, int] = {}
     for e in events:
-        key = (_norm_title(e.title), e.start.date())
-        cur = best.get(key)
+        keys = [("t", _norm_title(e.title), e.start.date())]
+        if _speaker_key(e):
+            keys.append(("s", _speaker_key(e), e.start.date()))
+        slot = next((index[k] for k in keys if k in index), None)
+        cur = best.get(slot) if slot is not None else None
         if cur is None:
+            slot = len(best)
             e.sources = sorted({*e.sources, e.source})
-            best[key] = e
-            continue
-        winner, other = (e, cur) if (e.relevance, len(e.description)) > (cur.relevance, len(cur.description)) else (cur, e)
-        winner.sources = sorted({*cur.sources, e.source})
-        merged = {*winner.topics, *other.topics}
-        winner.topics = [t for t in TOPICS if t in merged]  # canonical order, so output is stable
-        seen = [x for x in (cur.first_seen, e.first_seen) if x]
-        winner.first_seen = min(seen) if seen else ""
-        if not winner.speaker:
-            winner.speaker, winner.affiliation = other.speaker, other.affiliation
-        best[key] = winner
+            best[slot] = e
+        else:
+            winner, other = (e, cur) if (e.relevance, len(e.description)) > (cur.relevance, len(cur.description)) else (cur, e)
+            winner.sources = sorted({*cur.sources, *e.sources, e.source})
+            merged = {*winner.topics, *other.topics}
+            winner.topics = [t for t in TOPICS if t in merged]  # canonical order, so output is stable
+            seen = [x for x in (cur.first_seen, e.first_seen) if x]
+            winner.first_seen = min(seen) if seen else ""
+            if not winner.speaker:
+                winner.speaker, winner.affiliation = other.speaker, other.affiliation
+            if not winner.summary:
+                winner.summary = other.summary
+            best[slot] = winner
+        for k in keys:
+            index.setdefault(k, slot)
     return list(best.values())
 
 
