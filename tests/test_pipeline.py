@@ -515,5 +515,37 @@ class HealthCheckScriptTest(unittest.TestCase):
         self.assertTrue(problems[1].startswith("The LLM: unreachable (3 runs"))
 
 
+class SubmissionTest(unittest.TestCase):
+    def setUp(self):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("sub", ROOT / "scripts" / "submission.py")
+        self.sub = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(self.sub)
+
+    def body(self, when, title="Intro to LLM Agents Workshop"):
+        return (f"### Event title\n\n{title}\n\n### Date and time\n\n{when}\n\n### Location\n\n_No response_\n\n"
+                "### Host (department, college, or student organization)\n\nACM@UH\n")
+
+    def test_formats_people_type(self):
+        for when, start, end in [("2027-02-12 11:30–12:45", (11, 30), (12, 45)),
+                                 ("Feb 12, 2027 2:00-3:30 PM", (14, 0), (15, 30)),
+                                 ("2/12/2027 1:00 - 2:00", (13, 0), (14, 0)),
+                                 ("2027-02-12 at noon", (12, 0), (13, 0))]:
+            ev, _ = self.sub.parse(self.body(when))
+            self.assertEqual(((ev["start"].hour, ev["start"].minute), (ev["end"].hour, ev["end"].minute)),
+                             (start, end), when)
+            self.assertEqual((ev["unit"], ev["location"], ev["kind"]), ("ACM@UH", "", "workshop"))
+
+    def test_unreadable_date_explains(self):
+        ev, msg = self.sub.parse(self.body("next Friday afternoon"))
+        self.assertIsNone(ev)
+        self.assertIn("couldn't read a date", msg)
+
+    def test_toml_round_trip(self):
+        ev, _ = self.sub.parse(self.body("2027-02-12 11:30–12:45", title='Talk on "agents" \\ tools'))
+        data = tomllib.loads(self.sub.to_toml(ev, 7))
+        self.assertEqual(data["event"][0]["title"], 'Talk on "agents" \\ tools')
+
+
 if __name__ == "__main__":
     unittest.main()

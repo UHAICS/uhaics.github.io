@@ -1,0 +1,45 @@
+# "Suggest an event" issue -> pull request adding it to manual_events.toml (merge = publish).
+# Editing the issue updates the pull request; if the date or time can't be read, the bot
+# comments and waits for an edit. Issue text only reaches the shell through env vars.
+name: event submission
+on:
+  issues:
+    types: [opened, edited, labeled]
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+concurrency: submission-${{ github.event.issue.number }}
+jobs:
+  to-pr:
+    if: contains(github.event.issue.labels.*.name, 'event-submission') && github.event.issue.state == 'open'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Parse the issue and open or update the pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUM: ${{ github.event.issue.number }}
+          BODY: ${{ github.event.issue.body }}
+          TITLE: ${{ github.event.issue.title }}
+        run: |
+          set -eu
+          printf '%s' "$BODY" > "$RUNNER_TEMP/body.md"
+          if ! python3 scripts/submission.py "$NUM" < "$RUNNER_TEMP/body.md" > "$RUNNER_TEMP/out.md"; then
+            gh issue comment "$NUM" --body-file "$RUNNER_TEMP/out.md"
+            exit 0
+          fi
+          branch="submission/issue-$NUM"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$branch"
+          git commit -qam "Add submitted event from #$NUM"
+          git push -qf origin "$branch"
+          pr=$(gh pr list --head "$branch" --state open --json number --jq '.[0].number // empty')
+          if [ -n "$pr" ]; then
+            gh pr edit "$pr" --body-file "$RUNNER_TEMP/out.md"
+          else
+            title="Add event: ${TITLE#\[Event\] }"
+            url=$(gh pr create --head "$branch" --base main --title "$title" --body-file "$RUNNER_TEMP/out.md")
+            gh issue comment "$NUM" --body "Thanks! $url adds this event; it appears on the site within 6 hours of being merged. Editing this issue updates it."
+          fi
