@@ -40,6 +40,11 @@ jobs:
             gh pr edit "$pr" --body-file "$RUNNER_TEMP/out.md"
           else
             title="Add event: ${TITLE#\[Event\] }"
-            url=$(gh pr create --head "$branch" --base main --title "$title" --body-file "$RUNNER_TEMP/out.md")
-            gh issue comment "$NUM" --body "Thanks! $url adds this event; it appears on the site within 6 hours of being merged. Editing this issue updates it."
+            if url=$(gh pr create --head "$branch" --base main --title "$title" --body-file "$RUNNER_TEMP/out.md"); then
+              gh issue comment "$NUM" --body "Thanks! $url adds this event; it appears on the site within 6 hours of being merged. Editing this issue updates it."
+            else
+              # The repo doesn't let Actions open pull requests (Settings > Actions > General): hand it to a maintainer.
+              compare="https://github.com/$GITHUB_REPOSITORY/compare/main...$branch?expand=1"
+              gh issue comment "$NUM" --body "Thanks! The event is ready on branch \`$branch\`. A maintainer can [open the pull request]($compare) to add it; it appears on the site within 6 hours of being merged."
+            fi
           fi
