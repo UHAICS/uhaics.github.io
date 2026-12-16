@@ -40,6 +40,60 @@
     return `https://calendar.google.com/calendar/render?${p}`;
   }
 
+  function outlookLink(e) {
+    // Microsoft 365 (UH accounts). Times in UTC ISO form; Outlook converts to the viewer's zone.
+    const start = new Date(e.start);
+    const end = e.end ? new Date(e.end) : new Date(start.getTime() + 3600e3);
+    const p = new URLSearchParams({
+      path: "/calendar/action/compose", rru: "addevent", subject: e.title,
+      startdt: e.all_day ? e.start.slice(0, 10) : start.toISOString(),
+      enddt: e.all_day ? (e.end || e.start).slice(0, 10) : end.toISOString(),
+      location: e.location || "", body: `${e.url}\n\n${(e.description || "").slice(0, 800)}`,
+    });
+    if (e.all_day) p.set("allday", "true");
+    return `https://outlook.office.com/calendar/0/deeplink/compose?${p}`;
+  }
+
+  // One-event .ics, built in the browser (same rules as aggregator/output.py).
+  function icsFor(e) {
+    const esc = (s) => String(s).replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\r?\n/g, "\\n");
+    const utc = (d) => d.toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, "");
+    const day = (iso) => iso.slice(0, 10).replace(/-/g, "");
+    const enc = new TextEncoder();
+    const fold = (line) => {  // RFC 5545: at most 75 octets per line
+      const out = []; let cur = "", n = 0;
+      for (const ch of line) {
+        const b = enc.encode(ch).length;
+        if (n + b > (out.length ? 74 : 75)) { out.push(cur); cur = ""; n = 0; }
+        cur += ch; n += b;
+      }
+      out.push(cur);
+      return out.join("\r\n ");
+    };
+    const start = new Date(e.start);
+    const end = e.end ? new Date(e.end) : new Date(start.getTime() + 3600e3);
+    const dayAfter = (iso) => { const d = new Date(iso.slice(0, 10) + "T12:00:00Z"); d.setUTCDate(d.getUTCDate() + 1); return d.toISOString().slice(0, 10).replace(/-/g, ""); };
+    const lines = [
+      "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//uh-computing-events//site//EN", "METHOD:PUBLISH",
+      "BEGIN:VEVENT", `UID:${e.uid}@uh-computing-events`, `DTSTAMP:${utc(new Date())}`,
+      ...(e.all_day ? [`DTSTART;VALUE=DATE:${day(e.start)}`, `DTEND;VALUE=DATE:${dayAfter(e.end || e.start)}`]
+                    : [`DTSTART:${utc(start)}`, `DTEND:${utc(end)}`]),
+      `SUMMARY:${esc(e.title)}`,
+      ...(e.location ? [`LOCATION:${esc(e.location)}`] : []),
+      ...(e.url ? [`URL:${e.url}`] : []),
+      `DESCRIPTION:${esc([e.speaker && `Speaker: ${e.speaker}`, e.description, `Posted by: ${e.unit}`, e.url].filter(Boolean).join("\n\n"))}`,
+      "END:VEVENT", "END:VCALENDAR",
+    ];
+    return lines.map(fold).join("\r\n") + "\r\n";
+  }
+
+  function downloadIcs(e) {
+    const url = URL.createObjectURL(new Blob([icsFor(e)], { type: "text/calendar;charset=utf-8" }));
+    const a = el("a", { href: url, download: `${e.title.replace(/[^\w]+/g, "-").replace(/^-|-$/g, "").slice(0, 60) || "event"}.ics` });
+    document.body.append(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  }
+
   function inRange(e) {
     const end = new Date(e.end || e.start).getTime();
     const cutoff = Date.now() - 3600e3;
@@ -93,7 +147,11 @@
           isNew ? el("span", { class: "badge new" }, "New") : null),
         e.description ? el("details", {}, el("summary", {}, "Details"), el("p", {}, e.description)) : null,
         state.when === "upcoming"
-          ? el("div", { class: "actions" }, el("a", { href: gcalLink(e), target: "_blank", rel: "noopener" }, "Add to Google Calendar"))
+          ? el("div", { class: "actions" }, "Add to: ",
+              el("a", { href: gcalLink(e), target: "_blank", rel: "noopener" }, "Google"), " · ",
+              el("a", { href: outlookLink(e), target: "_blank", rel: "noopener" }, "Outlook"), " · ",
+              (() => { const b = el("button", { type: "button", class: "linklike" }, "Apple / other (.ics)");
+                       b.addEventListener("click", () => downloadIcs(e)); return b; })())
           : null));
   }
 
