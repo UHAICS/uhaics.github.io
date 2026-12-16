@@ -147,6 +147,10 @@ class LLMClassifier:
         self.cache_path = cache_path
         self.cache: dict = json.loads(cache_path.read_text()) if cache_path.exists() else {}
         self.calls = self.errors = 0
+        # A server that hangs would otherwise cost `timeout` seconds per event, for hundreds of events.
+        self.max_failures = int(cfg.get("max_consecutive_failures", 3))
+        self.failures_in_a_row = 0
+        self.down = False
 
     def judge(self, ev: Event) -> dict | None:
         prompt = (
@@ -157,6 +161,8 @@ class LLMClassifier:
         key = hashlib.sha1(f"{self.model}|{prompt}".encode()).hexdigest()
         if key in self.cache:
             return self.cache[key]
+        if self.down:
+            return None
         try:
             verdict = self._chat(prompt)
             verdict = {
@@ -181,6 +187,18 @@ class LLMClassifier:
     )
 
     def _chat(self, prompt: str) -> dict:
+        try:
+            out = self._post(prompt)
+        except Exception:
+            self.failures_in_a_row += 1
+            if self.failures_in_a_row >= self.max_failures and not self.down:
+                self.down = True
+                log.error("LLM failed %d times in a row; not calling it again this run", self.failures_in_a_row)
+            raise
+        self.failures_in_a_row = 0
+        return out
+
+    def _post(self, prompt: str) -> dict:
         headers = {"Authorization": f"Bearer {self.api_key}"} if self.api_key else {}
         self.calls += 1
         resp = post_json(
@@ -204,6 +222,8 @@ class LLMClassifier:
         key = "speaker:" + hashlib.sha1(f"{self.model}|{prompt}".encode()).hexdigest()
         if key in self.cache:
             return self.cache[key]
+        if self.down:
+            return None
         try:
             ans = self._chat(prompt)
             ans = {"speaker": ans.get("speaker") or "", "affiliation": ans.get("affiliation") or ""}

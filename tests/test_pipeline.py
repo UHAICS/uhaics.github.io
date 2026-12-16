@@ -246,6 +246,22 @@ class ClassifyTest(unittest.TestCase):
         self.assertEqual(llm.seen, ["Undergraduate Research Day"])
         self.assertEqual(kept[0].topics, ["Data Science"])
 
+    def test_llm_gives_up_after_repeated_failures(self):
+        import tempfile
+
+        from unittest import mock
+
+        from aggregator.classify import LLMClassifier
+
+        with tempfile.TemporaryDirectory() as d:
+            llm = LLMClassifier({"base_url": "http://x/v1", "model": "m"}, Path(d) / "c.json")
+            with mock.patch("aggregator.classify.post_json", side_effect=TimeoutError("timed out")) as post, \
+                    self.assertLogs("aggregator.classify", "WARNING"):
+                for i in range(10):
+                    self.assertIsNone(llm.judge(ev(f"Borderline talk {i}")))
+            self.assertEqual(post.call_count, 3)
+            self.assertTrue(llm.down)
+
     def test_kinds(self):
         self.assertEqual(detect_kind("[Proposal Defense] Something"), "defense")
         self.assertEqual(detect_kind("Computer Science Distinguished Seminar"), "seminar")
