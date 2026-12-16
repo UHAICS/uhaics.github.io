@@ -187,6 +187,11 @@ class LLMClassifier:
     )
 
     def _chat(self, prompt: str) -> dict:
+        """The reply's JSON object. Only server failures count toward giving up; a reply
+        without JSON is the model's fault, and raises without tripping the breaker."""
+        return json.loads(re.search(r"\{.*\}", self._text(prompt), re.S).group(0))
+
+    def _text(self, prompt: str) -> str:
         try:
             out = self._post(prompt)
         except Exception:
@@ -198,7 +203,7 @@ class LLMClassifier:
         self.failures_in_a_row = 0
         return out
 
-    def _post(self, prompt: str) -> dict:
+    def _post(self, prompt: str) -> str:
         headers = {"Authorization": f"Bearer {self.api_key}"} if self.api_key else {}
         self.calls += 1
         resp = post_json(
@@ -209,8 +214,7 @@ class LLMClassifier:
             timeout=self.timeout,
         )
         text = resp["choices"][0]["message"]["content"] or ""
-        text = re.sub(r"<think>.*?</think>", "", text, flags=re.S)  # servers without a reasoning parser
-        return json.loads(re.search(r"\{.*\}", text, re.S).group(0))
+        return re.sub(r"<think>.*?</think>", "", text, flags=re.S).strip()  # servers without a reasoning parser
 
     def extract_speaker(self, ev: Event) -> dict | None:
         """{"speaker", "affiliation"} as the model read them; callers must verify against the text."""
@@ -233,6 +237,34 @@ class LLMClassifier:
             return None
         self.cache[key] = ans
         return ans
+
+    SUMMARY_PROMPT = (
+        "Summarize what this university event is about in one plain sentence of at most 25 words, "
+        "for someone deciding whether to attend. Start with the subject itself, not with \"This talk\", "
+        "\"This event\" or similar. Use only what the text says. Do not mention any person's name. "
+        "No hype. Reply with JSON only: {\"summary\": \"...\"}.\n\n"
+        "Title: {title}\nDescription: {description}"
+    )
+
+    def summarize(self, ev: Event, text: str) -> str | None:
+        prompt = self.SUMMARY_PROMPT.replace("{title}", ev.title).replace("{description}", text[:3000])
+        key = "summary:" + hashlib.sha1(f"{self.model}|{prompt}".encode()).hexdigest()
+        if key in self.cache:
+            return self.cache[key]
+        if self.down:
+            return None
+        try:
+            text = self._text(prompt)
+            m = re.search(r"\{.*\}", text, re.S)
+            out = json.loads(m.group(0)).get("summary") if m else text  # plain sentence instead of JSON: fine
+            out = " ".join(str(out or "").split())
+        except Exception as e:
+            self.errors += 1
+            log.warning("LLM summary failed for %r: %s", ev.title, e)
+            return None
+        out = out if 20 <= len(out) <= 240 else ""
+        self.cache[key] = out
+        return out
 
     def save(self) -> None:
         self.cache_path.parent.mkdir(parents=True, exist_ok=True)
