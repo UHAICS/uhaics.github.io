@@ -1,5 +1,6 @@
 """CLI: python -m aggregator run [--config config.toml] [--out docs/data] [--no-llm]
-     python -m aggregator digest [--send]   (this week's digest from docs/data/events.json)"""
+     python -m aggregator digest [--send]   (this week's digest from docs/data/events.json)
+     python -m aggregator sample | eval      (measure the relevance filter: see evaluate.py)"""
 
 from __future__ import annotations
 
@@ -27,9 +28,27 @@ def main(argv: list[str] | None = None) -> int:
     g.add_argument("--data", default=str(ROOT / "docs" / "data" / "events.json"))
     g.add_argument("--send", action="store_true", help="send to the channels configured in the environment")
     g.add_argument("--format", choices=["text", "html", "slack", "teams"], default="text")
+    sm = sub.add_parser("sample", help="write a stratified sample of fetched events to label (eval/)")
+    sm.add_argument("--rejected", type=int, default=60, help="random events from those the rules reject")
+    sm.add_argument("--borderline", type=int, default=100, help="random events from the borderline ones")
+    ev = sub.add_parser("eval", help="precision/recall of the filter against eval/labels.csv")
+    ev.add_argument("--no-llm", action="store_true")
+    for x in (sm, ev):
+        x.add_argument("--config", default=str(ROOT / "config.toml"))
+        x.add_argument("--dir", default=str(ROOT / "eval"))
     args = p.parse_args(argv)
     if args.cmd == "digest":
         return _digest(args)
+    if args.cmd in ("sample", "eval"):
+        from . import evaluate
+        logging.basicConfig(level=logging.WARNING)
+        config = tomllib.loads(Path(args.config).read_text())
+        if args.cmd == "sample":
+            print(json.dumps(evaluate.sample(config, ROOT, Path(args.dir), args.rejected, args.borderline), indent=1))
+        else:
+            print(json.dumps(evaluate.evaluate(config, ROOT, Path(args.dir), not args.no_llm), indent=1,
+                             ensure_ascii=False))
+        return 0
 
     logging.basicConfig(level=logging.DEBUG if args.verbose else logging.INFO,
                         format="%(asctime)s %(levelname)s %(name)s: %(message)s")
