@@ -36,6 +36,12 @@ git add docs/data
 if git diff --cached -U0 docs/data | grep -E '^[+-][^+-]' \
     | grep -vE '"generated"|DTSTAMP|lastBuildDate|"seconds"' >/dev/null; then
   git commit -q -m "Update events $(date +%Y-%m-%dT%H:%M)" && git push -q && echo "$(date -Is) published"
+elif [ $(( $(date +%s) - $(git log -1 --format=%ct -- docs/data/status.json 2>/dev/null || echo 0) )) -gt 86400 ]; then
+  # Nothing changed for a day: commit the fresh status.json anyway, so the "site health"
+  # workflow can tell a quiet week from a dead updater.
+  git reset -q docs/data && git add docs/data/status.json
+  git commit -q -m "Heartbeat $(date +%Y-%m-%dT%H:%M)" && git push -q && echo "$(date -Is) heartbeat"
+  git checkout -q -- docs/data
 else
   git reset -q docs/data
   git checkout -q -- docs/data

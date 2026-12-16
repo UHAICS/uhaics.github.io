@@ -481,5 +481,39 @@ class RunTest(unittest.TestCase):
             self.assertEqual(data["events"][0]["first_seen"], old.first_seen)
 
 
+class HealthTest(unittest.TestCase):
+    def test_alert_after_two_bad_runs_and_reset_on_recovery(self):
+        import tempfile
+
+        from aggregator.pipeline import _health
+
+        bad = {"sources": {"a": {"ok": False, "error": "HTTP 500"}, "b": {"ok": True, "warning": "returned 0 events"},
+                           "c": {"ok": True}}, "llm": {"calls": 3, "errors": 3, "gave_up": True, "model": "m"}}
+        with tempfile.TemporaryDirectory() as d:
+            path = Path(d) / "health.json"
+            self.assertEqual(_health(bad, path, {}), [])
+            alerts = _health(bad, path, {})
+            self.assertEqual([(x["what"], x["runs"]) for x in alerts], [("a", 2), ("b", 2), ("llm", 2)])
+            good = {"sources": {"a": {"ok": True}, "b": {"ok": True}, "c": {"ok": True}}}
+            self.assertEqual(_health(good, path, {}), [])
+            self.assertEqual(_health(bad, path, {}), [])  # counting starts over
+
+
+class HealthCheckScriptTest(unittest.TestCase):
+    def test_stale_and_alerts(self):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("hc", ROOT / "scripts" / "health_check.py")
+        hc = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(hc)
+        now = datetime(2027, 1, 10, 12, tzinfo=TZ)
+        fresh = {"generated": (now - timedelta(hours=5)).isoformat(), "alerts": []}
+        self.assertEqual(hc.check(fresh, now), [])
+        stale = {"generated": (now - timedelta(hours=50)).isoformat(),
+                 "alerts": [{"what": "llm", "runs": 3, "detail": "unreachable"}]}
+        problems = hc.check(stale, now)
+        self.assertIn("50 hours", problems[0])
+        self.assertTrue(problems[1].startswith("The LLM: unreachable (3 runs"))
+
+
 if __name__ == "__main__":
     unittest.main()
