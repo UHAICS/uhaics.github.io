@@ -102,7 +102,8 @@ def at(d: date, hm: tuple[int, int]) -> datetime:
 
 
 def make_event(cfg: dict, *, title: str, d: date, times=None, default_times=None, url: str = "",
-               location: str = "", description: str = "", kind: str = "seminar", key: str = "") -> Event:
+               location: str = "", description: str = "", kind: str = "seminar", key: str = "",
+               speaker: str = "", affiliation: str = "") -> Event:
     """Build an Event; times/default_times are parse_times() results."""
     times = times or default_times
     if times:
@@ -124,6 +125,8 @@ def make_event(cfg: dict, *, title: str, d: date, times=None, default_times=None
         location=location or cfg.get("location", ""),
         description=description[:2000],
         kind=kind,
+        speaker=speaker,
+        affiliation=affiliation,
     )
 
 

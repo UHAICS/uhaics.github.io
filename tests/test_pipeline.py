@@ -4,7 +4,7 @@ import unittest
 from datetime import datetime, timedelta
 from pathlib import Path
 
-from aggregator import output
+from aggregator import output, speakers
 from aggregator.classify import classify, detect_kind, rule_score
 from aggregator.model import TZ, Event
 from aggregator.pipeline import dedupe, run
@@ -250,6 +250,71 @@ class ClassifyTest(unittest.TestCase):
         self.assertEqual(detect_kind("[Proposal Defense] Something"), "defense")
         self.assertEqual(detect_kind("Computer Science Distinguished Seminar"), "seminar")
         self.assertEqual(detect_kind("ICPC South Central - Regional Contest"), "competition")
+
+
+class SpeakerTest(unittest.TestCase):
+    def assign(self, e, llm=None):
+        speakers.assign([e], llm)
+        return e.speaker, e.affiliation
+
+    def test_labelled_speaker_is_split_and_cleaned(self):
+        e = ev("Seminar", speaker="Dr. Aaron Higuera, Rice University", kind="seminar")
+        self.assertEqual(self.assign(e), ("Aaron Higuera", "Rice University"))
+        e = ev("Seminar", speaker="Gopal Pandurangan, Department of Computer Science, University of Houston")
+        self.assertEqual(self.assign(e), ("Gopal Pandurangan", "University of Houston"))
+
+    def test_job_titles_are_dropped_from_affiliation(self):
+        e = ev("S", speaker="Tinglong Dai",
+               affiliation="Bernard T. Ferrari Professor at the Johns Hopkins Carey Business School")
+        self.assertEqual(self.assign(e), ("Tinglong Dai", "Johns Hopkins Carey Business School"))
+        e = ev("S", speaker="Huigang Liang", affiliation="Professor of MIS, University of Memphis")
+        self.assertEqual(self.assign(e), ("Huigang Liang", "University of Memphis"))
+        e = ev("S", speaker="Robbe Goris, Associate Professor, Department of Psychology, "
+                            "The University of Texas at Austin")
+        self.assertEqual(self.assign(e), ("Robbe Goris", "The University of Texas at Austin"))
+
+    def test_slash_separates_affiliation(self):
+        self.assertEqual(self.assign(ev("S", speaker="Dr. Xiangdong Lyu/UT Health")), ("Xiangdong Lyu", "UT Health"))
+        self.assertEqual(self.assign(ev("S", speaker="Feng's Lab")), ("", ""))
+
+    def test_panel_stays_whole(self):
+        e = ev("Panel", speaker="Ettore Aldrovandi, Jeremy Avigad and Alex Kontorovich")
+        self.assertEqual(self.assign(e)[0], "Ettore Aldrovandi, Jeremy Avigad and Alex Kontorovich")
+
+    def test_bauer_cell_without_bold(self):
+        page = (FIX / "bauer_disc_seminars.html").read_text()
+        e = next(x for x in bauer_disc.parse(page, {"name": "disc", "url": "u"}) if "Wattal" in x.description)
+        self.assertEqual((e.speaker, e.affiliation), ("Sunil Wattal", "Fox School of Business, Temple University"))
+
+    def test_free_text_patterns(self):
+        d = ev("[Proposal Defense] Spectral-HGAI", kind="defense",
+               desc="In Partial Fulfillment of the Requirements for the Degree of Doctor of Philosophy "
+                    "Jeremy Easton-Marks will defend his proposal Spectral-HGAI")
+        self.assertEqual(self.assign(d), ("Jeremy Easton-Marks", ""))
+        s = ev("[Seminar] Formal Verification", kind="seminar",
+               desc="Details Friday 11:00 AM PGH 563 Speaker Jean-Baptiste Jeannin, University of Michigan Abstract: ...")
+        self.assertEqual(self.assign(s), ("Jean-Baptiste Jeannin", "University of Michigan"))
+
+    def test_llm_answer_must_appear_in_the_text(self):
+        class FakeLLM:
+            def __init__(self, ans):
+                self.ans = ans
+
+            def extract_speaker(self, e):
+                return self.ans
+
+        talk = ev('APeX Talk: Dr. Mim Rahimi - "Critical Minerals"', kind="seminar", desc="Critical minerals ...")
+        self.assertEqual(self.assign(talk, FakeLLM({"speaker": "Mim Rahimi", "affiliation": ""})), ("Mim Rahimi", ""))
+        made_up = ev("[Seminar] Graph Learning", kind="seminar", desc="A talk about graphs.")
+        self.assertEqual(self.assign(made_up, FakeLLM({"speaker": "Jane Doe", "affiliation": "MIT"})), ("", ""))
+        inferred = ev("[Proposal Defense] X", kind="defense", desc="Somaia Alhazmi will present her proposal")
+        self.assertEqual(self.assign(inferred, FakeLLM({"speaker": "Somaia Alhazmi",
+                                                        "affiliation": "University of Houston"})),
+                         ("Somaia Alhazmi", ""))  # affiliation not in the text: dropped
+
+    def test_workshops_get_no_guessed_speaker(self):
+        e = ev("Microsoft Agent-a-thon: Level 1", kind="workshop", desc="Speaker: none listed")
+        self.assertEqual(self.assign(e), ("", ""))
 
 
 class DedupeTest(unittest.TestCase):

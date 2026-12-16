@@ -66,6 +66,7 @@ def parse(page: str, cfg: dict, now: datetime | None = None) -> list[Event]:
                 location=_text(loc.group(1)) if loc else "",
                 description=f"{cfg.get('series', 'ECE Speaker Series')}. Speaker: {speaker}" if speaker else cfg.get("series", "ECE Speaker Series"),
                 kind="seminar",
+                speaker=speaker,
             )
         )
     return events

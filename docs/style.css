@@ -72,6 +72,8 @@ h1 { margin: 0 0 8px; font-size: clamp(1.7rem, 4vw, 2.3rem); letter-spacing: -0.
 .event h3 a { color: var(--text); text-decoration: none; }
 .event h3 a:hover { text-decoration: underline; }
 .meta { color: var(--muted); font-size: 0.88rem; }
+.speaker { font-size: 0.92rem; margin: 0 0 2px; }
+.speaker span { color: var(--muted); }
 .badges { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
 .badge { font-size: 0.72rem; padding: 2px 8px; border-radius: 999px; background: var(--chip); color: var(--muted); }
 .badge.kind { background: var(--chip-on); color: var(--chip-on-ink); }

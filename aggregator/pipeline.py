@@ -10,6 +10,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 from . import output
+from . import speakers
 from .classify import TOPICS, LLMClassifier, classify
 from .model import TZ, Event
 from .sources import ADAPTERS
@@ -39,6 +40,8 @@ def dedupe(events: list[Event]) -> list[Event]:
         winner.topics = [t for t in TOPICS if t in merged]  # canonical order, so output is stable
         seen = [x for x in (cur.first_seen, e.first_seen) if x]
         winner.first_seen = min(seen) if seen else ""
+        if not winner.speaker:
+            winner.speaker, winner.affiliation = other.speaker, other.affiliation
         best[key] = winner
     return list(best.values())
 
@@ -80,9 +83,6 @@ def run(config: dict, root: Path, out_dir: Path, use_llm: bool = True, now: date
     if use_llm and llm_cfg.get("enabled"):
         llm = LLMClassifier(llm_cfg, root / "state" / "llm_cache.json")
     kept = classify(fetched, ccfg, llm)
-    if llm:
-        llm.save()
-        status["llm"] = {"calls": llm.calls, "errors": llm.errors, "model": llm.model}
     for src_name, s in status["sources"].items():
         if s.get("ok"):
             s["kept"] = sum(1 for e in kept if e.source == src_name)
@@ -106,6 +106,10 @@ def run(config: dict, root: Path, out_dir: Path, use_llm: bool = True, now: date
             kept.append(e)
             carried += 1
     status["carried_over"] = carried
+    speakers.assign(kept, llm)
+    if llm:
+        llm.save()
+        status["llm"] = {"calls": llm.calls, "errors": llm.errors, "model": llm.model}
 
     events = sorted(dedupe(kept), key=lambda e: (e.start, e.title))
     status["total"] = len(events)
