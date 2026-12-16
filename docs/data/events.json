@@ -1,6 +1,6 @@
 {
  "title": "UH Computing & AI Events",
- "generated": "2026-12-15T19:16:17.557382-06:00",
+ "generated": "2026-12-15T19:18:10.170670-06:00",
  "timezone": "America/Chicago",
  "repo_url": "https://github.com/uhaics/uhaics.github.io",
  "site_url": "https://uhaics.github.io/",
@@ -1645,7 +1645,7 @@
    "description": "Bauer DISC Research Seminar. Speaker: Liwei Chen, Associate Professor of the Operations, Business Analytics, and Information Systems at the University of Cincinnati",
    "tags": [],
    "speaker": "Liwei Chen",
-   "affiliation": "Business Analytics, and Information Systems at the University of Cincinnati",
+   "affiliation": "University of Cincinnati",
    "kind": "seminar",
    "topics": [
     "Data Science"
