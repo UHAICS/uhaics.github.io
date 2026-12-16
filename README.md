@@ -106,6 +106,19 @@ extra_body = { chat_template_kwargs = { enable_thinking = false } }   # extra re
 Without the key (e.g. on a laptop), calls fail and those events fall back to the rules; use
 `--no-llm` to skip the calls entirely.
 
+## Speakers
+
+Seminars and defenses show "Name · Affiliation" under the title (`speaker` / `affiliation` in
+`events.json`), set in `aggregator/speakers.py`:
+
+1. **Labelled by the source** (department seminar pages): cleaned up, meaning "Dr." removed,
+   name and affiliation split, and job titles and "Department of X," dropped.
+2. **Free text** (UH calendar): "*Name* will defend …" and "Speaker *Name*, *Affiliation*" patterns.
+3. **LLM**, when enabled, for what's left or can't be split cleanly. Its answer is used only if the
+   name, and the affiliation, appear word for word in the event text, so it can't invent either.
+
+A blank speaker shows nothing on the page.
+
 ## Running
 
 ```bash

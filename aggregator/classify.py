@@ -157,19 +157,8 @@ class LLMClassifier:
         key = hashlib.sha1(f"{self.model}|{prompt}".encode()).hexdigest()
         if key in self.cache:
             return self.cache[key]
-        headers = {"Authorization": f"Bearer {self.api_key}"} if self.api_key else {}
         try:
-            self.calls += 1
-            resp = post_json(
-                f"{self.base_url}/chat/completions",
-                {"model": self.model, "temperature": 0,
-                 "messages": [{"role": "user", "content": prompt}], **self.extra},
-                headers=headers,
-                timeout=self.timeout,
-            )
-            text = resp["choices"][0]["message"]["content"] or ""
-            text = re.sub(r"<think>.*?</think>", "", text, flags=re.S)  # servers without a reasoning parser
-            verdict = json.loads(re.search(r"\{.*\}", text, re.S).group(0))
+            verdict = self._chat(prompt)
             verdict = {
                 "relevant": bool(verdict.get("relevant")),
                 "topics": [t for t in verdict.get("topics", []) if t in TOPICS],
@@ -181,6 +170,49 @@ class LLMClassifier:
             return None
         self.cache[key] = verdict
         return verdict
+
+    SPEAKER_PROMPT = (
+        "Extract the speaker of this university event. Reply with JSON only: "
+        "{\"speaker\": \"<full name without titles like Dr./Prof., or null>\", "
+        "\"affiliation\": \"<institution only, or null>\"}. "
+        "For a thesis or dissertation defense the speaker is the student. For a panel, list the names "
+        "separated by commas. Use null if no person is named; never guess.\n\n"
+        "Title: {title}\nPosted by: {unit}\nDescription: {description}"
+    )
+
+    def _chat(self, prompt: str) -> dict:
+        headers = {"Authorization": f"Bearer {self.api_key}"} if self.api_key else {}
+        self.calls += 1
+        resp = post_json(
+            f"{self.base_url}/chat/completions",
+            {"model": self.model, "temperature": 0,
+             "messages": [{"role": "user", "content": prompt}], **self.extra},
+            headers=headers,
+            timeout=self.timeout,
+        )
+        text = resp["choices"][0]["message"]["content"] or ""
+        text = re.sub(r"<think>.*?</think>", "", text, flags=re.S)  # servers without a reasoning parser
+        return json.loads(re.search(r"\{.*\}", text, re.S).group(0))
+
+    def extract_speaker(self, ev: Event) -> dict | None:
+        """{"speaker", "affiliation"} as the model read them; callers must verify against the text."""
+        prompt = (
+            self.SPEAKER_PROMPT.replace("{title}", ev.title)
+            .replace("{unit}", ev.unit)
+            .replace("{description}", ev.description[:1500] or "(none)")
+        )
+        key = "speaker:" + hashlib.sha1(f"{self.model}|{prompt}".encode()).hexdigest()
+        if key in self.cache:
+            return self.cache[key]
+        try:
+            ans = self._chat(prompt)
+            ans = {"speaker": ans.get("speaker") or "", "affiliation": ans.get("affiliation") or ""}
+        except Exception as e:
+            self.errors += 1
+            log.warning("LLM speaker extraction failed for %r: %s", ev.title, e)
+            return None
+        self.cache[key] = ans
+        return ans
 
     def save(self) -> None:
         self.cache_path.parent.mkdir(parents=True, exist_ok=True)

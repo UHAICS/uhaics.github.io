@@ -61,7 +61,8 @@ def parse_cs_seminars(page: str, cfg: dict, now=None) -> list[Event]:
         out.append(make_event(
             cfg, title=title, d=d, times=parse_times(" ".join(when)), default_times=_defaults(cfg),
             url=_abs(a.group(1), cfg["url"]) if a else "", location=room,
-            description=f"{series}. Speaker: {speaker}" if speaker else series, key=speaker or title))
+            description=f"{series}. Speaker: {speaker}" if speaker else series, key=speaker or title,
+            speaker=speaker))
     return [e for e in out if in_window(e, cfg, now)]
 
 
@@ -83,7 +84,7 @@ def parse_physics_colloquium(page: str, cfg: dict, now=None) -> list[Event]:
         title = topic or f"Physics Colloquium: {who.split(',')[0]}"
         desc = f"Physics Colloquium. Speaker: {who}" + (f". Host: {host}" if host else "")
         out.append(make_event(cfg, title=title, d=d, default_times=_defaults(cfg), description=desc,
-                              key=who.split(",")[0]))
+                              key=who.split(",")[0], speaker=who))
     return [e for e in out if in_window(e, cfg, now)]
 
 
@@ -121,7 +122,8 @@ def parse_seminar_table(page: str, cfg: dict, now=None) -> list[Event]:
         desc = f"{series}. Speaker: {speaker.replace(' / ', ', ')}"
         if c.get("host"):
             desc += f". Host: {c['host']}"
-        out.append(make_event(cfg, title=title, d=d, default_times=_defaults(cfg), description=desc, key=name))
+        out.append(make_event(cfg, title=title, d=d, default_times=_defaults(cfg), description=desc, key=name,
+                              speaker=speaker))
     return [e for e in out if in_window(e, cfg, now)]
 
 
@@ -144,7 +146,8 @@ def parse_cullen_dept(page: str, cfg: dict, now=None) -> list[Event]:
         out.append(make_event(
             cfg, title=title, d=parse_date(m.group(1)), times=parse_times(m.group(2)),
             default_times=_defaults(cfg), url=_abs(a.group(1), cfg["url"]) if a else "",
-            description=f"{series}. Speaker: {speaker}" if speaker else series, key=speaker or topic))
+            description=f"{series}. Speaker: {speaker}" if speaker else series, key=speaker or topic,
+            speaker=speaker))
     return [e for e in out if in_window(e, cfg, now)]
 
 
@@ -177,7 +180,7 @@ def parse_dated_text(page: str, cfg: dict, now=None) -> list[Event]:
         label = next((x for x in body[:1] if x != speaker and not quoted.startswith(x)), "")
         desc = series + (f" ({label})" if label and label != quoted else "") + (f". Speaker: {speaker}" if speaker else "")
         out.append(make_event(cfg, title=title, d=d, default_times=_defaults(cfg), description=desc,
-                              key=speaker or title))
+                              key=speaker or title, speaker=speaker))
     return [e for e in out if in_window(e, cfg, now)]
 
 
@@ -229,7 +232,7 @@ def parse_math_colloquium(page: str, cfg: dict, now=None) -> list[Event]:
         url = _abs(link.group(1), cfg["url"]) if link else cfg["url"]
         out.append(make_event(cfg, title=title, d=d, default_times=_defaults(cfg), url=url,
                               description=f"Mathematics Colloquium. Speaker: {speaker}, {affil}".rstrip(", "),
-                              key=speaker))
+                              key=speaker, speaker=speaker, affiliation=affil))
     return [e for e in out if in_window(e, cfg, now)]
 
 
@@ -255,7 +258,8 @@ def parse_des_seminar(page: str, cfg: dict, now=None) -> list[Event]:
             desc += f"\n\n{abstract}"
         out.append(make_event(cfg, title=title, d=d, times=parse_times(cls("date-time")),
                               default_times=_defaults(cfg), location=cls("location"),
-                              description=desc, key=speaker))
+                              description=desc, key=speaker, speaker=speaker,
+                              affiliation=cls("speaker-affil")))
     return [e for e in out if in_window(e, cfg, now)]
 
 
@@ -288,7 +292,7 @@ def parse_stats_seminar(page: str, cfg: dict, now=None) -> list[Event]:
         title = topic or f"{series}: {speaker}"
         desc = f"{series}. Speaker: {speaker}" + (f"\n\n{abstract}" if abstract else "")
         out.append(make_event(cfg, title=title, d=d, times=times, default_times=_defaults(cfg),
-                              description=desc, key=speaker))
+                              description=desc, key=speaker, speaker=speaker))
     return [e for e in out if in_window(e, cfg, now)]
 
 
@@ -307,7 +311,7 @@ def parse_bauer_finance(page: str, cfg: dict, now=None) -> list[Event]:
         title = topic or f"Finance Seminar: {cells[1]}" + (f" ({college})" if college else "")
         out.append(make_event(cfg, title=title, d=d, default_times=_defaults(cfg),
                               description=f"Bauer Finance Seminar. Speaker: {cells[1]}, {college}".rstrip(", "),
-                              key=cells[1]))
+                              key=cells[1], speaker=cells[1], affiliation=college))
     return [e for e in out if in_window(e, cfg, now)]
 
 

@@ -64,6 +64,13 @@ def parse(page: str, cfg: dict, now: datetime | None = None) -> list[Event]:
         b = re.search(r"<b>(.*?)</b>", cells[1], re.S)
         speaker = _text(b.group(1)) if b else _text(cells[1])
         affiliation = _text(cells[1][b.end():]) if b else ""
+        # For the site: without <b>, the cell is "Name[, job title] <br> affiliation".
+        if b:
+            clean_speaker, clean_affil = speaker, affiliation
+        else:
+            parts = re.split(r"<br\s*/?>", cells[1], maxsplit=1)
+            clean_speaker = _text(parts[0]).split(",")[0]
+            clean_affil = _text(parts[1]) if len(parts) > 1 else ""
 
         topic_html, _, abstract_html = cells[2].partition("<li")
         topic = _text(topic_html)
@@ -94,6 +101,8 @@ def parse(page: str, cfg: dict, now: datetime | None = None) -> list[Event]:
                 location=_room(room),
                 description=desc[:2000],
                 kind="seminar",
+                speaker=clean_speaker,
+                affiliation=clean_affil,
             )
         )
     return events

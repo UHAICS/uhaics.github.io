@@ -20,6 +20,8 @@ class Event:
     location: str = ""
     description: str = ""
     tags: list[str] = field(default_factory=list)  # tags given by the source
+    speaker: str = ""  # set by sources that label it, else by speakers.assign()
+    affiliation: str = ""
     # Filled in by the classifier:
     kind: str = "event"
     topics: list[str] = field(default_factory=list)
