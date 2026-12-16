@@ -547,5 +547,34 @@ class SubmissionTest(unittest.TestCase):
         self.assertEqual(data["event"][0]["title"], 'Talk on "agents" \\ tools')
 
 
+class EvaluateTest(unittest.TestCase):
+    def test_scores_and_scales_misses_from_the_rejected_sample(self):
+        import csv
+        import tempfile
+
+        from aggregator import evaluate
+
+        good = ev("Machine Learning Seminar", unit="NSM - CS")            # kept by rules, relevant
+        bad = ev("Deep Learning Lunch for Alumni", unit="Alumni")          # kept by rules, labelled n
+        miss = ev("Quantum Annealing Hour", unit="NSM - Physics")          # rejected by rules, relevant
+        with tempfile.TemporaryDirectory() as d:
+            out = Path(d)
+            with (out / "events.jsonl").open("w") as f:
+                f.write(json.dumps({"_strata": {"kept": 2, "borderline": 0, "rejected": 10}}) + "\n")
+                for e in (good, bad, miss):
+                    f.write(json.dumps(e.to_dict()) + "\n")
+            with (out / "labels.csv").open("w", newline="") as f:
+                w = csv.DictWriter(f, evaluate.FIELDS)
+                w.writeheader()
+                for e, y, st in ((good, "y", "kept"), (bad, "n", "kept"), (miss, "Yes", "rejected")):
+                    w.writerow({"uid": e.uid, "label": y, "stratum": st, "title": e.title})
+            r = evaluate.evaluate({"classifier": CCFG}, ROOT, out, use_llm=False)["rules"]
+        self.assertEqual(r["missed"], ["Quantum Annealing Hour"])
+        self.assertEqual(r["missed_estimated_overall"], 10.0)  # the 1 labelled rejected event stands for 10
+        self.assertEqual(r["kept_wrongly"], ["Deep Learning Lunch for Alumni"])
+        self.assertEqual(r["precision"], 0.5)
+        self.assertEqual(r["recall"], round(1 / 11, 3))
+
+
 if __name__ == "__main__":
     unittest.main()
