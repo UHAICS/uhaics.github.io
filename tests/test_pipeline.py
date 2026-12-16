@@ -390,6 +390,43 @@ class SummaryTest(unittest.TestCase):
         self.assertEqual(e.summary, "From the last run.")
 
 
+class DigestTest(unittest.TestCase):
+    def setUp(self):
+        from aggregator import digest
+        self.digest = digest
+        self.now = datetime(2027, 1, 25, 7, 30, tzinfo=TZ)  # a Monday morning
+        mk = lambda title, days, hour=11, **kw: Event(uid=title, title=title, url="https://e/" + title.split()[0],
+                                                      source="t", unit="NSM - CS", kind="seminar",
+                                                      start=self.now.replace(hour=hour) + timedelta(days=days), **kw)
+        self.events = [mk("Graph talk", 0, speaker="Ann Lee", affiliation="Rice University", summary="Graphs."),
+                       mk("Sunday hackathon", 6), mk("Next week talk", 7), mk("Last week talk", -3)]
+
+    def test_this_week_only(self):
+        d = self.digest.build(self.events, self.now, "https://site/")
+        self.assertEqual([e.title for _, evs in d.days for e in evs], ["Graph talk", "Sunday hackathon"])
+        self.assertEqual((d.later, d.week_label), (1, "January 25–31"))
+        self.assertEqual(d.days[0][0], "Monday, January 25")
+
+    def test_formats(self):
+        d = self.digest.build(self.events, self.now, "https://site/")
+        text = self.digest.to_text(d)
+        self.assertIn("11:30 AM  Graph talk", text)
+        self.assertIn("1 more event coming up", text)
+        self.assertIn("Ann Lee · Rice University", text)
+        self.assertIn('href="https://e/Graph"', self.digest.to_html(d))
+        self.assertIn("<https://e/Graph|Graph talk>", self.digest.to_slack(d)["text"])
+        card = self.digest.to_teams(d)["attachments"][0]["content"]
+        self.assertEqual(card["type"], "AdaptiveCard")
+
+    def test_send_uses_only_configured_channels(self):
+        from unittest import mock
+        d = self.digest.build(self.events, self.now)
+        with mock.patch.object(self.digest, "_post") as post:
+            self.assertEqual(self.digest.send(d, {"DIGEST_SLACK_WEBHOOK": "https://hooks/x"}), ["slack"])
+            self.assertEqual(post.call_count, 1)
+            self.assertEqual(self.digest.send(d, {}), [])
+
+
 class DedupeSpeakerTest(unittest.TestCase):
     def test_same_speaker_same_day_merges(self):
         a = ev("Computer Science Distinguished Seminar: Jian Pei", speaker="Jian Pei", relevance=0.9)

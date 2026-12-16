@@ -10,7 +10,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 from . import output
-from . import speakers, summaries
+from . import digest, speakers, summaries
 from .classify import TOPICS, LLMClassifier, classify
 from .model import TZ, Event
 from .sources import ADAPTERS
@@ -149,5 +149,6 @@ def run(config: dict, root: Path, out_dir: Path, use_llm: bool = True, now: date
     upcoming = [e for e in events if e.start >= now]
     newest = sorted(upcoming, key=lambda e: e.first_seen, reverse=True)[:60]
     (out_dir / "feed.xml").write_text(output.to_rss(newest, title, site.get("base_url", ""), now))
+    (out_dir / "digest.html").write_text(digest.to_html(digest.build(events, now, site.get("base_url", ""))))
     (out_dir / "status.json").write_text(json.dumps(status, indent=1))
     return status
