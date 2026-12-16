@@ -1,6 +1,6 @@
 {
  "title": "UH Computing & AI Events",
- "generated": "2026-12-15T19:18:10.170670-06:00",
+ "generated": "2026-12-15T19:45:08.374549-06:00",
  "timezone": "America/Chicago",
  "repo_url": "https://github.com/uhaics/uhaics.github.io",
  "site_url": "https://uhaics.github.io/",
@@ -19,6 +19,7 @@
    "tags": [],
    "speaker": "Kamal Karlapalem",
    "affiliation": "International Institute of Information Technology - Hyderabad (India)",
+   "summary": "",
    "kind": "seminar",
    "topics": [],
    "relevance": 0.8,
@@ -42,6 +43,7 @@
    "tags": [],
    "speaker": "James E. Fowler",
    "affiliation": "",
+   "summary": "",
    "kind": "seminar",
    "topics": [
     "AI & ML"
@@ -67,6 +69,7 @@
    "tags": [],
    "speaker": "Aaron Higuera",
    "affiliation": "Rice University",
+   "summary": "",
    "kind": "seminar",
    "topics": [],
    "relevance": 0.8,
@@ -90,6 +93,7 @@
    "tags": [],
    "speaker": "Dev Niyogi",
    "affiliation": "UT Austin",
+   "summary": "",
    "kind": "seminar",
    "topics": [],
    "relevance": 0.8,
@@ -113,6 +117,7 @@
    "tags": [],
    "speaker": "",
    "affiliation": "",
+   "summary": "",
    "kind": "seminar",
    "topics": [
     "AI & ML"
@@ -138,6 +143,7 @@
    "tags": [],
    "speaker": "Ali Khan",
    "affiliation": "",
+   "summary": "",
    "kind": "seminar",
    "topics": [
     "AI & ML"
@@ -163,6 +169,7 @@
    "tags": [],
    "speaker": "",
    "affiliation": "",
+   "summary": "",
    "kind": "seminar",
    "topics": [
     "AI & ML"
@@ -188,6 +195,7 @@
    "tags": [],
    "speaker": "Sahar Yazdanfard",
    "affiliation": "Humana Integrated Health Systems Sciences Institute, University of Houston",
+   "summary": "",
    "kind": "seminar",
    "topics": [
     "AI & ML",
@@ -214,6 +222,7 @@
    "tags": [],
    "speaker": "Heather Lyu",
    "affiliation": "University of Texas MD Anderson Cancer Center",
+   "summary": "",
    "kind": "seminar",
    "topics": [
     "NLP",
@@ -240,6 +249,7 @@
    "tags": [],
    "speaker": "Tinglong Dai",
    "affiliation": "Johns Hopkins Carey Business School",
+   "summary": "This talk examines how AI design choices impact human capital, using trials to show how it can either strengthen or weaken organizational expertise.",
    "kind": "seminar",
    "topics": [
     "AI & ML"
@@ -265,6 +275,7 @@
    "tags": [],
    "speaker": "Ettore Aldrovandi, Jeremy Avigad, Tony Feng, Javier Gómez-Serrano and Alex Kontorovich",
    "affiliation": "",
+   "summary": "",
    "kind": "seminar",
    "topics": [
     "AI & ML"
@@ -290,6 +301,7 @@
    "tags": [],
    "speaker": "Hengrui Luo",
    "affiliation": "",
+   "summary": "",
    "kind": "seminar",
    "topics": [
     "AI & ML",
@@ -316,6 +328,7 @@
    "tags": [],
    "speaker": "Jacob McPherson",
    "affiliation": "Houston Methodist Academic Institute",
+   "summary": "",
    "kind": "seminar",
    "topics": [
     "AI & ML",
@@ -342,6 +355,7 @@
    "tags": [],
    "speaker": "Sunil Wattal",
    "affiliation": "Fox School of Business, Temple University",
+   "summary": "Cybersecurity investment improves environmental performance by phasing out legacy systems and reconfiguring service delivery, especially for B2C firms.",
    "kind": "seminar",
    "topics": [
     "Security & Privacy"
@@ -367,6 +381,7 @@
    "tags": [],
    "speaker": "Cesar Uribe",
    "affiliation": "Rice University",
+   "summary": "Frechet Regression on Curved Manifolds discusses optimization frameworks for regression with manifold-valued responses in interpolation and extrapolation regimes.",
    "kind": "seminar",
    "topics": [
     "Data Science"
@@ -392,6 +407,7 @@
    "tags": [],
    "speaker": "",
    "affiliation": "",
+   "summary": "",
    "kind": "seminar",
    "topics": [
     "AI & ML"
@@ -417,6 +433,7 @@
    "tags": [],
    "speaker": "Di (Andy) Ai",
    "affiliation": "University of Texas MD Anderson Cancer Center",
+   "summary": "",
    "kind": "seminar",
    "topics": [
     "AI & ML",
@@ -443,6 +460,7 @@
    "tags": [],
    "speaker": "Adrian Ward",
    "affiliation": "The University of Texas at Austin",
+   "summary": "Smart replies influence personal choices and feelings, causing people to adopt algorithmic suggestions as their own preferences.",
    "kind": "seminar",
    "topics": [
     "AI & ML"
@@ -468,6 +486,7 @@
    "tags": [],
    "speaker": "Shekhar Bhansali",
    "affiliation": "",
+   "summary": "",
    "kind": "seminar",
    "topics": [
     "Vision & Robotics",
@@ -494,6 +513,7 @@
    "tags": [],
    "speaker": "Xiangdong Lyu",
    "affiliation": "UT Health",
+   "summary": "",
    "kind": "seminar",
    "topics": [
     "AI & ML"
@@ -519,6 +539,7 @@
    "tags": [],
    "speaker": "Shaun Zhang",
    "affiliation": "University of Houston",
+   "summary": "",
    "kind": "seminar",
    "topics": [
     "AI & ML",
@@ -545,6 +566,7 @@
    "tags": [],
    "speaker": "DJ Wu",
    "affiliation": "Scheller College of Business, Georgia Institute of Technology",
+   "summary": "Game-theoretic studies analyze firm strategies in AI-mediated markets, revealing welfare impacts of delegation, pricing, and access governance.",
    "kind": "seminar",
    "topics": [
     "AI & ML"
@@ -570,6 +592,7 @@
    "tags": [],
    "speaker": "Chorong Park",
    "affiliation": "Hines College of Architecture & Design, University of Houston",
+   "summary": "",
    "kind": "seminar",
    "topics": [
     "AI & ML",
@@ -597,6 +620,7 @@
    "tags": [],
    "speaker": "Scott T. Acton",
    "affiliation": "",
+   "summary": "",
    "kind": "seminar",
    "topics": [
     "AI & ML",
@@ -623,6 +647,7 @@
    "tags": [],
    "speaker": "Jeremy Avigad",
    "affiliation": "Carnegie Mellon University",
+   "summary": "The talk surveys AI advances in mathematical proofs and discusses consequences for the profession and training researchers.",
    "kind": "seminar",
    "topics": [
     "AI & ML"
@@ -648,6 +673,7 @@
    "tags": [],
    "speaker": "Ioannis Kakadiaris",
    "affiliation": "University of Houston",
+   "summary": "",
    "kind": "seminar",
    "topics": [
     "AI & ML",
@@ -675,6 +701,7 @@
    "tags": [],
    "speaker": "Kiran Gunnam",
    "affiliation": "",
+   "summary": "",
    "kind": "seminar",
    "topics": [
     "AI & ML"
@@ -700,6 +727,7 @@
    "tags": [],
    "speaker": "Huigang Liang",
    "affiliation": "Fogelman College of Business and Economics, University of Memphis",
+   "summary": "The presentation examines how IT complexity and vendor diversity increase data breach risk only after exceeding specific thresholds.",
    "kind": "seminar",
    "topics": [
     "Security & Privacy",
@@ -726,6 +754,7 @@
    "tags": [],
    "speaker": "H. Vincent Poor",
    "affiliation": "",
+   "summary": "",
    "kind": "seminar",
    "topics": [
     "AI & ML"
@@ -751,6 +780,7 @@
    "tags": [],
    "speaker": "",
    "affiliation": "",
+   "summary": "",
    "kind": "seminar",
    "topics": [
     "AI & ML"
@@ -776,6 +806,7 @@
    "tags": [],
    "speaker": "Pratik Nag",
    "affiliation": "",
+   "summary": "",
    "kind": "seminar",
    "topics": [
     "Health & Bio"
@@ -801,6 +832,7 @@
    "tags": [],
    "speaker": "Changqing Luo",
    "affiliation": "University of Houston",
+   "summary": "",
    "kind": "seminar",
    "topics": [
     "Security & Privacy"
@@ -826,6 +858,7 @@
    "tags": [],
    "speaker": "Akash Gupta",
    "affiliation": "UH Engineering",
+   "summary": "",
    "kind": "seminar",
    "topics": [
     "AI & ML"
@@ -851,6 +884,7 @@
    "tags": [],
    "speaker": "Emaad Manzoor",
    "affiliation": "Cornell University",
+   "summary": "Bounding human correction effort in augmented intelligence systems improves overall performance by increasing decision-making speed and accuracy.",
    "kind": "seminar",
    "topics": [
     "Theory"
@@ -876,6 +910,7 @@
    "tags": [],
    "speaker": "Gopal Pandurangan",
    "affiliation": "University of Houston",
+   "summary": "",
    "kind": "seminar",
    "topics": [
     "Systems & HPC",
@@ -902,6 +937,7 @@
    "tags": [],
    "speaker": "Ren Wang",
    "affiliation": "Illinois Institute of Technology",
+   "summary": "",
    "kind": "seminar",
    "topics": [
     "AI & ML"
@@ -927,6 +963,7 @@
    "tags": [],
    "speaker": "Debangan Dey",
    "affiliation": "",
+   "summary": "The BMW process models large multivariate spatial data on general domains using graphs for efficient, scalable inference and accurate prediction.",
    "kind": "seminar",
    "topics": [
     "Data Science"
@@ -952,6 +989,7 @@
    "tags": [],
    "speaker": "Ashish Agarwal",
    "affiliation": "McCombs School of Business",
+   "summary": "A randomized experiment shows that more capable AI improves output quality but reduces human value addition by lowering guidance quality and analytical effort.",
    "kind": "seminar",
    "topics": [
     "AI & ML"
@@ -977,6 +1015,7 @@
    "tags": [],
    "speaker": "",
    "affiliation": "",
+   "summary": "",
    "kind": "seminar",
    "topics": [
     "AI & ML"
@@ -1002,6 +1041,7 @@
    "tags": [],
    "speaker": "Ananya Sen",
    "affiliation": "Heinz College, Carnegie Mellon University",
+   "summary": "A field experiment shows AI misinformation increases trust in specific news sources and boosts subscriber retention despite declining general trust.",
    "kind": "seminar",
    "topics": [
     "AI & ML",
@@ -1028,6 +1068,7 @@
    "tags": [],
    "speaker": "Qixing Huang",
    "affiliation": "The University of Texas at Austin",
+   "summary": "",
    "kind": "seminar",
    "topics": [
     "AI & ML",
@@ -1055,6 +1096,7 @@
    "tags": [],
    "speaker": "Hongyi \"Michael\" Wu",
    "affiliation": "",
+   "summary": "",
    "kind": "seminar",
    "topics": [
     "AI & ML",
@@ -1081,6 +1123,7 @@
    "tags": [],
    "speaker": "",
    "affiliation": "",
+   "summary": "",
    "kind": "seminar",
    "topics": [
     "AI & ML"
@@ -1106,6 +1149,7 @@
    "tags": [],
    "speaker": "Masakazu Iwamura",
    "affiliation": "Osaka Metropolitan University",
+   "summary": "",
    "kind": "seminar",
    "topics": [
     "AI & ML",
@@ -1133,6 +1177,7 @@
    "tags": [],
    "speaker": "",
    "affiliation": "",
+   "summary": "",
    "kind": "workshop",
    "topics": [
     "AI & ML"
@@ -1158,6 +1203,7 @@
    "tags": [],
    "speaker": "",
    "affiliation": "",
+   "summary": "",
    "kind": "workshop",
    "topics": [
     "AI & ML"
@@ -1183,6 +1229,7 @@
    "tags": [],
    "speaker": "",
    "affiliation": "",
+   "summary": "",
    "kind": "workshop",
    "topics": [
     "AI & ML"
@@ -1210,6 +1257,7 @@
    ],
    "speaker": "Jean-Baptiste Jeannin",
    "affiliation": "University of Michigan",
+   "summary": "",
    "kind": "seminar",
    "topics": [
     "Theory"
@@ -1236,6 +1284,7 @@
    "tags": [],
    "speaker": "Daniel Floryan",
    "affiliation": "University of Houston",
+   "summary": "",
    "kind": "seminar",
    "topics": [
     "Data Science"
@@ -1261,6 +1310,7 @@
    "tags": [],
    "speaker": "Somaia Alhazmi",
    "affiliation": "",
+   "summary": "A proposal defense for an LLM tutoring system that tailors responses to student expertise and grounds them in course textbooks for introductory programming.",
    "kind": "defense",
    "topics": [
     "AI & ML",
@@ -1288,6 +1338,7 @@
    "tags": [],
    "speaker": "",
    "affiliation": "",
+   "summary": "The AI and Data Science Showcase recognizes undergraduate and graduate students for projects using AI, machine learning, or neural networks.",
    "kind": "showcase",
    "topics": [
     "AI & ML",
@@ -1317,6 +1368,7 @@
    ],
    "speaker": "",
    "affiliation": "",
+   "summary": "Faculty AI Sandbox offers hands-on exploration of practical AI applications in teaching and learning through guided activities.",
    "kind": "event",
    "topics": [
     "AI & ML",
@@ -1343,6 +1395,7 @@
    "tags": [],
    "speaker": "",
    "affiliation": "",
+   "summary": "This webinar explores practical Microsoft Copilot scenarios for teaching, research, and university operations to identify high-value opportunities.",
    "kind": "workshop",
    "topics": [
     "AI & ML",
@@ -1369,6 +1422,7 @@
    "tags": [],
    "speaker": "",
    "affiliation": "",
+   "summary": "",
    "kind": "workshop",
    "topics": [
     "AI & ML"
@@ -1394,6 +1448,7 @@
    "tags": [],
    "speaker": "",
    "affiliation": "",
+   "summary": "",
    "kind": "workshop",
    "topics": [
     "AI & ML"
@@ -1419,6 +1474,7 @@
    "tags": [],
    "speaker": "Jeremy Easton-Marks",
    "affiliation": "",
+   "summary": "Jeremy Easton-Marks defends a PhD proposal on Spectral-HGAI, a neuro-symbolic AI architecture for compositional reasoning and cross-domain processing.",
    "kind": "defense",
    "topics": [
     "AI & ML"
@@ -1444,6 +1500,7 @@
    "tags": [],
    "speaker": "Janet Anagli",
    "affiliation": "",
+   "summary": "A PhD proposal defense on density landscape frameworks for evaluating clustering results and characterizing anomaly drift in unsupervised learning.",
    "kind": "defense",
    "topics": [
     "Data Science"
@@ -1469,6 +1526,7 @@
    "tags": [],
    "speaker": "",
    "affiliation": "",
+   "summary": "",
    "kind": "workshop",
    "topics": [
     "AI & ML"
@@ -1494,6 +1552,7 @@
    "tags": [],
    "speaker": "",
    "affiliation": "",
+   "summary": "Vibe Coding Basics teaches creating working tools with AI without coding experience, requiring an EDUCAUSE profile for registration.",
    "kind": "workshop",
    "topics": [
     "AI & ML"
@@ -1519,6 +1578,7 @@
    "tags": [],
    "speaker": "Jian Pei",
    "affiliation": "Duke University",
+   "summary": "",
    "kind": "seminar",
    "topics": [],
    "relevance": 0.8,
@@ -1544,6 +1604,7 @@
    ],
    "speaker": "Mim Rahimi",
    "affiliation": "",
+   "summary": "This talk discusses why critical mineral recovery is a strategic priority and how electrochemical approaches can address supply chain and environmental challenges.",
    "kind": "seminar",
    "topics": [
     "AI & ML"
@@ -1569,6 +1630,7 @@
    "tags": [],
    "speaker": "Nishal Shah",
    "affiliation": "Rice University",
+   "summary": "This talk explains how brain representations of complex movements enable intracortical brain-computer interfaces to control finger movements for typing and recreational activities.",
    "kind": "seminar",
    "topics": [
     "Systems & HPC"
@@ -1594,6 +1656,7 @@
    "tags": [],
    "speaker": "Ian Cone",
    "affiliation": "UT Southwestern's O'Donnell Brain Institute",
+   "summary": "",
    "kind": "seminar",
    "topics": [
     "Data Science"
@@ -1619,6 +1682,7 @@
    "tags": [],
    "speaker": "",
    "affiliation": "",
+   "summary": "Workforce of the Future: Robotics in Energy explores how robotics, AI, and automation transform energy sectors and the skills needed for future careers.",
    "kind": "event",
    "topics": [
     "AI & ML",
@@ -1646,6 +1710,7 @@
    "tags": [],
    "speaker": "Liwei Chen",
    "affiliation": "University of Cincinnati",
+   "summary": "",
    "kind": "seminar",
    "topics": [
     "Data Science"
@@ -1671,6 +1736,7 @@
    "tags": [],
    "speaker": "Maxime Cohen",
    "affiliation": "McGill University",
+   "summary": "Pricing in the Age of AI explores how AI transforms pricing strategies, covering opportunities, risks, and ethical challenges.",
    "kind": "seminar",
    "topics": [
     "AI & ML"
@@ -1696,6 +1762,7 @@
    "tags": [],
    "speaker": "Ming Hu",
    "affiliation": "University of Toronto",
+   "summary": "The talk covers LLMs, AI-driven economic dynamics, agent design, and stochastic inventory theory.",
    "kind": "seminar",
    "topics": [
     "AI & ML",
@@ -1723,6 +1790,7 @@
    "tags": [],
    "speaker": "Kenny Cheng",
    "affiliation": "University of Florida",
+   "summary": "",
    "kind": "seminar",
    "topics": [
     "Data Science"
@@ -1748,6 +1816,7 @@
    "tags": [],
    "speaker": "Jonathan Rubin",
    "affiliation": "University of Pittsburgh",
+   "summary": "",
    "kind": "seminar",
    "topics": [
     "Data Science"
@@ -1773,6 +1842,7 @@
    "tags": [],
    "speaker": "Mochen Yang",
    "affiliation": "University of Minnesota",
+   "summary": "",
    "kind": "seminar",
    "topics": [
     "Data Science"
@@ -1798,6 +1868,7 @@
    "tags": [],
    "speaker": "Idris Adjerid",
    "affiliation": "Virginia Tech University",
+   "summary": "",
    "kind": "seminar",
    "topics": [
     "AI & ML"
