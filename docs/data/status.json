@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-16T18:07:02.482723-06:00",
+ "generated": "2026-12-17T00:07:01.857222-06:00",
  "sources": {
   "uh-calendar": {
    "ok": true,
-   "fetched": 451,
-   "seconds": 1.5,
+   "fetched": 438,
+   "seconds": 1.3,
    "kept": 16
   },
   "cullen-engineering": {
@@ -22,7 +22,7 @@
   "bauer-disc-seminars": {
    "ok": true,
    "fetched": 17,
-   "seconds": 0.1,
+   "seconds": 0.3,
    "kept": 12
   },
   "cs-seminars": {
@@ -40,19 +40,19 @@
   "math-data-enabled-science": {
    "ok": true,
    "fetched": 13,
-   "seconds": 0.2,
+   "seconds": 0.3,
    "kept": 8
   },
   "math-statistics-seminar": {
    "ok": true,
    "fetched": 6,
-   "seconds": 0.3,
+   "seconds": 0.2,
    "kept": 2
   },
   "physics-colloquium": {
    "ok": true,
    "fetched": 19,
-   "seconds": 0.0,
+   "seconds": 0.1,
    "kept": 1
   },
   "cnrcs-seminars": {
@@ -70,13 +70,13 @@
   "economics-seminars": {
    "ok": true,
    "fetched": 20,
-   "seconds": 0.6,
+   "seconds": 0.4,
    "kept": 0
   },
   "bauer-finance-seminars": {
    "ok": true,
    "fetched": 0,
-   "seconds": 0.0,
+   "seconds": 0.1,
    "kept": 0
   },
   "biology-seminars": {
@@ -88,7 +88,7 @@
   "eas-seminars": {
    "ok": true,
    "fetched": 11,
-   "seconds": 0.0,
+   "seconds": 0.1,
    "kept": 1
   },
   "bme-seminars": {
@@ -100,7 +100,7 @@
   "me-seminars": {
    "ok": true,
    "fetched": 30,
-   "seconds": 0.2,
+   "seconds": 0.1,
    "kept": 1
   },
   "ise-seminars": {
@@ -130,7 +130,7 @@
   "ist-seminars": {
    "ok": true,
    "fetched": 0,
-   "seconds": 0.3,
+   "seconds": 0.2,
    "kept": 0
   },
   "hdcs-foresight": {
@@ -142,7 +142,7 @@
   "bauer-marketing-seminars": {
    "ok": true,
    "fetched": 14,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "kept": 2
   },
   "eti-seminars": {
