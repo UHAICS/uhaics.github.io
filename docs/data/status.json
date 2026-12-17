@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-17T00:07:01.857222-06:00",
+ "generated": "2026-12-17T12:07:02.227515-06:00",
  "sources": {
   "uh-calendar": {
    "ok": true,
-   "fetched": 438,
-   "seconds": 1.3,
+   "fetched": 448,
+   "seconds": 1.1,
    "kept": 16
   },
   "cullen-engineering": {
    "ok": true,
    "fetched": 31,
-   "seconds": 0.1,
+   "seconds": 0.5,
    "kept": 0
   },
   "ece-speaker-series": {
@@ -22,7 +22,7 @@
   "bauer-disc-seminars": {
    "ok": true,
    "fetched": 17,
-   "seconds": 0.3,
+   "seconds": 0.1,
    "kept": 12
   },
   "cs-seminars": {
@@ -40,7 +40,7 @@
   "math-data-enabled-science": {
    "ok": true,
    "fetched": 13,
-   "seconds": 0.3,
+   "seconds": 0.2,
    "kept": 8
   },
   "math-statistics-seminar": {
@@ -51,32 +51,32 @@
   },
   "physics-colloquium": {
    "ok": true,
-   "fetched": 19,
-   "seconds": 0.1,
+   "fetched": 18,
+   "seconds": 0.0,
    "kept": 1
   },
   "cnrcs-seminars": {
    "ok": true,
    "fetched": 12,
-   "seconds": 0.0,
+   "seconds": 0.1,
    "kept": 8
   },
   "chemistry-seminars": {
    "ok": true,
    "fetched": 26,
-   "seconds": 0.5,
+   "seconds": 0.6,
    "kept": 0
   },
   "economics-seminars": {
    "ok": true,
    "fetched": 20,
-   "seconds": 0.4,
+   "seconds": 0.3,
    "kept": 0
   },
   "bauer-finance-seminars": {
    "ok": true,
    "fetched": 0,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "kept": 0
   },
   "biology-seminars": {
@@ -88,7 +88,7 @@
   "eas-seminars": {
    "ok": true,
    "fetched": 11,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "kept": 1
   },
   "bme-seminars": {
@@ -118,7 +118,7 @@
   "ece-seminars": {
    "ok": true,
    "fetched": 0,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "kept": 0
   },
   "cee-beyer-lecture": {
@@ -130,7 +130,7 @@
   "ist-seminars": {
    "ok": true,
    "fetched": 0,
-   "seconds": 0.2,
+   "seconds": 0.6,
    "kept": 0
   },
   "hdcs-foresight": {
@@ -148,7 +148,7 @@
   "eti-seminars": {
    "ok": true,
    "fetched": 0,
-   "seconds": 0.0,
+   "seconds": 0.1,
    "kept": 0
   },
   "honors-lyceum": {
