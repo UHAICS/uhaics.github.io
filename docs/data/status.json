@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-17T18:07:01.977271-06:00",
+ "generated": "2026-12-18T00:07:02.297520-06:00",
  "sources": {
   "uh-calendar": {
    "ok": true,
-   "fetched": 454,
-   "seconds": 1.4,
-   "kept": 16
+   "fetched": 440,
+   "seconds": 1.0,
+   "kept": 13
   },
   "cullen-engineering": {
    "ok": true,
@@ -52,7 +52,7 @@
   "physics-colloquium": {
    "ok": true,
    "fetched": 18,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "kept": 1
   },
   "cnrcs-seminars": {
@@ -64,13 +64,13 @@
   "chemistry-seminars": {
    "ok": true,
    "fetched": 26,
-   "seconds": 0.5,
+   "seconds": 0.4,
    "kept": 0
   },
   "economics-seminars": {
    "ok": true,
    "fetched": 20,
-   "seconds": 0.4,
+   "seconds": 0.3,
    "kept": 0
   },
   "bauer-finance-seminars": {
@@ -100,7 +100,7 @@
   "me-seminars": {
    "ok": true,
    "fetched": 30,
-   "seconds": 0.1,
+   "seconds": 0.2,
    "kept": 1
   },
   "ise-seminars": {
@@ -130,7 +130,7 @@
   "ist-seminars": {
    "ok": true,
    "fetched": 0,
-   "seconds": 0.2,
+   "seconds": 0.3,
    "kept": 0
   },
   "hdcs-foresight": {
@@ -164,7 +164,7 @@
    "kept": 0
   }
  },
- "carried_over": 0,
+ "carried_over": 3,
  "llm": {
   "calls": 0,
   "errors": 0,
