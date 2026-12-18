@@ -1,0 +1,3388 @@
+{
+ "generated": "2026-12-18",
+ "people": [
+  {
+   "id": "amin-alipour",
+   "name": "Amin Alipour",
+   "sort_name": "Alipour, Amin",
+   "url": "https://www.uh.edu/nsm/computer-science/people/faculty/profiles/aminalipour.php",
+   "scholar": "https://scholar.google.com/citations?user=hwlkAZYAAAAJ",
+   "summary": "Alipour works in software engineering, with current focus on the reliability, interpretability, and generalization of neural and large language models for code, including calibration of code-generating models and program-simplification techniques for explaining model predictions. A second active line studies how computer science students use and trust generative AI and AI coding assistants, along with other computing-education topics such as remote teaching and web IDEs. Earlier work centers on software testing: mutation analysis, test-case reduction and delta debugging, random/swarm testing, and coverage criteria, with later application to smart contract testing.",
+   "groups": [
+    "Software & Languages",
+    "HCI"
+   ],
+   "topics": [
+    "Interpretability, robustness, and generalization of neural code models",
+    "Calibration and trustworthiness of LLMs for code generation",
+    "Student trust and interaction with generative AI in programming education",
+    "Mutation analysis and test suite adequacy",
+    "Test-case reduction, delta debugging, and cause reduction",
+    "Random and swarm testing",
+    "Smart contract test selection",
+    "Computing education: remote teaching and programming environments",
+    "Human-AI interaction"
+   ],
+   "keywords": [
+    "code language models",
+    "LLMs for code",
+    "model calibration",
+    "explainable AI for code",
+    "software testing",
+    "mutation testing",
+    "test case reduction",
+    "delta debugging",
+    "swarm testing",
+    "smart contract testing",
+    "generative AI in education",
+    "trust in AI",
+    "human-AI interaction",
+    "CS1 programming education",
+    "safe AI for software engineering"
+   ],
+   "papers": [
+    {
+     "title": "Calibration and Correctness of Language Models for Code",
+     "authors": [
+      "Claudio Spiess",
+      "David Gros",
+      "Kunal Suresh Pai",
+      "Michael Pradel",
+      "Md. Rafiqul Islam Rabin",
+      "Amin Alipour",
+      "Susmit Jha",
+      "Prem Devanbu",
+      "Toufique Ahmed"
+     ],
+     "venue": "ICSE",
+     "year": 2025,
+     "url": "https://doi.org/10.1109/ICSE55347.2025.00040"
+    },
+    {
+     "title": "Students and instructors reflections on the impact of COVID-19 on computer science education after 1 year of remote teaching",
+     "authors": [
+      "Giulia Toti",
+      "Lei Si",
+      "David Daniels",
+      "Matin Amoozadeh",
+      "Amin Alipour",
+      "Guoning Chen"
+     ],
+     "venue": "Discover Education",
+     "year": 2025,
+     "url": "https://doi.org/10.1007/s44217-025-00438-1"
+    },
+    {
+     "title": "Adoption of AI-coding assistants in programming education: exploring trust and learning motivation through an extended technology acceptance model",
+     "authors": [
+      "Farman Ali Pirzado",
+      "Awais Ahmed",
+      "Amin Alipour",
+      "Hugo Terashima‐Marín"
+     ],
+     "venue": "Journal of Computers in Education",
+     "year": 2025,
+     "url": "https://doi.org/10.1007/s40692-025-00375-w"
+    },
+    {
+     "title": "Trust in Generative AI among Students: An exploratory study",
+     "authors": [
+      "Matin Amoozadeh",
+      "David Daniels",
+      "Daye Nam",
+      "Aayush Kumar",
+      "Stella Chen",
+      "Michael Hilton",
+      "Sruti Srinivasa Ragavan",
+      "Mohammad Amin Alipour"
+     ],
+     "venue": "SIGCSE",
+     "year": 2024,
+     "url": "https://doi.org/10.1145/3626252.3630842"
+    },
+    {
+     "title": "Memorization and generalization in neural code intelligence models",
+     "authors": [
+      "Md. Rafiqul Islam Rabin",
+      "Aftab Hussain",
+      "Mohammad Amin Alipour",
+      "Vincent J. Hellendoorn"
+     ],
+     "venue": "Inf. Softw. Technol.",
+     "year": 2023,
+     "url": "https://doi.org/10.1016/j.infsof.2022.107066"
+    }
+   ]
+  },
+  {
+   "id": "daniel-biediger",
+   "name": "Daniel Biediger",
+   "sort_name": "Biediger, Daniel",
+   "url": "https://www.uh.edu/nsm/computer-science/people/faculty/",
+   "scholar": "",
+   "summary": "Daniel Biediger works on robot motion planning and control, with a focus on drones and very simple or magnetically actuated robots. Recent work covers reachable-set analysis and pursuit-evasion for quadcopters, including counter-drone defense with automated turrets, and algorithms for self-assembly and reconfiguration of modular structures, such as magnetic modular cubes and lattice-based cellular structures built by finite-automaton robots for space construction. Earlier work addressed planning and control of MRI-actuated tetherless milli-robots for medical interventions.",
+   "groups": [
+    "AI & ML",
+    "Vision & Robotics"
+   ],
+   "topics": [
+    "Quadcopter reachable sets and dynamics",
+    "Pursuit-evasion games with drones and counter-drone defense",
+    "Reconfiguration of lattice-based cellular structures by simple robots",
+    "Magnetic modular cubes and self-assembly",
+    "MRI-actuated tetherless milli-robots for surgery"
+   ],
+   "keywords": [
+    "quadcopter",
+    "drone",
+    "reachable set",
+    "pursuit-evasion",
+    "counter-UAS",
+    "modular robots",
+    "self-assembly",
+    "magnetic actuation",
+    "programmable matter",
+    "polyominoes",
+    "reconfiguration",
+    "swarm robotics",
+    "MRI-guided robots",
+    "motion planning",
+    "space robotics"
+   ],
+   "papers": [
+    {
+     "title": "The Reachable Set of a Drone: Exploring the Position Isochrones for a Quadcopter",
+     "authors": [
+      "Mohammad M. Sultan",
+      "Daniel Biediger",
+      "Bernard Li",
+      "Aaron T. Becker"
+     ],
+     "venue": "ICRA",
+     "year": 2021,
+     "url": "https://doi.org/10.1109/ICRA48506.2021.9561715"
+    },
+    {
+     "title": "The Pursuit and Evasion of Drones Attacking an Automated Turret",
+     "authors": [
+      "Daniel Biediger",
+      "Luben Popov",
+      "Aaron T. Becker"
+     ],
+     "venue": "IROS",
+     "year": 2021,
+     "url": "https://doi.org/10.1109/IROS51168.2021.9636731"
+    },
+    {
+     "title": "Enumeration of Polyominoes & Polycubes Composed of Magnetic Cubes",
+     "authors": [
+      "Yitong Lu",
+      "Anuruddha Bhattacharjee",
+      "Daniel Biediger",
+      "MinJun Kim",
+      "Aaron T. Becker"
+     ],
+     "venue": "IROS",
+     "year": 2021,
+     "url": "https://doi.org/10.1109/IROS51168.2021.9636784"
+    },
+    {
+     "title": "Space Ants: Constructing and Reconfiguring Large-Scale Structures with Finite Automata (Media Exposition)",
+     "authors": [
+      "Amira Abdel-Rahman",
+      "Aaron T. Becker",
+      "Daniel Biediger",
+      "Kenneth C. Cheung",
+      "Sándor P. Fekete",
+      "Neil A. Gershenfeld",
+      "Sabrina Hugo",
+      "Benjamin Jenett",
+      "Phillip Keldenich",
+      "Eike Niehs",
+      "Christian Rieck",
+      "Arne Schmidt",
+      "Christian Scheffer",
+      "Michael Yannuzzi"
+     ],
+     "venue": "SoCG",
+     "year": 2020,
+     "url": "https://doi.org/10.4230/LIPIcs.SoCG.2020.73"
+    },
+    {
+     "title": "Recognition and Reconfiguration of Lattice-Based Cellular Structures by Simple Robots",
+     "authors": [
+      "Eike Niehs",
+      "Arne Schmidt",
+      "Christian Scheffer",
+      "Daniel E. Biediger",
+      "Michael Yannuzzi",
+      "Benjamin Jenett",
+      "Amira Abdel-Rahman",
+      "Kenneth C. Cheung",
+      "Aaron T. Becker",
+      "Sándor P. Fekete"
+     ],
+     "venue": "ICRA",
+     "year": 2020,
+     "url": "https://doi.org/10.1109/ICRA40945.2020.9196700"
+    }
+   ]
+  },
+  {
+   "id": "guoning-chen",
+   "name": "Guoning Chen",
+   "sort_name": "Chen, Guoning",
+   "url": "https://www.uh.edu/nsm/computer-science/people/faculty/profiles/guoningchen.php",
+   "scholar": "https://scholar.google.com/citations?user=EVaSxlkAAAAJ",
+   "summary": "Guoning Chen works on scientific visualization and geometry processing, with a focus on flow visualization, feature extraction in turbulent flows, and vector field topology. A second sustained line of work studies the structure, quality, and simplification of hexahedral and hex-dominant meshes used in engineering simulation. Applications include computational fluid dynamics and turbulence research, large-scale biomedical imaging of microvascular networks, and ocean forecasting. Chen also has published on mastery learning in introductory programming courses.",
+   "groups": [
+    "Data Science",
+    "Vision & Robotics"
+   ],
+   "topics": [
+    "Vortex and coherent structure extraction in turbulent flows",
+    "Integral curve analysis, clustering and exploration for flow visualization",
+    "Hexahedral and hex-dominant mesh structure analysis and simplification",
+    "Vector field topology and robust simplification",
+    "Segmentation and visualization of large-scale microvascular networks",
+    "Quad mesh and geometric modeling",
+    "Mastery learning in introductory programming courses",
+    "Visual analysis of ensemble and multivariate data"
+   ],
+   "keywords": [
+    "flow visualization",
+    "vector field topology",
+    "vortex extraction",
+    "turbulent flows",
+    "coherent structures",
+    "streamline clustering",
+    "hexahedral mesh",
+    "hex-dominant mesh",
+    "mesh generation",
+    "geometry processing",
+    "scientific visualization",
+    "topological data analysis",
+    "microvascular network segmentation",
+    "large-scale data visualization",
+    "mastery learning"
+   ],
+   "papers": [
+    {
+     "title": "Smart Blockchain-Based Access Control for the Internet of Things",
+     "authors": [
+      "Mahdi Manavi",
+      "Yunpeng Zhang",
+      "Guoning Chen"
+     ],
+     "venue": "ICCCN",
+     "year": 2026,
+     "url": "https://doi.org/10.1109/ICCCN69946.2026.11662665"
+    },
+    {
+     "title": "Interactive exploration of large-scale streamlines of vector fields via a Curve Segment Neighborhood Graph",
+     "authors": [
+      "Nguyen K. Phan",
+      "Brian Kim",
+      "Adeel Zafar",
+      "Guoning Chen"
+     ],
+     "venue": "Comput. Graph.",
+     "year": 2026,
+     "url": "https://doi.org/10.1016/j.cag.2026.104590"
+    },
+    {
+     "title": "Structure-Informed Hex-Dominant Mesh Simplification",
+     "authors": [
+      "Lei Si",
+      "Qixin Deng",
+      "Aobo Jin",
+      "Guoning Chen"
+     ],
+     "venue": "IEEE Trans. Vis. Comput. Graph.",
+     "year": 2026,
+     "url": "https://doi.org/10.1109/TVCG.2026.3667544"
+    },
+    {
+     "title": "Hairpin Vortices Extraction in Turbulent Boundary Layer Flows",
+     "authors": [
+      "Adeel Zafar",
+      "Zahra Poorshayegh",
+      "Lei Si",
+      "Di Yang",
+      "Guoning Chen"
+     ],
+     "venue": "IEEE Trans. Vis. Comput. Graph.",
+     "year": 2026,
+     "url": "https://doi.org/10.1109/TVCG.2026.3698734"
+    },
+    {
+     "title": "Segmentation and modeling of large-scale microvascular networks: a survey",
+     "authors": [
+      "Helya Goharbavang",
+      "Artem T. Ashitkov",
+      "Athira Pillai",
+      "Joshua D. Wythe",
+      "Guoning Chen",
+      "David Mayerich"
+     ],
+     "venue": "Frontiers Bioinform.",
+     "year": 2025,
+     "url": "https://doi.org/10.3389/fbinf.2025.1645520"
+    }
+   ]
+  },
+  {
+   "id": "albert-mo-kim-cheng",
+   "name": "Albert Mo Kim Cheng",
+   "sort_name": "Cheng, Albert Mo Kim",
+   "url": "https://www.uh.edu/nsm/computer-science/people/faculty/profiles/albertcheng.php",
+   "scholar": "https://scholar.google.com/citations?user=cBzNurgAAAAJ",
+   "summary": "Cheng works on the design, scheduling, timing analysis, and formal verification of real-time and embedded systems. Recent work centers on regularity-based resource partitioning (RRP) for hierarchical real-time scheduling in virtualized systems, including ARINC 653-style partitioning on Xen, schedulability tests, and fault tolerance. Earlier lines of work cover response-time analysis of rule-based expert systems (OPS5, EQL), Real-Time Logic verification and debugging, Priority-based Functional Reactive Programming, and energy-aware multiprocessor scheduling. Cheng has also begun work on real-time NLP, such as unsupervised online phonetic segmentation, and on response-time analysis of quantum computing systems.",
+   "groups": [
+    "AI & ML",
+    "Systems & HPC"
+   ],
+   "topics": [
+    "Regularity-based resource partitioning and hierarchical real-time scheduling for virtualized embedded systems",
+    "Schedulability and response-time analysis of real-time tasks",
+    "Priority-based functional reactive programming and real-time transactional memory",
+    "Fault-tolerant real-time systems",
+    "Energy-aware and multiprocessor real-time scheduling",
+    "Formal specification and verification with Real-Time Logic",
+    "Timing analysis and optimization of real-time rule-based expert systems",
+    "Real-time NLP and speech processing",
+    "Real-time networking, multimedia transmission, and sensor networks"
+   ],
+   "keywords": [
+    "real-time systems",
+    "embedded systems",
+    "real-time virtualization",
+    "hierarchical scheduling",
+    "ARINC 653",
+    "schedulability analysis",
+    "worst-case response time",
+    "formal verification",
+    "Real-Time Logic",
+    "functional reactive programming",
+    "energy-aware scheduling",
+    "fault tolerance",
+    "cyber-physical systems",
+    "rule-based expert systems",
+    "real-time NLP"
+   ],
+   "papers": [
+    {
+     "title": "Phonotomizer: A Compact, Unsupervised, Online Training Approach to Real-Time, Multilingual Phonetic Segmentation",
+     "authors": [
+      "Michael S. Yantosca",
+      "Albert M. K. Cheng"
+     ],
+     "venue": "ACL",
+     "year": 2025,
+     "url": "https://doi.org/10.18653/v1/2025.acl-long.592"
+    },
+    {
+     "title": "Enhanced schedulability tests for real-time regularity-based virtualized systems with dependent and self-suspension tasks",
+     "authors": [
+      "Guangli Dai",
+      "Pavan Kumar Paluri",
+      "Albert M. K. Cheng"
+     ],
+     "venue": "Real Time Syst.",
+     "year": 2022,
+     "url": "https://doi.org/10.1007/s11241-022-09391-w"
+    },
+    {
+     "title": "Regularity-Based Virtualization Under the ARINC 653 Standard for Embedded Systems",
+     "authors": [
+      "Guangli Dai",
+      "Pavan Kumar Paluri",
+      "Albert Mo Kim Cheng",
+      "Bozheng Liu"
+     ],
+     "venue": "IEEE Trans. Computers",
+     "year": 2022,
+     "url": "https://doi.org/10.1109/TC.2021.3138019"
+    },
+    {
+     "title": "ARINC 653-inspired regularity-based resource partitioning on xen",
+     "authors": [
+      "Pavan Kumar Paluri",
+      "Guangli Dai",
+      "Albert Mo Kim Cheng"
+     ],
+     "venue": "LCTES",
+     "year": 2021,
+     "url": "https://doi.org/10.1145/3461648.3463854"
+    },
+    {
+     "title": "Fault-Tolerant Regularity-Based Real-Time Virtual Resources",
+     "authors": [
+      "Albert M. K. Cheng",
+      "Guangli Dai",
+      "Pavan Kumar Paluri",
+      "Mansoor Ansari",
+      "Darrel Knape",
+      "Yu Li"
+     ],
+     "venue": "RTCSA",
+     "year": 2019,
+     "url": "https://doi.org/10.1109/RTCSA.2019.8864575"
+    }
+   ]
+  },
+  {
+   "id": "rathish-das",
+   "name": "Rathish Das",
+   "sort_name": "Das, Rathish",
+   "url": "https://www.uh.edu/nsm/computer-science/people/faculty/profiles/rathishdas.php",
+   "scholar": "https://scholar.google.com/citations?user=jONg_qUAAAAJ",
+   "summary": "Das works on algorithm design and analysis for parallel and memory-constrained computing. The main lines of work are online parallel paging and cache management, scheduling under resource constraints and its hardness, external-memory and write-optimized data structures, and fast parallel stencil algorithms based on FFTs. Das also works on dynamic graph algorithms, computational geometry (guarding and cutting polygons), and learning-augmented online algorithms. Applications include multicore and supercomputer memory systems such as HBM, databases (filters and dictionaries), scientific simulation, and financial option pricing.",
+   "groups": [
+    "Systems & HPC",
+    "Software & Languages",
+    "Theory"
+   ],
+   "topics": [
+    "Online parallel paging and cache management",
+    "Algorithms for high-bandwidth memory (HBM) management",
+    "Resource-constrained scheduling and approximation hardness",
+    "Fast parallel stencil computation using FFT",
+    "External-memory and write-optimized data structures and filters",
+    "Parallel algorithms in the binary-forking model",
+    "Dynamic graph algorithms and compact data structures",
+    "Computational geometry: polygon guarding and partitioning",
+    "Learning-augmented online algorithms"
+   ],
+   "keywords": [
+    "parallel paging",
+    "cache-adaptive algorithms",
+    "online algorithms",
+    "scheduling",
+    "approximation hardness",
+    "high-bandwidth memory",
+    "external memory data structures",
+    "write-optimized dictionaries",
+    "stencil computation",
+    "fast Fourier transform",
+    "binary-forking model",
+    "dynamic graph algorithms",
+    "computational geometry",
+    "learning-augmented algorithms",
+    "adaptive filters"
+   ],
+   "papers": [
+    {
+     "title": "History-Independent Maximal Matchings can be Surprisingly Efficient, and Lead to Better Worst-Case Guarantees",
+     "authors": [
+      "Rathish Das",
+      "William Kuszmaul"
+     ],
+     "venue": "SODA",
+     "year": 2026,
+     "url": "https://doi.org/10.1137/1.9781611978971.147"
+    },
+    {
+     "title": "Mitigating False Positives in Filters: To Adapt or to Cache?",
+     "authors": [
+      "Tianchi Mo",
+      "Michael A. Bender",
+      "Rathish Das",
+      "Martin Farach-Colton",
+      "David Tench"
+     ],
+     "venue": "ACM Trans. Database Syst.",
+     "year": 2026,
+     "url": "https://doi.org/10.1145/3786324"
+    },
+    {
+     "title": "Approximation Hardness of Resource Scheduling",
+     "authors": [
+      "Rathish Das",
+      "Hao Sun"
+     ],
+     "venue": "SPAA",
+     "year": 2025,
+     "url": "https://doi.org/10.1145/3694906.3743340"
+    },
+    {
+     "title": "Robustly Guarding Polygons",
+     "authors": [
+      "Rathish Das",
+      "Omrit Filtser",
+      "Matthew J. Katz",
+      "Joseph S. B. Mitchell"
+     ],
+     "venue": "SoCG",
+     "year": 2024,
+     "url": "https://doi.org/10.4230/LIPIcs.SoCG.2024.47"
+    },
+    {
+     "title": "Fast American Option Pricing using Nonlinear Stencils",
+     "authors": [
+      "Zafar Ahmad",
+      "Reilly Browne",
+      "Rezaul Chowdhury",
+      "Rathish Das",
+      "Yushen Huang",
+      "Yimin Zhu"
+     ],
+     "venue": "PPoPP",
+     "year": 2024,
+     "url": "https://doi.org/10.1145/3627535.3638506"
+    }
+   ]
+  },
+  {
+   "id": "damian-dechev",
+   "name": "Damian Dechev",
+   "sort_name": "Dechev, Damian",
+   "url": "https://www.uh.edu/nsm/computer-science/people/faculty/profiles/damiandechev.php",
+   "scholar": "https://scholar.google.com/citations?user=qv9FTaIAAAAJ",
+   "summary": "Dechev works on concurrent and distributed systems, focusing on lock-free and wait-free data structures, transactional data structures, and the formal verification of concurrent correctness. The work also covers blockchain consensus and smart contract performance, persistent-memory data structures, and compiler-based automation of non-blocking synchronization in C++. Dechev applies this to high-performance computing, including HPC system monitoring, performance simulation, and job run-time prediction.",
+   "groups": [
+    "Security & Privacy",
+    "Software & Languages",
+    "Theory"
+   ],
+   "topics": [
+    "Lock-free and wait-free concurrent data structures",
+    "Transactional and persistent non-blocking data structures",
+    "Concurrent correctness conditions and verification",
+    "Compiler automation of non-blocking synchronization",
+    "Blockchain consensus and smart contract scalability",
+    "HPC system monitoring and performance analysis",
+    "Simulation and skeletonization of large-scale parallel applications",
+    "C++ source code evolution and generic programming"
+   ],
+   "keywords": [
+    "lock-free",
+    "wait-free",
+    "non-blocking data structures",
+    "concurrency",
+    "linearizability",
+    "transactional memory",
+    "formal methods",
+    "distributed systems",
+    "blockchain consensus",
+    "smart contracts",
+    "non-volatile memory",
+    "HPC performance monitoring",
+    "MPI",
+    "C++",
+    "parallel programming"
+   ],
+   "papers": [
+    {
+     "title": "Blockchain Scalability with Proof of Descriptor",
+     "authors": [
+      "Zachary Painter",
+      "Christina L. Peterson",
+      "Victor Cook",
+      "Damian Dechev"
+     ],
+     "venue": "Distributed Ledger Technol. Res. Pract.",
+     "year": 2025,
+     "url": "https://doi.org/10.1145/3700148"
+    },
+    {
+     "title": "Compiler-driven approach for automating nonblocking synchronization in concurrent data abstractions",
+     "authors": [
+      "Jiange Zhang",
+      "Qing Yi",
+      "Christina L. Peterson",
+      "Damian Dechev"
+     ],
+     "venue": "Concurr. Comput. Pract. Exp.",
+     "year": 2024,
+     "url": "https://doi.org/10.1002/cpe.7935"
+    },
+    {
+     "title": "Quantifiability: a concurrent correctness condition modeled in vector space",
+     "authors": [
+      "Victor Cook",
+      "Christina L. Peterson",
+      "Zachary Painter",
+      "Damian Dechev"
+     ],
+     "venue": "Computing",
+     "year": 2023,
+     "url": "https://doi.org/10.1007/s00607-022-01092-3"
+    },
+    {
+     "title": "Dynamic Transactional Transformation",
+     "authors": [
+      "Pierre LaBorde",
+      "Lance Lebanoff",
+      "Christina L. Peterson",
+      "Deli Zhang",
+      "Damian Dechev"
+     ],
+     "venue": "Concurr. Comput. Pract. Exp.",
+     "year": 2022,
+     "url": "https://doi.org/10.1002/cpe.5732"
+    },
+    {
+     "title": "The CAS-extended model",
+     "authors": [
+      "Christina L. Peterson",
+      "Damian Dechev"
+     ],
+     "venue": "Concurr. Comput. Pract. Exp.",
+     "year": 2022,
+     "url": "https://doi.org/10.1002/cpe.5656"
+    }
+   ]
+  },
+  {
+   "id": "zhigang-deng",
+   "name": "Zhigang Deng",
+   "sort_name": "Deng, Zhigang",
+   "url": "https://www.uh.edu/nsm/computer-science/people/faculty/profiles/zhigangdeng.php",
+   "scholar": "https://scholar.google.com/citations?user=Um2XpzkAAAAJ",
+   "summary": "Deng works in computer graphics and animation, human-centered computing, and biomedical applications of visual computing. Recent work covers bio-inspired simulation of flying insects, bees and swarms, GPU-based physics simulation, and multimodal modeling of multi-party conversation (turn-taking, gaze, nonverbal behavior) for virtual agents. Deng also collaborates on medical AI and surgical simulation, including radiologist eye-gaze modeling for interpretable diagnosis, mixed-reality surgical training simulators and AR telementoring. Earlier and continuing lines include facial animation and reconstruction, skinning decomposition, crowd and traffic simulation, and hexahedral meshing.",
+   "groups": [
+    "AI & ML",
+    "Vision & Robotics",
+    "HCI",
+    "Health & Bio"
+   ],
+   "topics": [
+    "Bio-inspired insect flight and swarm simulation",
+    "Multimodal multi-party conversation modeling and virtual agent behavior",
+    "Radiologist eye-gaze modeling and interpretable medical image AI",
+    "Mixed/augmented reality surgical training and telementoring",
+    "Facial animation, capture and 3D face reconstruction",
+    "Crowd and traffic simulation",
+    "Physics-based deformable simulation and character skinning",
+    "Scene and geometry modeling",
+    "Interaction techniques and perceptual user modeling"
+   ],
+   "keywords": [
+    "computer graphics",
+    "character animation",
+    "insect flight simulation",
+    "crowd simulation",
+    "traffic simulation",
+    "multimodal interaction",
+    "turn-taking prediction",
+    "virtual agents",
+    "eye gaze",
+    "radiology AI",
+    "surgical simulation",
+    "mixed reality",
+    "facial animation",
+    "physics-based simulation",
+    "human-computer interaction"
+   ],
+   "papers": [
+    {
+     "title": "Periodic Anderson Acceleration for GPU-based Elastic Body Simulation",
+     "authors": [
+      "Youyi Yang",
+      "Nikhil V. Navkar",
+      "Zhigang Deng"
+     ],
+     "venue": "Proc. ACM Comput. Graph. Interact. Tech.",
+     "year": 2026,
+     "url": "https://doi.org/10.1145/3819834"
+    },
+    {
+     "title": "Data-Driven Control of Insect Flapping Flight via Deep Reinforcement Learning",
+     "authors": [
+      "Tingsong Lu",
+      "Qiang Chen",
+      "Yuming Fang",
+      "Camille Le Roy",
+      "Xiaogang Jin",
+      "Zhigang Deng"
+     ],
+     "venue": "IEEE Trans. Vis. Comput. Graph.",
+     "year": 2026,
+     "url": "https://doi.org/10.1109/TVCG.2026.3677790"
+    },
+    {
+     "title": "Mixed reality-based training simulator for learning scope maneuvering skills in hysteroscopy",
+     "authors": [
+      "Ahammed Waseem Palliyali",
+      "Hawa Hamza",
+      "Mohammad Khorasani",
+      "Omar Aboumarzouk",
+      "Abdulla Al-Ansari",
+      "Zhigang Deng",
+      "Nikhil V. Navkar"
+     ],
+     "venue": "Virtual Real.",
+     "year": 2026,
+     "url": "https://doi.org/10.1007/s10055-025-01278-y"
+    },
+    {
+     "title": "CT-ScanGaze: A Dataset and Baselines for 3D Volumetric Scanpath Modeling",
+     "authors": [
+      "Trong-Thang Pham",
+      "Akash Awasthi",
+      "Saba Khan",
+      "Esteban Duran Marti",
+      "Tien-Phat Nguyen",
+      "Khoa Vo",
+      "Minh Tran",
+      "Son Nguyen",
+      "Cuong Tran",
+      "Yuki Ikebe",
+      "Anh Totti Nguyen",
+      "Anh Nguyen",
+      "Zhigang Deng",
+      "Carol C. Wu",
+      "Hien Nguyen",
+      "Ngan Le"
+     ],
+     "venue": "ICCV",
+     "year": 2025,
+     "url": "https://doi.org/10.1109/ICCV51701.2025.02018"
+    },
+    {
+     "title": "Enhancing Gaze Prediction in Multi-Party Conversations via Speaker-Aware Multimodal Adaptation",
+     "authors": [
+      "Meng-Chen Lee",
+      "Zhigang Deng"
+     ],
+     "venue": "ICMI",
+     "year": 2025,
+     "url": "https://doi.org/10.1145/3716553.3750755"
+    }
+   ]
+  },
+  {
+   "id": "omprakash-gnawali",
+   "name": "Omprakash Gnawali",
+   "sort_name": "Gnawali, Omprakash",
+   "url": "https://www.uh.edu/nsm/computer-science/people/faculty/profiles/omprakashgnawali.php",
+   "scholar": "https://scholar.google.com/citations?user=1INvq7wAAAAJ",
+   "summary": "Gnawali studies low-power wireless networking and networked sensing for the Internet of Things. Recent work centers on ultra-wideband (UWB) radios: indoor localization, concurrent ranging, angle-of-arrival estimation, neighbor discovery, and link reliability. Earlier and ongoing work covers routing and data collection protocols for wireless sensor networks (CTP, RPL, dual-radio and power-line networks), visible light communication, and cross-technology communication. Applications include smart buildings, occupancy sensing, construction-site safety, and connectivity for low-income households, with side collaborations in usable security (bug bounties) and deception detection in NLP.",
+   "groups": [
+    "Systems & HPC"
+   ],
+   "topics": [
+    "Ultra-wideband (UWB) indoor localization and ranging",
+    "UWB network protocols: neighbor discovery, link characterization and reliability",
+    "Routing and data collection protocols for wireless sensor networks and low-power lossy networks",
+    "Dual-radio and multi-band wireless sensor networks",
+    "Visible light communication and cross-technology communication",
+    "Smart building sensing, occupancy and mobility inference",
+    "Usable security and deception detection",
+    "Sensor network systems, energy measurement and network monitoring"
+   ],
+   "keywords": [
+    "ultra-wideband",
+    "UWB localization",
+    "indoor positioning",
+    "wireless sensor networks",
+    "low-power wireless",
+    "RPL",
+    "collection tree protocol",
+    "neighbor discovery",
+    "visible light communication",
+    "cross-technology communication",
+    "Internet of Things",
+    "occupancy sensing",
+    "angle of arrival",
+    "private LTE",
+    "network protocols"
+   ],
+   "papers": [
+    {
+     "title": "UWB-ND: Low-power Neighbor Discovery Protocol for Ultra-Wideband Radio Networks",
+     "authors": [
+      "Alireza Ansaripour",
+      "Aryo Yarahmadi",
+      "Milad Heydariaan",
+      "Omprakash Gnawali"
+     ],
+     "venue": "SECON",
+     "year": 2024,
+     "url": "https://doi.org/10.1109/SECON64284.2024.10934886"
+    },
+    {
+     "title": "Link characteristics study of ultra-wideband radios",
+     "authors": [
+      "Alireza Ansaripour",
+      "Milad Heydariaan",
+      "Omprakash Gnawali"
+     ],
+     "venue": "Ad Hoc Networks",
+     "year": 2024,
+     "url": "https://doi.org/10.1016/j.adhoc.2024.103402"
+    },
+    {
+     "title": "Latency minimizing in two paths dual radio networks",
+     "authors": [
+      "Gabriel Santos Luz",
+      "Nildo dos Santos Ribeiro Júnior",
+      "Luiz Filipe M. Vieira",
+      "Marcos A. M. Vieira",
+      "Omprakash Gnawali"
+     ],
+     "venue": "Wirel. Networks",
+     "year": 2024,
+     "url": "https://doi.org/10.1007/s11276-023-03594-0"
+    },
+    {
+     "title": "RIC3: Reliability Improvement in UWB Networks Using Enhanced CCA and Complex Channels",
+     "authors": [
+      "Alireza Ansaripour",
+      "Aryo Yarahmadi",
+      "Milad Heydariaan",
+      "Omprakash Gnawali"
+     ],
+     "venue": "DCOSS",
+     "year": 2023,
+     "url": "https://doi.org/10.1109/DCOSS-IoT58021.2023.00040"
+    },
+    {
+     "title": "Bug Hunters' Perspectives on the Challenges and Benefits of the Bug Bounty Ecosystem",
+     "authors": [
+      "Omer Akgul",
+      "Taha Eghtesad",
+      "Amit Elazari",
+      "Omprakash Gnawali",
+      "Jens Grossklags",
+      "Michelle L. Mazurek",
+      "Daniel Votipka",
+      "Aron Laszka"
+     ],
+     "venue": "USENIX-Security",
+     "year": 2023,
+     "url": "https://www.usenix.org/conference/usenixsecurity23/presentation/akgul"
+    }
+   ]
+  },
+  {
+   "id": "emani-hicks",
+   "name": "Emani Hicks",
+   "sort_name": "Hicks, Emani",
+   "url": "https://www.uh.edu/nsm/computer-science/people/faculty/profiles/emanihicks.php",
+   "scholar": "https://scholar.google.com/citations?user=dp5WQhYAAAAJ",
+   "summary": "Hicks studies human-computer interaction and assistive technology for people with noise sensitivity, many of whom are autistic or neurodivergent, and their caregivers. The work uses interviews, online forum analysis, participatory design and field deployments to design mobile and wearable sensing apps that build joint awareness of sensory triggers and support collaborative regulation. Hicks also studies how parents, teachers and teens perceive AI-driven and generative AI educational technology in K-12 settings.",
+   "groups": [
+    "HCI"
+   ],
+   "topics": [
+    "Assistive technology for noise sensitivity",
+    "Mobile and wearable sensing for sensory awareness and well-being",
+    "Joint awareness and collaborative care between users and caregivers",
+    "Neurodivergent and autistic lived experience in accessibility research",
+    "Perceptions of AI and generative AI in K-12 education",
+    "Personal and health informatics with human-centered AI"
+   ],
+   "keywords": [
+    "human-computer interaction",
+    "assistive technology",
+    "noise sensitivity",
+    "sensory sensitivity",
+    "autism",
+    "neurodivergent",
+    "wearable technology",
+    "mobile health",
+    "personal informatics",
+    "caregivers",
+    "participatory design",
+    "human-centered AI",
+    "AI in education",
+    "generative AI",
+    "accessibility"
+   ],
+   "papers": [
+    {
+     "title": "Collaboration and Assistive Technology: Facilitating Joint Awareness for Noise Sensitivity",
+     "authors": [
+      "Emani Hicks",
+      "Luc Rieffel",
+      "Ariya Gowda",
+      "Aehong Min",
+      "Gillian R. Hayes"
+     ],
+     "venue": "CHI",
+     "year": 2026,
+     "url": "https://doi.org/10.1145/3772318.3793203"
+    },
+    {
+     "title": "Perceptions of AI-Driven EdTech: Nationwide Survey and Focus Group Insights from Key End Users",
+     "authors": [
+      "Aehong Min",
+      "Kelli Dickerson",
+      "Sohyeon Park",
+      "Emani Hicks",
+      "Ariel Han",
+      "Jennifer D. Rubin",
+      "Ella J. Lombard",
+      "Katharine Chen",
+      "Riddhi A. Divanji",
+      "Candice L. Odgers",
+      "Gillian R. Hayes"
+     ],
+     "venue": "ACM Trans. Comput. Hum. Interact.",
+     "year": 2026,
+     "url": "https://doi.org/10.1145/3798278"
+    },
+    {
+     "title": "Informing the Design of Mobile and Wearable Technology for Noise Sensitivity MHCI017",
+     "authors": [
+      "Emani Hicks",
+      "Sohyeon Park",
+      "Avery Mavrovounioti",
+      "Weijie Du",
+      "Jialuo Hu",
+      "Kade Na",
+      "Nathan Serrano",
+      "Rafael Carrillo Munoz",
+      "Elizabeth A. Ankrah",
+      "Aehong Min",
+      "Jazette Johnson",
+      "Gillian R. Hayes"
+     ],
+     "venue": "Proc. ACM Hum. Comput. Interact.",
+     "year": 2025,
+     "url": "https://doi.org/10.1145/3743725"
+    },
+    {
+     "title": "Accessibility through Awareness of Noise Sensitivity Management and Regulation Practices",
+     "authors": [
+      "Emani Dotch",
+      "Avery Mavrovounioti",
+      "Weijie Du",
+      "Elizabeth A. Ankrah",
+      "Jazette Johnson",
+      "Aehong Min",
+      "Gillian R. Hayes"
+     ],
+     "venue": "ASSETS",
+     "year": 2024,
+     "url": "https://doi.org/10.1145/3663548.3675630"
+    },
+    {
+     "title": "Understanding Noise Sensitivity through Interactions in Two Online Autism Forums",
+     "authors": [
+      "Emani Dotch",
+      "Jazette Johnson",
+      "Rebecca W. Black",
+      "Gillian R. Hayes"
+     ],
+     "venue": "ASSETS",
+     "year": 2023,
+     "url": "https://doi.org/10.1145/3597638.3608413"
+    }
+   ]
+  },
+  {
+   "id": "shou-hsuan-stephen-huang",
+   "name": "Shou-Hsuan Stephen Huang",
+   "sort_name": "Huang, Shou-Hsuan Stephen",
+   "url": "https://www.uh.edu/nsm/computer-science/people/faculty/profiles/stephenhuang.php",
+   "scholar": "https://scholar.google.com/citations?user=hPY6T7gAAAAJ",
+   "summary": "Huang works on network intrusion detection, with a long-running focus on detecting attackers who hide behind stepping-stone connection chains and anonymity networks such as Tor, SOCKS proxies and VPNs, using packet timing and round-trip-time analysis, active probing, and machine learning. Recent work identifies SSH, HTTPS and QUIC traffic routed through VPNs, including obfuscated VPNs. Huang also studies cyber behavior analytics for insider and masquerade detection (file access patterns, command usage, host-based behavioral graphs), plus malware family classification and psychometric evaluation of large language models. Earlier work covered data structures (B-trees, search trees), parallel algorithms, and graph embeddings.",
+   "groups": [
+    "Security & Privacy",
+    "Theory"
+   ],
+   "topics": [
+    "Detecting intruders behind VPNs and anonymity networks (Tor, SOCKS)",
+    "Stepping-stone intrusion and long connection chain detection",
+    "Cyber behavior analytics for insider and masquerade detection",
+    "Smartphone side-channel privacy attacks",
+    "Deep learning audio fingerprinting",
+    "Data structures, parallel algorithms and graph embeddings"
+   ],
+   "keywords": [
+    "intrusion detection",
+    "stepping-stone detection",
+    "Tor detection",
+    "VPN detection",
+    "anonymity networks",
+    "network traffic analysis",
+    "SSH",
+    "HTTPS/QUIC",
+    "cyber behavior analytics",
+    "masquerade detection",
+    "insider threat",
+    "malware classification",
+    "side-channel privacy",
+    "LLM psychometrics",
+    "cybersecurity algorithms"
+   ],
+   "papers": [
+    {
+     "title": "A Framework for Detecting Secure Web Traffic Over VPNs: HTTPS and QUIC",
+     "authors": [
+      "Yuan Tian",
+      "Shou-Hsuan Stephen Huang"
+     ],
+     "venue": "NCA",
+     "year": 2025,
+     "url": "https://doi.org/10.1109/NCA67271.2025.00025"
+    },
+    {
+     "title": "Detecting VPN Traffic in Real-Time with Active Probing",
+     "authors": [
+      "Yuan Tian",
+      "Zechun Cao",
+      "Shou-Hsuan Stephen Huang"
+     ],
+     "venue": "NCA",
+     "year": 2024,
+     "url": "https://doi.org/10.1109/NCA61908.2024.00030"
+    },
+    {
+     "title": "Detecting Malicious Users Behind Circuit-Based Anonymity Networks",
+     "authors": [
+      "Shou-Hsuan Stephen Huang",
+      "Zechun Cao"
+     ],
+     "venue": "IEEE Access",
+     "year": 2020,
+     "url": "https://doi.org/10.1109/ACCESS.2020.3038141"
+    },
+    {
+     "title": "SAMAF: Sequence-to-sequence Autoencoder Model for Audio Fingerprinting",
+     "authors": [
+      "Abraham Báez-Suárez",
+      "Nolan Shah",
+      "Juan Arturo Nolazco-Flores",
+      "Shou-Hsuan Stephen Huang",
+      "Omprakash Gnawali",
+      "Weidong Shi"
+     ],
+     "venue": "ACM Trans. Multim. Comput. Commun. Appl.",
+     "year": 2020,
+     "url": "https://doi.org/10.1145/3380828"
+    },
+    {
+     "title": "Detecting Intruders by User File Access Patterns",
+     "authors": [
+      "Shou-Hsuan Stephen Huang",
+      "Zechun Cao",
+      "Calvin E. Raines",
+      "Mai N. Yang",
+      "Camille Simon"
+     ],
+     "venue": "NSS",
+     "year": 2019,
+     "url": "https://doi.org/10.1007/978-3-030-36938-5_19"
+    }
+   ]
+  },
+  {
+   "id": "lennart-johnsson",
+   "name": "Lennart Johnsson",
+   "sort_name": "Johnsson, Lennart",
+   "url": "https://www.uh.edu/nsm/computer-science/people/faculty/profiles/lennartjohnsson.php",
+   "scholar": "https://scholar.google.com/citations?user=Sm6LugIAAAAJ",
+   "summary": "Johnsson works in high-performance and parallel computing, with a long record on communication-efficient parallel algorithms for interconnection networks (hypercubes, meshes), dense and banded linear algebra, FFTs, and N-body/fast multipole methods. Johnsson has also built auto-tuned scientific libraries (UHFFT), grid computing middleware for workflow scheduling and resource accounting, and benchmarks for data-parallel compilers. Recent work focuses on energy-efficient computing, including reinforcement-learning-based mapping of DNN convolution loops onto accelerators and memory-efficient hierarchical voxel structures for large LiDAR point clouds, along with performance analysis of parallel PDE solvers and in-database machine learning.",
+   "groups": [
+    "AI & ML",
+    "Systems & HPC",
+    "Theory"
+   ],
+   "topics": [
+    "Energy-efficient DNN accelerator mapping with reinforcement learning",
+    "Memory- and energy-efficient 3D point cloud data structures",
+    "Auto-tuned FFT libraries and code generation",
+    "Performance modeling and scalability analysis of parallel PDE solvers",
+    "Grid computing: workflow scheduling and resource accounting",
+    "Parallel dense and banded linear algebra",
+    "Collective communication and routing on interconnection networks",
+    "Parallel N-body and fast multipole methods",
+    "Benchmarks for data-parallel languages and compilers",
+    "Scalable machine learning in parallel array databases"
+   ],
+   "keywords": [
+    "high-performance computing",
+    "parallel algorithms",
+    "energy-efficient computing",
+    "FFT",
+    "auto-tuning",
+    "DNN accelerator mapping",
+    "point cloud compression",
+    "voxel octree",
+    "grid computing",
+    "workflow scheduling",
+    "hypercube communication",
+    "parallel linear algebra",
+    "fast multipole method",
+    "MPI",
+    "performance modeling"
+   ],
+   "papers": [
+    {
+     "title": "VxH: A Systematic Determination of Efficient Hierarchical Voxel Structures",
+     "authors": [
+      "Mouad Rifai",
+      "Lennart Johnsson"
+     ],
+     "venue": "ACM Trans. Spatial Algorithms Syst.",
+     "year": 2024,
+     "url": "https://doi.org/10.1145/3632404"
+    },
+    {
+     "title": "Computationally Efficient DNN Mapping Search Heuristic using Deep Reinforcement Learning",
+     "authors": [
+      "Suyash Bakshi",
+      "Lennart Johnsson"
+     ],
+     "venue": "ACM Trans. Embed. Comput. Syst.",
+     "year": 2023,
+     "url": "https://doi.org/10.1145/3609110"
+    },
+    {
+     "title": "Scalable machine learning computing a data summarization matrix with a parallel array DBMS",
+     "authors": [
+      "Carlos Ordonez",
+      "Yiqun Zhang",
+      "S. Lennart Johnsson"
+     ],
+     "venue": "Distributed Parallel Databases",
+     "year": 2019,
+     "url": "https://doi.org/10.1007/s10619-018-7229-1"
+    },
+    {
+     "title": "A performance spectrum for parallel computational frameworks that solve PDEs",
+     "authors": [
+      "Justin Chang",
+      "K. B. Nakshatrala",
+      "Matthew G. Knepley",
+      "S. Lennart Johnsson"
+     ],
+     "venue": "Concurr. Comput. Pract. Exp.",
+     "year": 2018,
+     "url": "https://doi.org/10.1002/cpe.4401"
+    },
+    {
+     "title": "Scalable Grid-wide capacity allocation with the SweGrid Accounting System (SGAS)",
+     "authors": [
+      "Peter Gardfjäll",
+      "Erik Elmroth",
+      "S. Lennart Johnsson",
+      "Olle Mulmo",
+      "Thomas Sandholm"
+     ],
+     "venue": "Concurr. Comput. Pract. Exp.",
+     "year": 2008,
+     "url": "https://doi.org/10.1002/cpe.1310"
+    }
+   ]
+  },
+  {
+   "id": "ioannis-a-kakadiaris",
+   "name": "Ioannis A. Kakadiaris",
+   "sort_name": "Kakadiaris, Ioannis A.",
+   "url": "https://www.uh.edu/nsm/computer-science/people/faculty/profiles/ioanniskakadiaris.php",
+   "scholar": "https://scholar.google.com/citations?user=36SCzI0AAAAJ",
+   "summary": "Kakadiaris directs the Computational Biomedicine Lab and works on AI/ML for health and biometrics. Recent work centers on AI-derived opportunistic imaging biomarkers from coronary artery calcium CT scans (cardiac chamber volumes, liver steatosis, myosteatosis) for predicting heart failure, atrial fibrillation, COPD and cardiovascular events, alongside clinical decision-support systems, machine learning risk models, and responsible-AI evaluation frameworks (System Cards). Earlier and sustained work covers 3D and 3D-aided 2D face recognition, face detection and reconstruction, human pose and activity analysis, and biomedical image segmentation (intravascular ultrasound, cardiac MR/CT, mouse brain gene expression, neuron reconstruction). Application areas include cardiology, pediatrics, transplantation, public health, food insecurity, and security/surveillance.",
+   "groups": [
+    "AI & ML",
+    "Vision & Robotics",
+    "Health & Bio"
+   ],
+   "topics": [
+    "AI opportunistic imaging biomarkers from coronary artery calcium CT",
+    "Clinical decision support and machine learning risk prediction",
+    "Responsible and accountable AI evaluation frameworks",
+    "3D and 3D-aided 2D face recognition",
+    "Face detection, alignment, and 3D face reconstruction",
+    "AI platforms for public health and community food insecurity",
+    "Human activity, pose and pedestrian analysis in video",
+    "Biomedical image segmentation and analysis"
+   ],
+   "keywords": [
+    "AI-CVD",
+    "coronary artery calcium",
+    "heart failure prediction",
+    "clinical decision support",
+    "responsible AI",
+    "system cards",
+    "face recognition",
+    "3D face reconstruction",
+    "biometrics",
+    "face detection",
+    "medical image segmentation",
+    "computer vision",
+    "machine learning in healthcare",
+    "algorithmic accountability",
+    "health disparities"
+   ],
+   "papers": [
+    {
+     "title": "iReadUSA: A Computational Social \"Listening\" Website for Health Information Dissemination",
+     "authors": [
+      "Zilong Du",
+      "Mali Ozbay",
+      "Ioannis A. Kakadiaris"
+     ],
+     "venue": "IEEE Softw.",
+     "year": 2026,
+     "url": "https://doi.org/10.1109/MS.2025.3642604"
+    },
+    {
+     "title": "AI-derived left-to-right cardiac chamber volume ratios in coronary artery calcium scans strongly predict heart failure",
+     "authors": [
+      "Morteza Naghavi",
+      "Seyed Reza Mirjalili",
+      "Kyle Atlas",
+      "Anthony P. Reeves",
+      "Chenyu Zhang",
+      "Jakob Wasserthal",
+      "Amir Azimi",
+      "Ali Hashemi",
+      "MohammadHossein MozafaryBazargany",
+      "Thomas Atlas",
+      "Claudia I. Henschke",
+      "David F. Yankelevitz",
+      "Javier J. Zulueta",
+      "Jeffrey Ian Mechanick",
+      "Andrea D. Branch",
+      "Rowena Yip",
+      "Sion K. Roy",
+      "Khurram Nasir",
+      "Zahi Adel Fayad",
+      "Michael V. McConnell",
+      "Ioannis A. Kakadiaris",
+      "Jamal S. Rana",
+      "Rozemarijn Vliegenthart",
+      "David Joel Maron",
+      "Jagat Narula",
+      "Kim Allan Williams Sr.",
+      "Prediman K. Shah",
+      "Matthew Jay Budoff",
+      "Daniel A Levy",
+      "Roxana Mehran",
+      "Robert Alan Kloner",
+      "Nathan D. Wong"
+     ],
+     "venue": "European Heart Journal - Cardiovascular Imaging",
+     "year": 2026,
+     "url": "https://doi.org/10.1093/ehjci/jeag027"
+    },
+    {
+     "title": "Artificial Intelligence–derived Measurements of Myosteatosis from Coronary Artery Calcium CT Scans to Predict COPD: The Multi-Ethnic Study of Atherosclerosis",
+     "authors": [
+      "Amir Azimi",
+      "Kyle Atlas",
+      "Anthony P. Reeves",
+      "Chenyu Zhang",
+      "Jakob Wasserthal",
+      "Seyed Reza Mirjalili",
+      "Thomas Atlas",
+      "Claudia I. Henschke",
+      "David F. Yankelevitz",
+      "Javier J. Zulueta",
+      "Juan P de-Torres",
+      "Luis Miguel Seijo",
+      "Jeffrey Ian Mechanick",
+      "Andrea D. Branch",
+      "Ning Ma",
+      "Rowena Yip",
+      "Wenjun Fan",
+      "Sion K. Roy",
+      "Khurram Nasir",
+      "Sabee Y. Molloi",
+      "Zahi Adel Fayad",
+      "Michael V. McConnell",
+      "Ioannis A. Kakadiaris",
+      "George S. Abela",
+      "Rozemarijn Vliegenthart",
+      "David Joel Maron",
+      "Jagat Narula",
+      "Kim Allan Williams Sr.",
+      "Prediman K. Shah",
+      "Matthew Jay Budoff",
+      "Daniel A Levy",
+      "Emelia J. Benjamin",
+      "Roxana Mehran",
+      "Robert Alan Kloner",
+      "Nathan D. Wong",
+      "Morteza Naghavi"
+     ],
+     "venue": "Radiology Cardiothoracic Imaging",
+     "year": 2026,
+     "url": "https://doi.org/10.1148/ryct.250205"
+    },
+    {
+     "title": "Comparing incidence of heart failure in individuals with enlarged cardiac chambers versus diabetes",
+     "authors": [
+      "Seyed Reza Mirjalili",
+      "Kyle Atlas",
+      "Anthony P. Reeves",
+      "Chenyu Zhang",
+      "Jakob Wasserthal",
+      "Amir Azimi",
+      "Ali Hashemi",
+      "MohammadHossein MozafaryBazargany",
+      "Amir Ghaffari Jolfayi",
+      "Thomas Atlas",
+      "Claudia I. Henschke",
+      "David F. Yankelevitz",
+      "Javier J. Zulueta",
+      "Jeffrey Ian Mechanick",
+      "Andrea D. Branch",
+      "Ning Ma",
+      "Rowena Yip",
+      "Wenjun Fan",
+      "Sion K. Roy",
+      "Khurram Nasir",
+      "Sabee Y. Molloi",
+      "Zahi Adel Fayad",
+      "Michael V. McConnell",
+      "Ioannis A. Kakadiaris",
+      "George S. Abela",
+      "Rozemarijn Vliegenthart",
+      "David Joel Maron",
+      "Jagat Narula",
+      "Kim Allan Williams Sr.",
+      "Prediman K. Shah",
+      "Matthew Jay Budoff",
+      "Daniel A Levy",
+      "Roxana Mehran",
+      "Robert Alan Kloner",
+      "Nathan D. Wong",
+      "Morteza Naghavi"
+     ],
+     "venue": "American Journal of Preventive Cardiology",
+     "year": 2026,
+     "url": "https://doi.org/10.1016/j.ajpc.2026.101656"
+    },
+    {
+     "title": "AI-quantified Myosteatosis at CAC CT for Prediction of Atrial Fibrillation and Heart Failure: The Multi-Ethnic Study of Atherosclerosis",
+     "authors": [
+      "Amir Azimi",
+      "Kyle Atlas",
+      "Anthony P. Reeves",
+      "Chenyu Zhang",
+      "Jakob Wasserthal",
+      "Seyed Reza Mirjalili",
+      "Thomas Atlas",
+      "Claudia I. Henschke",
+      "David F. Yankelevitz",
+      "Javier J. Zulueta",
+      "Jeffrey Ian Mechanick",
+      "Andrea D. Branch",
+      "Ning Ma",
+      "Rowena Yip",
+      "Wenjun Fan",
+      "Sion K. Roy",
+      "Khurram Nasir",
+      "Sabee Y. Molloi",
+      "Zahi Adel Fayad",
+      "Michael V. McConnell",
+      "Ioannis A. Kakadiaris",
+      "George S. Abela",
+      "Rozemarijn Vliegenthart",
+      "David Joel Maron",
+      "Jagat Narula",
+      "Kim Allan Williams Sr.",
+      "Prediman K. Shah",
+      "Matthew Jay Budoff",
+      "Daniel A Levy",
+      "Emelia J. Benjamin",
+      "Nathan D. Wong",
+      "Morteza Naghavi"
+     ],
+     "venue": "Radiology Cardiothoracic Imaging",
+     "year": 2026,
+     "url": "https://doi.org/10.1148/ryct.250214"
+    }
+   ]
+  },
+  {
+   "id": "ernst-leiss",
+   "name": "Ernst Leiss",
+   "sort_name": "Leiss, Ernst",
+   "url": "https://www.uh.edu/nsm/computer-science/people/faculty/",
+   "scholar": "https://scholar.google.com/citations?user=_oaGlK0AAAAJ",
+   "summary": "Leiss works on formal language theory, especially language equations, regular expressions, and automata (including Boolean automata and Hanoi graphs), alongside parallel and distributed algorithms, scheduling, and data security. Recent collaborative work applies augmented reality and deep learning to medical imaging and digital twins, including holographic AR interfaces for MRI-based neurosurgical planning, AR immersion into USD-based digital twins for astronaut training, and adversarial training for enhancing low-resolution MRI.",
+   "groups": [
+    "Vision & Robotics",
+    "Software & Languages"
+   ],
+   "topics": [
+    "Augmented reality interfaces for medical imaging and surgical planning",
+    "AR-enabled digital twins",
+    "Language equations and regular language theory",
+    "Deep learning for MRI super-resolution",
+    "Automata, regular expressions and graph combinatorics",
+    "Parallel computing, scheduling and compiler optimization",
+    "Data security and authentication",
+    "Load-balanced routing in networks"
+   ],
+   "keywords": [
+    "language equations",
+    "regular expressions",
+    "finite automata",
+    "Boolean automata",
+    "augmented reality",
+    "holographic interface",
+    "MRI",
+    "digital twin",
+    "Universal Scene Description",
+    "parallel scheduling",
+    "modulo scheduling",
+    "multi-factor authentication",
+    "load-balanced routing",
+    "theoretical computer science",
+    "medical image enhancement"
+   ],
+   "papers": [
+    {
+     "title": "Let UNet Play an Adversarial Game: Investigating the Effect of Adversarial Training in Enhancing Low-Resolution MRI",
+     "authors": [
+      "Mohammad Javadi",
+      "Rishabh Sharma",
+      "Panagiotis Tsiamyrtzis",
+      "Andrew G. Webb",
+      "Ernst L. Leiss",
+      "Nikolaos V. Tsekos"
+     ],
+     "venue": "J. Imaging Inform. Medicine",
+     "year": 2025,
+     "url": "https://doi.org/10.1007/s10278-024-01205-8"
+    },
+    {
+     "title": "A Real-Time Immersive Augmented Reality Interface for Large-Scale USD-Based Digital Twins",
+     "authors": [
+      "Khang Quang Tran",
+      "Ernst L. Leiss",
+      "Nikolaos V. Tsekos",
+      "Jose Daniel Velazco-Garcia"
+     ],
+     "venue": "Virtual Worlds",
+     "year": 2025,
+     "url": "https://doi.org/10.3390/virtualworlds4040050"
+    },
+    {
+     "title": "A modular and scalable computational framework for interactive immersion into imaging data with a holographic augmented reality interface",
+     "authors": [
+      "Jose D. Velazco-Garcia",
+      "Dipan J. Shah",
+      "Ernst L. Leiss",
+      "Nikolaos V. Tsekos"
+     ],
+     "venue": "Comput. Methods Programs Biomed.",
+     "year": 2021,
+     "url": "https://doi.org/10.1016/j.cmpb.2020.105779"
+    },
+    {
+     "title": "A Holographic Augmented Reality Interface for Visualizing of MRI Data and Planning of Neurosurgical Procedures",
+     "authors": [
+      "Cristina Marie Morales Mojica",
+      "Jose D. Velazco-Garcia",
+      "Eleftherios P. Pappas",
+      "Theodosios Birbilis",
+      "Aaron T. Becker",
+      "Ernst L. Leiss",
+      "Andrew G. Webb",
+      "Ioannis Seimenis",
+      "Nikolaos V. Tsekos"
+     ],
+     "venue": "J. Digit. Imaging",
+     "year": 2021,
+     "url": "https://doi.org/10.1007/s10278-020-00412-3"
+    },
+    {
+     "title": "The worst parallel Hanoi graphs",
+     "authors": [
+      "Ernst L. Leiss",
+      "Isaac Mackey"
+     ],
+     "venue": "Theor. Comput. Sci.",
+     "year": 2018,
+     "url": "https://doi.org/10.1016/j.tcs.2017.09.012"
+    }
+   ]
+  },
+  {
+   "id": "gen-li",
+   "name": "Gen Li",
+   "sort_name": "Li, Gen",
+   "url": "https://www.uh.edu/nsm/computer-science/people/faculty/profiles/genli.php",
+   "scholar": "https://scholar.google.com/citations?user=4nzCXV8AAAAJ",
+   "summary": "Gen Li works on efficient and trustworthy machine learning. A main line of work is sparse neural network training and model compression: dynamic sparse training, hardware-friendly channel-level sparsity, and pruning of large language models. A second line is safety for generative models, mainly multi-concept unlearning in text-to-image diffusion models. Li also works on efficient on-device video super-resolution, adversarially robust deep learning for wireless signal recognition, and brain signal decoding.",
+   "groups": [
+    "AI & ML",
+    "NLP",
+    "Systems & HPC"
+   ],
+   "topics": [
+    "Dynamic sparse training and efficient neural network training",
+    "Pruning and compression of large language models",
+    "Machine unlearning in text-to-image diffusion models",
+    "Efficient on-device video super-resolution",
+    "Adversarial robustness for deep learning in wireless systems",
+    "Brain signal decoding and brain-image alignment"
+   ],
+   "keywords": [
+    "efficient machine learning",
+    "model compression",
+    "sparsity",
+    "pruning",
+    "dynamic sparse training",
+    "LLM pruning",
+    "machine unlearning",
+    "diffusion models",
+    "trustworthy AI",
+    "adversarial robustness",
+    "on-device inference",
+    "video super-resolution",
+    "automatic modulation recognition",
+    "AI safety",
+    "brain decoding"
+   ],
+   "papers": [
+    {
+     "title": "Forget Many, Forget Right: Scalable and Precise Concept Unlearning in Diffusion Models",
+     "authors": [
+      "Kaiyuan Deng",
+      "Gen Li",
+      "Yang Xiao",
+      "Bo Hui",
+      "Xiaolong Ma"
+     ],
+     "venue": "ICLR",
+     "year": 2026,
+     "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/b1ccad30cbede18aa76c8d5cf408fa4e-Abstract-Conference.html"
+    },
+    {
+     "title": "Sculpting Memory: Multi-Concept Forgetting in Diffusion Models via Dynamic Mask and Concept-Aware Optimization",
+     "authors": [
+      "Gen Li",
+      "Yang Xiao",
+      "Jie Ji",
+      "Kaiyuan Deng",
+      "Bo Hui",
+      "Linke Guo",
+      "Xiaolong Ma"
+     ],
+     "venue": "ICCV",
+     "year": 2025,
+     "url": "https://doi.org/10.1109/ICCV51701.2025.01828"
+    },
+    {
+     "title": "Optimal Transport for Brain-Image Alignment: Unveiling Redundancy and Synergy in Neural Information Processing",
+     "authors": [
+      "Yang Xiao",
+      "Wang Lu",
+      "Jie Ji",
+      "Ruimeng Ye",
+      "Gen Li",
+      "Xiaolong Ma",
+      "Bo Hui"
+     ],
+     "venue": "ICCV",
+     "year": 2025,
+     "url": "https://doi.org/10.1109/ICCV51701.2025.01901"
+    },
+    {
+     "title": "Adversarial Robust ViT-Based Automatic Modulation Recognition in Practical Deep Learning-Based Wireless Systems",
+     "authors": [
+      "Gen Li",
+      "ChunChih Lin",
+      "Xiaonan Zhang",
+      "Xiaolong Ma",
+      "Linke Guo"
+     ],
+     "venue": "SP",
+     "year": 2025,
+     "url": "https://doi.org/10.1109/SP61157.2025.00030"
+    },
+    {
+     "title": "Data Overfitting for On-device Super-Resolution with Dynamic Algorithm and Compiler Co-design",
+     "authors": [
+      "Gen Li",
+      "Zhihao Shu",
+      "Jie Ji",
+      "Minghai Qin",
+      "Fatemeh Afghah",
+      "Wei Niu",
+      "Xiaolong Ma"
+     ],
+     "venue": "ECCV",
+     "year": 2024,
+     "url": "https://doi.org/10.1007/978-3-031-72855-6_21"
+    }
+   ]
+  },
+  {
+   "id": "sen-lin",
+   "name": "Sen Lin",
+   "sort_name": "Lin, Sen",
+   "url": "https://www.uh.edu/nsm/computer-science/people/faculty/profiles/senlin.php",
+   "scholar": "https://scholar.google.com/citations?user=94-TbUsAAAAJ",
+   "summary": "Sen Lin develops algorithms and theory for machine learning at the intersection with wireless networking and edge computing. The central thread is continual learning, both theoretical analysis of forgetting and generalization (overparameterized models, mixture-of-experts, rehearsal) and methods such as gradient projection and neural-collapse-based training. Lin also works on offline, meta-, imitation and constrained reinforcement learning, including LLM alignment, and on bilevel and distributionally robust optimization. Application areas include edge AI and IoT, federated meta-learning, wireless scheduling and 5G network slicing, industrial anomaly detection, and EV charging.",
+   "groups": [
+    "AI & ML"
+   ],
+   "topics": [
+    "Theory of continual learning (catastrophic forgetting and generalization)",
+    "Continual learning algorithms with knowledge transfer",
+    "Offline, meta- and imitation reinforcement learning",
+    "Federated and distributed meta-learning for edge intelligence",
+    "Bilevel and distributionally robust optimization for machine learning",
+    "Constrained reinforcement learning for LLM alignment",
+    "Reinforcement learning for wireless network control",
+    "Mixture-of-experts models",
+    "Learning-based mobile sensing and smart energy applications"
+   ],
+   "keywords": [
+    "continual learning",
+    "lifelong learning",
+    "catastrophic forgetting",
+    "mixture-of-experts",
+    "offline reinforcement learning",
+    "imitation learning",
+    "safe reinforcement learning",
+    "LLM alignment",
+    "bilevel optimization",
+    "distributionally robust optimization",
+    "federated meta-learning",
+    "edge intelligence",
+    "network control",
+    "wireless resource allocation",
+    "learning theory"
+   ],
+   "papers": [
+    {
+     "title": "Rethinking Continual Anomaly Detection on the Edge: Benchmarking Under Realistic Industrial Conditions",
+     "authors": [
+      "Chad Weatherly",
+      "Sen Lin"
+     ],
+     "venue": "ECCV",
+     "year": 2026,
+     "url": "https://doi.org/10.1007/978-3-032-37393-9_5"
+    },
+    {
+     "title": "HIPO: Instruction Hierarchy via Constrained Reinforcement Learning",
+     "authors": [
+      "Keru Chen",
+      "Jun Luo",
+      "Sen Lin",
+      "Yingbin Liang",
+      "Alvaro Velasquez",
+      "Nathaniel D. Bastian",
+      "Shaofeng Zou"
+     ],
+     "venue": "EMNLP",
+     "year": 2026,
+     "url": "https://aclanthology.org/2026.emnlp-main.138/"
+    },
+    {
+     "title": "Rethinking Continual Learning with Progressive Neural Collapse",
+     "authors": [
+      "Zheng Wang",
+      "Wanhao Yu",
+      "Li Yang",
+      "Sen Lin"
+     ],
+     "venue": "ICLR",
+     "year": 2026,
+     "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/4ed3645a042ec800a474a6a312575c5e-Abstract-Conference.html"
+    },
+    {
+     "title": "World-Model-Based Adaptive Network Slicing",
+     "authors": [
+      "Hanchu Zhou",
+      "Sen Lin",
+      "Weiwei Wang",
+      "Dechen Gao",
+      "Junshan Zhang"
+     ],
+     "venue": "GLOBECOM",
+     "year": 2025,
+     "url": "https://doi.org/10.1109/GLOBECOM59602.2025.11432643"
+    },
+    {
+     "title": "Theory on Mixture-of-Experts in Continual Learning",
+     "authors": [
+      "Hongbo Li",
+      "Sen Lin",
+      "Lingjie Duan",
+      "Yingbin Liang",
+      "Ness B. Shroff"
+     ],
+     "venue": "ICLR",
+     "year": 2025,
+     "url": "https://openreview.net/forum?id=7XgKAabsPp"
+    }
+   ]
+  },
+  {
+   "id": "pranav-mantini",
+   "name": "Pranav Mantini",
+   "sort_name": "Mantini, Pranav",
+   "url": "https://www.uh.edu/nsm/computer-science/people/faculty/",
+   "scholar": "https://scholar.google.com/citations?user=92kHkLAAAAAJ",
+   "summary": "Mantini works on computer vision for video surveillance. Recent work centers on person re-identification under clothing changes and occlusion, in both image and video settings, using appearance and body-shape cues, cross-attention transformers, and occlusion synthesis. Earlier work covers camera tamper detection, anomaly detection datasets for single-camera events, quadratic convolutional neural networks, and continual learning for semantic segmentation.",
+   "groups": [
+    "Vision & Robotics"
+   ],
+   "topics": [
+    "Cloth-changing person re-identification",
+    "Occluded person re-identification and occlusion synthesis",
+    "Video-based person re-identification",
+    "Camera tamper detection",
+    "Video anomaly detection datasets",
+    "Quadratic neuron architectures for image classification",
+    "Continual learning for semantic segmentation"
+   ],
+   "keywords": [
+    "person re-identification",
+    "cloth-changing Re-ID",
+    "occlusion",
+    "video surveillance",
+    "biometrics",
+    "gait and body shape",
+    "vision transformer",
+    "camera tampering",
+    "anomaly detection",
+    "catastrophic forgetting",
+    "semantic segmentation",
+    "quadratic neural networks",
+    "computer vision",
+    "long-term tracking"
+   ],
+   "papers": [
+    {
+     "title": "Bidirectional Feature Enhancement for Video-Based Occluded Cloth-Changing Person Re-Identification",
+     "authors": [
+      "Vuong D. Nguyen",
+      "Pranav Mantini",
+      "Shishir K. Shah"
+     ],
+     "venue": "IEEE Trans. Biom. Behav. Identity Sci.",
+     "year": 2026,
+     "url": "https://doi.org/10.1109/TBIOM.2026.3690988"
+    },
+    {
+     "title": "Occlusion-aware appearance and shape learning for occluded cloth-changing person re-identification",
+     "authors": [
+      "Vuong D. Nguyen",
+      "Pranav Mantini",
+      "Shishir K. Shah"
+     ],
+     "venue": "Pattern Anal. Appl.",
+     "year": 2025,
+     "url": "https://doi.org/10.1007/s10044-025-01459-0"
+    },
+    {
+     "title": "Cross-Modality Complementary Learning for Video-Based Cloth-Changing Person Re-identification",
+     "authors": [
+      "Vuong D. Nguyen",
+      "Pranav Mantini",
+      "Shishir K. Shah"
+     ],
+     "venue": "ACCV",
+     "year": 2024,
+     "url": "https://doi.org/10.1007/978-981-96-0885-0_1"
+    },
+    {
+     "title": "CrossViT-ReID: Cross-Attention Vision Transformer for Occluded Cloth-Changing Person Re-Identification",
+     "authors": [
+      "Vuong D. Nguyen",
+      "Pranav Mantini",
+      "Shishir K. Shah"
+     ],
+     "venue": "ACCV",
+     "year": 2024,
+     "url": "https://doi.org/10.1007/978-981-96-0885-0_3"
+    },
+    {
+     "title": "Occluded Cloth-Changing Person Re-Identification via Occlusion-aware Appearance and Shape Reasoning",
+     "authors": [
+      "Vuong D. Nguyen",
+      "Pranav Mantini",
+      "Shishir K. Shah"
+     ],
+     "venue": "AVSS",
+     "year": 2024,
+     "url": "https://doi.org/10.1109/AVSS61716.2024.10672564"
+    }
+   ]
+  },
+  {
+   "id": "arjun-mukherjee",
+   "name": "Arjun Mukherjee",
+   "sort_name": "Mukherjee, Arjun",
+   "url": "https://www.uh.edu/nsm/computer-science/people/faculty/profiles/arjunmukherjee.php",
+   "scholar": "https://scholar.google.com/citations?user=wUNpA_sAAAAJ",
+   "summary": "Mukherjee works on natural language processing and web/data mining for user-generated content, with a long-running focus on detecting deception online: opinion spam and fake reviews, satirical and fake news, claim verification, and more recently LLM-generated fake news and fake profiles. Earlier work developed knowledge-based topic models for aspect extraction and sentiment analysis, and computational social science studies of online debates and news commenting behavior. Recent work also examines large language model internals (cross-model representation translation) and the reliability of fairness audits for hate-speech classifiers.",
+   "groups": [
+    "AI & ML",
+    "NLP"
+   ],
+   "topics": [
+    "Opinion spam and fake review detection",
+    "Misinformation, satirical news and claim verification",
+    "Aspect-based sentiment analysis and knowledge-based topic models",
+    "News comment engagement and user behavior modeling",
+    "Large language model representations and AI security",
+    "Fairness auditing of hate-speech classifiers",
+    "Computational social science of online debates",
+    "Social media sentiment for stock market prediction",
+    "Authorship attribution and author profiling",
+    "Record linkage and word embeddings"
+   ],
+   "keywords": [
+    "opinion spam",
+    "fake review detection",
+    "deception detection",
+    "fake news",
+    "misinformation",
+    "LLM-generated text detection",
+    "sentiment analysis",
+    "aspect extraction",
+    "topic models",
+    "computational social science",
+    "social media mining",
+    "web mining",
+    "hate speech fairness",
+    "claim verification",
+    "large language models"
+   ],
+   "papers": [
+    {
+     "title": "Thinking in Different Spaces: Domain-Specific Latent Geometry Survives Cross-Architecture Translation",
+     "authors": [
+      "Marcus I. Armstrong",
+      "Navid Ayoobi",
+      "Arjun Mukherjee"
+     ],
+     "venue": "EMNLP",
+     "year": 2026,
+     "url": "https://aclanthology.org/2026.emnlp-main.348/"
+    },
+    {
+     "title": "Annotation-Budget Fairness Reliability: How Much Data Does a Trustworthy Fairness Audit of Hate-Speech Classifiers Require?",
+     "authors": [
+      "Arjun Mukherjee",
+      "Thomas Mandl",
+      "Sukomal Pal"
+     ],
+     "venue": "Inf.",
+     "year": 2026,
+     "url": "https://doi.org/10.3390/info17090903"
+    },
+    {
+     "title": "Session-based News Recommendation from Temporal User Commenting Dynamics",
+     "authors": [
+      "Chen Shen",
+      "Chao Han",
+      "Lihong He",
+      "Arjun Mukherjee",
+      "Zoran Obradovic",
+      "Eduard C. Dragut"
+     ],
+     "venue": "ASONAM",
+     "year": 2022,
+     "url": "https://doi.org/10.1109/ASONAM55673.2022.10068595"
+    },
+    {
+     "title": "COIN - an Inexpensive and Strong Baseline for Predicting Out of Vocabulary Word Embeddings",
+     "authors": [
+      "Andrew T. Schneider",
+      "Lihong He",
+      "Zhijia Chen",
+      "Arjun Mukherjee",
+      "Eduard C. Dragut"
+     ],
+     "venue": "COLING",
+     "year": 2022,
+     "url": "https://aclanthology.org/2022.coling-1.350"
+    },
+    {
+     "title": "Cannot Predict Comment Volume of a News Article before (a few) Users Read It",
+     "authors": [
+      "Lihong He",
+      "Chen Shen",
+      "Arjun Mukherjee",
+      "Slobodan Vucetic",
+      "Eduard C. Dragut"
+     ],
+     "venue": "ICWSM",
+     "year": 2021,
+     "url": "https://ojs.aaai.org/index.php/ICWSM/article/view/18051"
+    }
+   ]
+  },
+  {
+   "id": "jingchao-ni",
+   "name": "Jingchao Ni",
+   "sort_name": "Ni, Jingchao",
+   "url": "https://www.uh.edu/nsm/computer-science/people/faculty/profiles/jingchaoni.php",
+   "scholar": "https://scholar.google.com/citations?user=rH9MTZMAAAAJ",
+   "summary": "Ni works on machine learning and data mining for time series and graph-structured data. Recent work centers on multimodal time series analysis, including using large vision models and vision-language models on time series rendered as images, LLM agents for forecasting and causal discovery, and explainability and robustness of graph neural networks. Earlier work covers anomaly detection and root cause analysis in complex systems, multi-network clustering and embedding, and representation learning. Applications include AIOps and system fault diagnosis, cybersecurity, healthcare, and AI for science such as flood and turbulence forecasting.",
+   "groups": [
+    "AI & ML",
+    "Data Science",
+    "Vision & Robotics"
+   ],
+   "topics": [
+    "Multimodal time series analysis with vision and language models",
+    "LLM agents for time series forecasting and causal discovery",
+    "Explainability of graph neural networks",
+    "Time series representation learning and forecasting",
+    "Anomaly detection and root cause analysis in complex systems (AIOps)",
+    "Robust graph representation learning",
+    "Multi-network clustering, ranking and embedding",
+    "Fine-grained embeddings and robust meta-learning with Gaussian mixtures",
+    "AI for science: environmental hazard forecasting",
+    "Graph learning for security and healthcare"
+   ],
+   "keywords": [
+    "time series forecasting",
+    "multimodal time series",
+    "vision models for time series",
+    "LLM agents",
+    "graph neural network explainability",
+    "anomaly detection",
+    "root cause analysis",
+    "causal discovery",
+    "contrastive learning",
+    "representation learning",
+    "multi-network clustering",
+    "AI for science",
+    "AIOps",
+    "few-shot learning",
+    "data mining"
+   ],
+   "papers": [
+    {
+     "title": "Explanation-Preserving Augmentation for Semi-Supervised Graph Representation Learning",
+     "authors": [
+      "Zhuomin Chen",
+      "Jingchao Ni",
+      "Hojat Allah Salehi",
+      "Xu Zheng",
+      "Esteban Schafir",
+      "Farhad Shirani",
+      "Dongsheng Luo"
+     ],
+     "venue": "AAAI",
+     "year": 2026,
+     "url": "https://doi.org/10.1609/aaai.v40i25.39183"
+    },
+    {
+     "title": "MetaCaster: Meta-Harness-Optimized Agent for End-to-End Few-Shot Learning of Lightweight Time Series Forecasters",
+     "authors": [
+      "ChengAo Shen",
+      "Wenchao Yu",
+      "Fangyu Wu",
+      "Dongjin Song",
+      "Hanghang Tong",
+      "Dongsheng Luo",
+      "Wei Cheng",
+      "Haifeng Chen",
+      "Jingchao Ni"
+     ],
+     "venue": "EMNLP",
+     "year": 2026,
+     "url": "https://aclanthology.org/2026.emnlp-main.2511/"
+    },
+    {
+     "title": "Uncovering Insights of Compound Flooding with Data-Driven AI",
+     "authors": [
+      "Xu Zheng",
+      "Chaohao Lin",
+      "Sipeng Chen",
+      "Zhuomin Chen",
+      "Jimeng Shi",
+      "Jayantha Obeysekera",
+      "Jingchao Ni",
+      "Wei Cheng",
+      "Jason Liu",
+      "Dongsheng Luo"
+     ],
+     "venue": "KDD",
+     "year": 2026,
+     "url": "https://doi.org/10.1145/3770855.3818951"
+    },
+    {
+     "title": "Addressing Structural Distribution Shift in Explanations for Graph Neural Networks",
+     "authors": [
+      "Zhuomin Chen",
+      "Hojat Allah Salehi",
+      "Esteban Schafir",
+      "Xu Zheng",
+      "Jiaxing Zhang",
+      "Hua Wei",
+      "Jingchao Ni",
+      "Farhad Shirani",
+      "Dongsheng Luo"
+     ],
+     "venue": "IEEE Trans. Pattern Anal. Mach. Intell.",
+     "year": 2026,
+     "url": "https://doi.org/10.1109/TPAMI.2026.3690304"
+    },
+    {
+     "title": "Harnessing Vision Models for Time Series Analysis: A Survey",
+     "authors": [
+      "Jingchao Ni",
+      "Ziming Zhao",
+      "ChengAo Shen",
+      "Hanghang Tong",
+      "Dongjin Song",
+      "Wei Cheng",
+      "Dongsheng Luo",
+      "Haifeng Chen"
+     ],
+     "venue": "IJCAI",
+     "year": 2025,
+     "url": "https://doi.org/10.24963/ijcai.2025/1178"
+    }
+   ]
+  },
+  {
+   "id": "carlos-ordonez",
+   "name": "Carlos Ordonez",
+   "sort_name": "Ordonez, Carlos",
+   "url": "https://www.uh.edu/nsm/computer-science/people/faculty/profiles/carlosordonez.php",
+   "scholar": "https://scholar.google.com/citations?user=W9YkIcoAAAAJ",
+   "summary": "Ordonez works on integrating machine learning, statistics and graph analytics with database systems, computing models inside DBMSs with SQL queries, UDFs and array operators. A recurring theme is multidimensional data summarization (the Gamma/summarization matrix) that lets models such as linear regression, PCA, clustering and Bayesian variable selection be computed in one or few passes, in parallel and beyond main-memory limits, including from Python and R. Recent work adds energy-efficient (green) query processing and power-aware AI databases, adaptive partitioning for big data warehouses, and data models that combine ER diagrams with data flow (FLOWER) for data science pipelines. Application areas include medical data analysis (heart disease prediction, biomedical nerve signals, dataset accountability), genomics, network monitoring and energy.",
+   "groups": [
+    "AI & ML",
+    "Data Science"
+   ],
+   "topics": [
+    "Data summarization matrices for scalable machine learning",
+    "In-database machine learning and statistics with SQL and UDFs",
+    "Energy-efficient query processing and green AI databases",
+    "Graph analytics with SQL queries and parallel processing",
+    "Data modeling for data science pipelines (ER plus data flow)",
+    "Physical design and adaptive partitioning for big data warehouses",
+    "Medical and biomedical data mining",
+    "Indexing and storage for key-value stores and sparse computation"
+   ],
+   "keywords": [
+    "in-database machine learning",
+    "big data analytics",
+    "database systems",
+    "data summarization",
+    "SQL",
+    "parallel query processing",
+    "scalable machine learning",
+    "graph analytics",
+    "green computing",
+    "energy-efficient databases",
+    "data warehouses",
+    "data science pipelines",
+    "ER modeling",
+    "heart disease prediction",
+    "responsible AI data assessment"
+   ],
+   "papers": [
+    {
+     "title": "A generic algorithm integrating parallel processing and block-based I/O for large-scale AI analytics",
+     "authors": [
+      "Dipta Chandra Paul",
+      "Hashirul Quadir",
+      "Ladjel Bellatreche",
+      "Carlos Ordonez"
+     ],
+     "venue": "Data Knowl. Eng.",
+     "year": 2027,
+     "url": "https://doi.org/10.1016/j.datak.2026.102646"
+    },
+    {
+     "title": "PAID: Power-Efficient AI-Optimized Databases",
+     "authors": [
+      "Ayoub Bouhatous",
+      "Ladjel Bellatreche",
+      "El Hassan Abdelwahed",
+      "Carlos Ordonez"
+     ],
+     "venue": "DaWaK",
+     "year": 2025,
+     "url": "https://doi.org/10.1007/978-3-032-02215-8_19"
+    },
+    {
+     "title": "Sparse Matrix Algorithms for Evolving Neural Networks",
+     "authors": [
+      "Carlos Ordonez"
+     ],
+     "venue": "DaWaK",
+     "year": 2025,
+     "url": "https://doi.org/10.1007/978-3-032-02215-8_1"
+    },
+    {
+     "title": "Data Subcard: Evaluating Privacy, Fairness, Quality, and Protection in Tabular Data, as Part of the System Cards Framework",
+     "authors": [
+      "Tadesse K. Bahiru",
+      "Carlos Ordonez",
+      "Ioannis A. Kakadiaris"
+     ],
+     "venue": "DSAA",
+     "year": 2025,
+     "url": "https://doi.org/10.1109/DSAA65442.2025.11247973"
+    },
+    {
+     "title": "Optimizing Energy Consumed by Analytics in the Cloud",
+     "authors": [
+      "Carlos Ordonez",
+      "Wojciech Macyna"
+     ],
+     "venue": "BigData",
+     "year": 2024,
+     "url": "https://doi.org/10.1109/BigData62323.2024.10825559"
+    }
+   ]
+  },
+  {
+   "id": "gopal-pandurangan",
+   "name": "Gopal Pandurangan",
+   "sort_name": "Pandurangan, Gopal",
+   "url": "https://www.uh.edu/nsm/computer-science/people/faculty/profiles/gopalpandurangan.php",
+   "scholar": "https://scholar.google.com/citations?user=xJyMo0MAAAAJ",
+   "summary": "Pandurangan works on the theory and design of distributed algorithms, proving upper and lower bounds on time, message, and energy (awake) complexity for fundamental network problems such as leader election, minimum spanning trees, maximal independent sets, shortest paths, and random walks. A major line of work addresses Byzantine fault tolerance and robust computation in dynamic and peer-to-peer networks, including agreement, counting, overlay construction, and self-healing topologies. Recent work also covers quantum distributed computing, gossip protocols, and models for large-scale distributed graph processing (k-machine and congested clique). Applications include P2P and blockchain networks, wireless sensor and ad hoc networks, and large-scale data analytics, with earlier work on algorithms for NMR protein structure analysis.",
+   "groups": [
+    "Security & Privacy",
+    "Systems & HPC",
+    "Theory"
+   ],
+   "topics": [
+    "Energy-efficient distributed algorithms (sleeping model, awake complexity)",
+    "Message complexity and singularly optimal distributed algorithms",
+    "Byzantine fault-tolerant agreement and robust distributed protocols",
+    "Peer-to-peer and overlay network construction, churn, and self-healing",
+    "Distributed random walks, gossip, and information spreading",
+    "Quantum distributed computing",
+    "Distributed algorithms for large-scale graph processing (k-machine, congested clique)",
+    "Distributed lower bounds via communication complexity and distributed verification",
+    "Influence maximization and social network algorithms",
+    "Randomized algorithms for NMR protein structure analysis"
+   ],
+   "keywords": [
+    "distributed computing",
+    "distributed graph algorithms",
+    "Byzantine agreement",
+    "fault tolerance",
+    "leader election",
+    "minimum spanning tree",
+    "maximal independent set",
+    "message complexity",
+    "energy complexity",
+    "CONGEST model",
+    "gossip protocols",
+    "random walks",
+    "peer-to-peer networks",
+    "dynamic networks",
+    "quantum distributed computing"
+   ],
+   "papers": [
+    {
+     "title": "Fast Gossip-Based Rumor Spreading Using Small Messages",
+     "authors": [
+      "Fabien Dufoulon",
+      "William K. Moses Jr.",
+      "Gopal Pandurangan"
+     ],
+     "venue": "PODC",
+     "year": 2026,
+     "url": "https://doi.org/10.1145/3796701.3815943"
+    },
+    {
+     "title": "Improved Bounds for Distributed Random Walks and Spanning Trees",
+     "authors": [
+      "Gopal Pandurangan",
+      "Sriram V. Pemmaraju",
+      "Sourya Roy",
+      "Joshua Z. Sobel"
+     ],
+     "venue": "PODC",
+     "year": 2026,
+     "url": "https://doi.org/10.1145/3796701.3815944"
+    },
+    {
+     "title": "Tight Energy Lower Bounds for Distributed Graph Algorithms",
+     "authors": [
+      "Fabien Dufoulon",
+      "Gopal Pandurangan",
+      "Peter Robinson"
+     ],
+     "venue": "DISC",
+     "year": 2026,
+     "url": "https://doi.org/10.4230/LIPIcs.DISC.2026.13"
+    },
+    {
+     "title": "Distributed MIS in O(log log n) Awake Complexity",
+     "authors": [
+      "Fabien Dufoulon",
+      "William K. Moses Jr.",
+      "Gopal Pandurangan"
+     ],
+     "venue": "Distributed Comput.",
+     "year": 2026,
+     "url": "https://doi.org/10.1007/s00446-025-00498-4"
+    },
+    {
+     "title": "Quantum Communication Advantage for Leader Election and Agreement",
+     "authors": [
+      "Fabien Dufoulon",
+      "Frédéric Magniez",
+      "Gopal Pandurangan"
+     ],
+     "venue": "PODC",
+     "year": 2025,
+     "url": "https://doi.org/10.1145/3732772.3733509"
+    }
+   ]
+  },
+  {
+   "id": "ioannis-pavlidis",
+   "name": "Ioannis Pavlidis",
+   "sort_name": "Pavlidis, Ioannis",
+   "url": "https://www.uh.edu/nsm/computer-science/people/faculty/profiles/ioannisthomaspavlidis.php",
+   "scholar": "https://scholar.google.com/citations?user=E3oBkwwAAAAJ",
+   "summary": "Pavlidis works in affective and physiological computing, measuring stress, arousal, and emotional states unobtrusively with thermal imaging, wearables (heart rate, EDA, breathing), and facial expression analysis, increasingly in naturalistic, in-the-wild studies. Recent work examines stress in knowledge work, email interruptions, driving, math assessment, and critical leadership roles such as emergency physicians and tactical police, including biofeedback interventions for distracted driving. Earlier work developed thermal-imaging computer vision for contact-free measurement of pulse, breathing, and perspiration, deception detection, and physiology-based face recognition. A parallel line of research uses bibliometric and network analysis to quantify convergence and cross-disciplinary science.",
+   "groups": [
+    "Vision & Robotics",
+    "Health & Bio"
+   ],
+   "topics": [
+    "Naturalistic mental stress sensing with wearables in critical and knowledge-work settings",
+    "Affective computing with multimodal physiological signals",
+    "Distracted driving, driver stress and biofeedback",
+    "Contact-free physiological measurement via thermal imaging",
+    "Measuring convergence and cross-disciplinary science",
+    "Stress and performance in surgical training and dexterous tasks",
+    "Deception detection from facial physiology",
+    "Thermal and multispectral face recognition and surveillance",
+    "Physiology-adaptive interactive systems"
+   ],
+   "keywords": [
+    "affective computing",
+    "stress detection",
+    "physiological computing",
+    "thermal imaging",
+    "electrodermal activity",
+    "heart rate variability",
+    "breathing analysis",
+    "distracted driving",
+    "biofeedback",
+    "wearable sensors",
+    "deception detection",
+    "contact-free vital signs",
+    "human-computer interaction",
+    "convergence science",
+    "science of science"
+   ],
+   "papers": [
+    {
+     "title": "The Hidden Load: Parenting Young Children While Leading in Critical Professions",
+     "authors": [
+      "Corinna Rott",
+      "Fettah Kiran",
+      "Malgorzata W. Kozusznik",
+      "Mien Segers",
+      "Piet Van den Bossche",
+      "Ergun Akleman",
+      "Ioannis T. Pavlidis"
+     ],
+     "venue": "CHI",
+     "year": 2026,
+     "url": "https://doi.org/10.1145/3772318.3790570"
+    },
+    {
+     "title": "STREL - Naturalistic Dataset and Methods for Studying Mental Stress and Relaxation Patterns in Critical Leading Roles",
+     "authors": [
+      "Corinna Rott",
+      "Fettah Kiran",
+      "Mien Segers",
+      "Piet Van den Bossche",
+      "Ioannis T. Pavlidis"
+     ],
+     "venue": "IEEE Trans. Affect. Comput.",
+     "year": 2026,
+     "url": "https://doi.org/10.1109/TAFFC.2025.3616270"
+    },
+    {
+     "title": "Redesigning Math Assessment Items as Video Stories is Associated With Reduced Physiological Stress",
+     "authors": [
+      "Fettah Kiran",
+      "Paul T. Cirino",
+      "Ioannis Pavlidis"
+     ],
+     "venue": "IEEE Trans. Learn. Technol.",
+     "year": 2026,
+     "url": "https://doi.org/10.1109/TLT.2026.3715735"
+    },
+    {
+     "title": "Facial Self-Touches Are Associated With Mental Stress in Knowledge Work",
+     "authors": [
+      "Fettah Kiran",
+      "Md. Tanim Hasan",
+      "Kaushik Ganeshan",
+      "Gayatri Bhatambarekar",
+      "Abhijit Sarkar",
+      "Ioannis Pavlidis"
+     ],
+     "venue": "ACII",
+     "year": 2025,
+     "url": "https://doi.org/10.1109/ACII67994.2025.11772064"
+    },
+    {
+     "title": "A New Look at Breathing for Affective Studies",
+     "authors": [
+      "Nanfei Sun",
+      "Ioannis T. Pavlidis"
+     ],
+     "venue": "IEEE Trans. Affect. Comput.",
+     "year": 2025,
+     "url": "https://doi.org/10.1109/TAFFC.2024.3413053"
+    }
+   ]
+  },
+  {
+   "id": "peizhu-qian",
+   "name": "Peizhu Qian",
+   "sort_name": "Qian, Peizhu",
+   "url": "https://www.uh.edu/nsm/computer-science/people/faculty/profiles/peizhuqian.php",
+   "scholar": "",
+   "summary": "Qian studies human-robot interaction and human-AI interaction, with a focus on explaining the behavior of autonomous agents and robots to people. The work includes policy summarization and interactive, personalized explanations that model a user's mental model or expertise, plus human-centered evaluation of explainable AI. Qian also builds robotic tutoring systems for healthcare training, such as nurse training for infection prevention, and contributes to perception-aware motion planning for robots in human-centered environments.",
+   "groups": [
+    "AI & ML",
+    "Vision & Robotics",
+    "HCI"
+   ],
+   "topics": [
+    "Policy summarization for explaining robot and agent behavior",
+    "Interactive and personalized explainable AI using user mental models",
+    "Human-centered evaluation of explainable AI through user studies",
+    "Robotic tutors for nurse training and healthcare education",
+    "Explainable image classification tailored to user expertise",
+    "Perception-aware motion planning for high-DoF robots"
+   ],
+   "keywords": [
+    "human-robot interaction",
+    "human-AI interaction",
+    "explainable AI",
+    "XAI",
+    "transparency",
+    "policy summarization",
+    "interpretable reinforcement learning",
+    "personalized explanations",
+    "mental models",
+    "robot tutoring",
+    "nurse training",
+    "user studies",
+    "trust in AI",
+    "motion planning",
+    "out-of-distribution"
+   ],
+   "papers": [
+    {
+     "title": "OOPS: Out-of-Distribution Policy Summarization",
+     "authors": [
+      "Harrison Huang",
+      "Yao Rong",
+      "Peizhu Qian",
+      "Vaibhav V. Unhelkar"
+     ],
+     "venue": "IROS",
+     "year": 2026,
+     "url": "https://doi.org/10.1109/IROS61738.2026.11776234"
+    },
+    {
+     "title": "Look as You Leap: Planning Simultaneous Motion and Perception for High-DoF Robots",
+     "authors": [
+      "Qingxi Meng",
+      "Emiliano Flores",
+      "Carlos Quintero-Peña",
+      "Peizhu Qian",
+      "Zachary Kingston",
+      "Shannan K. Hamlin",
+      "Vaibhav V. Unhelkar",
+      "Lydia E. Kavraki"
+     ],
+     "venue": "IEEE Trans. Robotics",
+     "year": 2026,
+     "url": "https://doi.org/10.1109/TRO.2026.3731487"
+    },
+    {
+     "title": "I-CEE: Tailoring Explanations of Image Classification Models to User Expertise",
+     "authors": [
+      "Yao Rong",
+      "Peizhu Qian",
+      "Vaibhav V. Unhelkar",
+      "Enkelejda Kasneci"
+     ],
+     "venue": "AAAI",
+     "year": 2024,
+     "url": "https://doi.org/10.1609/aaai.v38i19.30152"
+    },
+    {
+     "title": "Towards Human-Centered Explainable AI: A Survey of User Studies for Model Explanations",
+     "authors": [
+      "Yao Rong",
+      "Tobias Leemann",
+      "Thai-trang Nguyen",
+      "Lisa Fiedler",
+      "Peizhu Qian",
+      "Vaibhav V. Unhelkar",
+      "Tina Seidel",
+      "Gjergji Kasneci",
+      "Enkelejda Kasneci"
+     ],
+     "venue": "IEEE Trans. Pattern Anal. Mach. Intell.",
+     "year": 2024,
+     "url": "https://doi.org/10.1109/TPAMI.2023.3331846"
+    },
+    {
+     "title": "Robotic Tutors for Nurse Training: Opportunities for HRI Researchers",
+     "authors": [
+      "Carlos Quintero-Peña",
+      "Peizhu Qian",
+      "Nicole M. Fontenot",
+      "Hsin-Mei Chen",
+      "Shannan K. Hamlin",
+      "Lydia E. Kavraki",
+      "Vaibhav V. Unhelkar"
+     ],
+     "venue": "RO-MAN",
+     "year": 2023,
+     "url": "https://doi.org/10.1109/RO-MAN57019.2023.10309573"
+    }
+   ]
+  },
+  {
+   "id": "weidong-shi",
+   "name": "Weidong Shi",
+   "sort_name": "Shi, Weidong",
+   "url": "https://www.uh.edu/nsm/computer-science/people/faculty/profiles/weidongshi.php",
+   "scholar": "https://scholar.google.com/citations?user=OmPAy2EAAAAJ",
+   "summary": "Weidong Shi works on secure computing systems, spanning blockchain and distributed ledger systems, hardware-based security, and, more recently, the security and reliability of large language models. Recent work includes prompt injection attacks on LLM-based security log analysis, consistency and fairness evaluation of LLMs, zero-knowledge proof outsourcing, and sparse CNN hardware accelerators. Shi also studies the computational complexity of election manipulation (bribery) in computational social choice, often motivated by blockchain committee voting. Earlier work covers secure processor and memory architectures, FPGA-based cloud security, and mobile biometric authentication, with applications in IoT, supply chains, cloud computing, and security operations.",
+   "groups": [
+    "Security & Privacy"
+   ],
+   "topics": [
+    "Blockchain and distributed ledger system design (smart contracts, scalability, decentralized infrastructure)",
+    "Blockchain for IoT and supply chain security",
+    "Security and reliability of large language models",
+    "Computational complexity of election bribery and manipulation",
+    "Zero-knowledge proofs and privacy-preserving transaction systems",
+    "Sparse CNN hardware accelerators",
+    "Hardware-based security for cloud and big data (FPGA, secure processors)",
+    "Adversarial machine learning and ML-as-a-service privacy",
+    "Imbalanced data learning and data augmentation",
+    "Mobile behavioral biometric authentication"
+   ],
+   "keywords": [
+    "blockchain",
+    "distributed ledger",
+    "smart contracts",
+    "zero-knowledge proof",
+    "prompt injection",
+    "LLM security",
+    "trustworthy AI",
+    "computational social choice",
+    "election bribery",
+    "hardware security",
+    "FPGA security",
+    "trusted execution environment",
+    "sparse neural network accelerator",
+    "IoT security",
+    "privacy-preserving computing"
+   ],
+   "papers": [
+    {
+     "title": "Secure MSM Outsourcing Computation for Zero-Knowledge Proof Generation",
+     "authors": [
+      "Wujie Xiong",
+      "Arefeh Rahaei",
+      "Sangwon Shin",
+      "Xinxin Fan",
+      "Taeweon Suh",
+      "Veronika Kuchta",
+      "Francesco Sica",
+      "Weidong Shi",
+      "Lei Xu"
+     ],
+     "venue": "FC",
+     "year": 2026,
+     "url": "https://doi.org/10.1007/978-3-032-36694-8_21"
+    },
+    {
+     "title": "Context Contamination in LLM Analysis of Network Security Logs: Poison with Passive Prompt Injection and Mitigation Evaluation",
+     "authors": [
+      "Rabimba Karanjai",
+      "Yang Lu",
+      "Hemanth Hegadehalli Madhavarao",
+      "Lei Xu",
+      "Weidong Shi"
+     ],
+     "venue": "USENIX-Security",
+     "year": 2026,
+     "url": "https://www.usenix.org/conference/usenixsecurity26/presentation/karanjai"
+    },
+    {
+     "title": "The Lawyer That Never Thinks: Consistency and Fairness as Keys to Reliable AI",
+     "authors": [
+      "Dana R. Alsagheer",
+      "Abdulrahman Kamal",
+      "Mohammad Kamal",
+      "Cosmo Yang Wu",
+      "Weidong Shi"
+     ],
+     "venue": "ACL",
+     "year": 2025,
+     "url": "https://doi.org/10.18653/v1/2025.acl-long.491"
+    },
+    {
+     "title": "Cross-Filter Structured Pruning for Efficient Sparse CNN Acceleration",
+     "authors": [
+      "Ngoc-Son Pham",
+      "Sangwon Shin",
+      "Lei Xu",
+      "Weidong Shi",
+      "Taeweon Suh"
+     ],
+     "venue": "IEEE Access",
+     "year": 2025,
+     "url": "https://doi.org/10.1109/ACCESS.2025.3587027"
+    },
+    {
+     "title": "Bribery in elections with randomly selected voters: Hardness and algorithm",
+     "authors": [
+      "Liangde Tao",
+      "Lin Chen",
+      "Lei Xu",
+      "Weidong Shi",
+      "Md Mahabub Uz Zaman",
+      "Ahmed Sunny"
+     ],
+     "venue": "Theor. Comput. Sci.",
+     "year": 2025,
+     "url": "https://doi.org/10.1016/j.tcs.2025.115150"
+    }
+   ]
+  },
+  {
+   "id": "ali-shokri",
+   "name": "Ali Shokri",
+   "sort_name": "Shokri, Ali",
+   "url": "https://www.uh.edu/nsm/computer-science/people/faculty/profiles/alishokri.php",
+   "scholar": "https://scholar.google.com/citations?user=wv6Q9YcAAAAJ",
+   "summary": "Ali Shokri works on automated software engineering and software security, using static program analysis to find and prevent security problems in code. Recent work covers formally verified pointer analysis for compiled binaries and taint-based call graph construction for detecting Java object deserialization vulnerabilities. Earlier work uses learned framework specifications and program synthesis to help developers implement architectural tactics correctly and to detect API misuse, with attention to code quality and developer productivity.",
+   "groups": [
+    "Software & Languages"
+   ],
+   "topics": [
+    "Binary-level static analysis with formal verification",
+    "Call graph construction and taint analysis for vulnerability detection",
+    "API misuse detection and framework usage recommendation",
+    "Program synthesis for architectural tactics and secure code",
+    "Software architecture tactics and patterns"
+   ],
+   "keywords": [
+    "automated software engineering",
+    "software security",
+    "static analysis",
+    "pointer analysis",
+    "binary analysis",
+    "formal verification",
+    "deserialization vulnerabilities",
+    "taint analysis",
+    "call graph",
+    "API misuse",
+    "program synthesis",
+    "architectural tactics",
+    "code quality",
+    "secure software development"
+   ],
+   "papers": [
+    {
+     "title": "Formally Verified Binary-Level Pointer Analysis",
+     "authors": [
+      "Freek Verbeek",
+      "Ali Shokri",
+      "Daniel Engel",
+      "Binoy Ravindran"
+     ],
+     "venue": "ICSE",
+     "year": 2025,
+     "url": "https://doi.org/10.1109/ICSE55347.2025.00231"
+    },
+    {
+     "title": "Seneca: Taint-Based Call Graph Construction for Java Object Deserialization",
+     "authors": [
+      "Joanna C. S. Santos",
+      "Mehdi Mirakhorli",
+      "Ali Shokri"
+     ],
+     "venue": "OOPSLA",
+     "year": 2024,
+     "url": "https://doi.org/10.1145/3649851"
+    },
+    {
+     "title": "ArCode: Facilitating the Use of Application Frameworks to Implement Tactics and Patterns",
+     "authors": [
+      "Ali Shokri",
+      "Joanna C. S. Santos",
+      "Mehdi Mirakhorli"
+     ],
+     "venue": "ICSA",
+     "year": 2021,
+     "url": "https://doi.org/10.1109/ICSA51549.2021.00021"
+    }
+   ]
+  },
+  {
+   "id": "jaspal-subhlok",
+   "name": "Jaspal Subhlok",
+   "sort_name": "Subhlok, Jaspal",
+   "url": "https://www.uh.edu/nsm/computer-science/people/faculty/",
+   "scholar": "https://scholar.google.com/citations?user=casX4XgAAAAJ",
+   "summary": "Subhlok works on parallel and distributed computing, with a long record in performance prediction for parallel applications (performance skeletons, trace compression), fault-tolerant execution of MPI-style codes on volunteer PC grids, and resource selection in shared networks and clusters. Earlier work covers compilers for integrated task and data parallelism in High Performance Fortran, along with parallel job scheduling. Recent work extends to educational technology, especially indexed, searchable lecture videos and AI-generated summaries for video navigation. Subhlok has also worked on smart-building sensing for occupant identification.",
+   "groups": [
+    "Systems & HPC"
+   ],
+   "topics": [
+    "Lecture video indexing, search, and AI-generated summaries for STEM education",
+    "Fault-tolerant parallel computing on volunteer PC grids",
+    "Performance prediction of parallel applications via skeletons and trace compression",
+    "Network-aware resource selection and scheduling in shared clusters and grids",
+    "Compilers for integrated task and data parallelism",
+    "Parallel program analysis and programming tools",
+    "Server and system architecture: blade infrastructure, fabric convergence, and multicore FFT scheduling",
+    "Smart building occupant identification with ultrasonic sensing"
+   ],
+   "keywords": [
+    "volunteer computing",
+    "fault tolerance",
+    "MPI",
+    "performance prediction",
+    "performance skeletons",
+    "grid computing",
+    "parallel computing",
+    "task and data parallelism",
+    "High Performance Fortran",
+    "resource selection",
+    "lecture video search",
+    "educational technology",
+    "AI-generated summaries",
+    "job scheduling",
+    "occupant identification"
+   ],
+   "papers": [
+    {
+     "title": "Enhancing lecture video navigation with AI generated summaries",
+     "authors": [
+      "Mohammad Rajiur Rahman",
+      "Raga Shalini Koka",
+      "Shishir K. Shah",
+      "Thamar Solorio",
+      "Jaspal Subhlok"
+     ],
+     "venue": "Educ. Inf. Technol.",
+     "year": 2024,
+     "url": "https://doi.org/10.1007/s10639-023-11866-7"
+    },
+    {
+     "title": "Resilient parallel computing on volunteer PC grids",
+     "authors": [
+      "Jaspal Subhlok",
+      "Hien Nguyen",
+      "Edgar Gabriel",
+      "Mohammad Tanvir Rahman"
+     ],
+     "venue": "Concurr. Comput. Pract. Exp.",
+     "year": 2018,
+     "url": "https://doi.org/10.1002/cpe.4478"
+    },
+    {
+     "title": "SonicDoor: A Person Identification System Based on Modeling of Shape, Behavior, and Walking Patterns",
+     "authors": [
+      "Nacer Khalil",
+      "Omprakash Gnawali",
+      "Driss Benhaddou",
+      "Jaspal Subhlok"
+     ],
+     "venue": "ACM Trans. Sens. Networks",
+     "year": 2018,
+     "url": "https://doi.org/10.1145/3229064"
+    },
+    {
+     "title": "DwarfCode: A Performance Prediction Tool for Parallel Applications",
+     "authors": [
+      "Weizhe Zhang",
+      "Albert M. K. Cheng",
+      "Jaspal Subhlok"
+     ],
+     "venue": "IEEE Trans. Computers",
+     "year": 2016,
+     "url": "https://doi.org/10.1109/TC.2015.2417526"
+    },
+    {
+     "title": "An Execution Environment for Robust Parallel Computing on Volunteer PC Grids",
+     "authors": [
+      "Hien Nguyen",
+      "Eshwar Pedamallu",
+      "Jaspal Subhlok",
+      "Edgar Gabriel",
+      "Qian Wang",
+      "Margaret S. Cheung",
+      "David Anderson"
+     ],
+     "venue": "ICPP",
+     "year": 2012,
+     "url": "https://doi.org/10.1109/ICPP.2012.18"
+    }
+   ]
+  },
+  {
+   "id": "nikolaos-tsekos",
+   "name": "Nikolaos Tsekos",
+   "sort_name": "Tsekos, Nikolaos",
+   "url": "https://www.uh.edu/nsm/computer-science/people/faculty/profiles/nikolaostsekos.php",
+   "scholar": "https://scholar.google.com/citations?user=hNpIWJAAAAAJ",
+   "summary": "Tsekos works on MRI-guided minimally invasive interventions, combining MR-compatible robotic manipulators, real-time MRI processing, and human-machine interfaces such as force-feedback and holographic augmented reality for procedure planning and guidance. Recent work applies deep learning (UNets, GANs, diffusion models) to enhance low-field and low-quality MRI, and builds cloud-based, multi-user extended reality platforms for interacting with 3D imaging data and digital twins. Earlier work developed cardiac and brain MRI acquisition methods such as perfusion imaging, myocardial tagging, and coronary angiography. Applications include cardiac, prostate, and neurosurgical procedures, as well as astronaut training and VR locomotion.",
+   "groups": [
+    "AI & ML",
+    "Vision & Robotics",
+    "Health & Bio"
+   ],
+   "topics": [
+    "Deep learning enhancement of low-field and low-quality MRI",
+    "Holographic augmented reality interfaces for image-guided interventions",
+    "Cloud-based multi-user extended reality and digital twins",
+    "MRI-compatible robotic manipulators for minimally invasive interventions",
+    "Real-time MRI-guided robot control and force-feedback guidance",
+    "MRI-actuated untethered millirobots",
+    "Redirected walking in virtual reality",
+    "MRI acquisition methods for cardiac and brain imaging"
+   ],
+   "keywords": [
+    "medical robotics",
+    "MRI-guided interventions",
+    "MR-compatible robot",
+    "augmented reality",
+    "HoloLens",
+    "extended reality",
+    "digital twins",
+    "low-field MRI",
+    "MRI super-resolution",
+    "diffusion models",
+    "image-guided therapy",
+    "minimally invasive surgery",
+    "haptic feedback",
+    "cyber-physical systems",
+    "redirected walking"
+   ],
+   "papers": [
+    {
+     "title": "How Much Redirection Is Too Much? The Emergence of a Preliminary Tolerability Boundary as a Key Protocol Criterion",
+     "authors": [
+      "Hosein Neeli",
+      "Khang Quang Tran",
+      "Sammy Tawakkol",
+      "Nikolaos Tsekos",
+      "Jose D. Velazco‐Garcia"
+     ],
+     "venue": "Virtual Worlds",
+     "year": 2026,
+     "url": "https://doi.org/10.3390/virtualworlds5040061"
+    },
+    {
+     "title": "Let UNet Play an Adversarial Game: Investigating the Effect of Adversarial Training in Enhancing Low-Resolution MRI",
+     "authors": [
+      "Mohammad Javadi",
+      "Rishabh Sharma",
+      "Panagiotis Tsiamyrtzis",
+      "Andrew G. Webb",
+      "Ernst L. Leiss",
+      "Nikolaos V. Tsekos"
+     ],
+     "venue": "J. Imaging Inform. Medicine",
+     "year": 2025,
+     "url": "https://doi.org/10.1007/s10278-024-01205-8"
+    },
+    {
+     "title": "A Real-Time Immersive Augmented Reality Interface for Large-Scale USD-Based Digital Twins",
+     "authors": [
+      "Khang Quang Tran",
+      "Ernst L. Leiss",
+      "Nikolaos V. Tsekos",
+      "Jose Daniel Velazco-Garcia"
+     ],
+     "venue": "Virtual Worlds",
+     "year": 2025,
+     "url": "https://doi.org/10.3390/virtualworlds4040050"
+    },
+    {
+     "title": "In-silico comparison of a diffusion model with conventionally trained deep networks for translating 64mT to 3T brain FLAIR",
+     "authors": [
+      "Mohammad Javadi",
+      "Robert J. Griffin",
+      "Panagiotis Tsiamyrtzis",
+      "Ernst L. Leiss",
+      "Andrew G. Webb",
+      "Nikolaos Tsekos"
+     ],
+     "venue": "Scientific Reports",
+     "year": 2025,
+     "url": "https://doi.org/10.1038/s41598-025-21806-9"
+    },
+    {
+     "title": "A Multiuser, Multisite, and Platform-Independent On-the-Cloud Framework for Interactive Immersion in Holographic XR",
+     "authors": [
+      "Hosein Neeli",
+      "Khang Quang Tran",
+      "Jose D. Velazco‐Garcia",
+      "Nikolaos Tsekos"
+     ],
+     "venue": "Applied Sciences",
+     "year": 2024,
+     "url": "https://doi.org/10.3390/app14052070"
+    }
+   ]
+  },
+  {
+   "id": "rakesh-m-verma",
+   "name": "Rakesh M. Verma",
+   "sort_name": "Verma, Rakesh M.",
+   "url": "https://www.uh.edu/nsm/computer-science/people/faculty/profiles/rakeshverma.php",
+   "scholar": "https://scholar.google.com/citations?user=va3JOtYAAAAJ",
+   "summary": "Verma works on computer security and natural language processing, with a focus on detecting deception such as phishing, scams, fake news and machine-generated text, along with user studies of phishing susceptibility and warning design. Recent work examines large language models: detection of adversarial and LLM-generated text, LLM-based authorship verification, extortion phishing generated with LLMs, and data quality in NLP datasets. Earlier and ongoing theoretical work covers term rewriting systems and equational logic (confluence, unique normal forms, decidability and complexity), algorithm analysis, and cybersecurity education.",
+   "groups": [
+    "NLP",
+    "Security & Privacy",
+    "Theory"
+   ],
+   "topics": [
+    "Phishing detection and phishing benchmarking",
+    "Human factors of phishing: user susceptibility and warnings",
+    "Domain-independent deception detection",
+    "Machine-generated and adversarial text detection",
+    "Evaluation and behavior of large language models",
+    "Data and vocabulary quality in NLP datasets",
+    "Term rewriting and equational logic",
+    "Cybersecurity education and security analytics",
+    "Information retrieval and summarization of scientific and news text",
+    "Algorithm design and analysis"
+   ],
+   "keywords": [
+    "phishing detection",
+    "deception detection",
+    "fake news",
+    "social engineering",
+    "machine-generated text detection",
+    "adversarial NLP",
+    "large language models",
+    "authorship verification",
+    "security analytics",
+    "phishing susceptibility user studies",
+    "NLP data quality",
+    "term rewriting",
+    "confluence",
+    "formal methods",
+    "cybersecurity education"
+   ],
+   "papers": [
+    {
+     "title": "Guided Perturbation Sensitivity (GPS): Detecting Adversarial Text via Embedding Stability and Word Importance",
+     "authors": [
+      "Bryan E. Tuck",
+      "Rakesh M. Verma"
+     ],
+     "venue": "AAAI",
+     "year": 2026,
+     "url": "https://doi.org/10.1609/aaai.v40i31.39803"
+    },
+    {
+     "title": "When LLMs Say No: Diagnosing and Mitigating Conservative Bias in Authorship Verification",
+     "authors": [
+      "Nicholas Wlezien",
+      "Rakesh M. Verma"
+     ],
+     "venue": "EMNLP",
+     "year": 2026,
+     "url": "https://aclanthology.org/2026.emnlp-main.1477/"
+    },
+    {
+     "title": "LeTMEMo: Leveraging Topic Modeling for Evaluating (Closed-Vocabulary) Models",
+     "authors": [
+      "Vu Minh Hoang Dang",
+      "Rakesh M. Verma"
+     ],
+     "venue": "IDA",
+     "year": 2026,
+     "url": "https://doi.org/10.1007/978-3-032-23833-7_33"
+    },
+    {
+     "title": "Orthographic Constraint Satisfaction and Human Difficulty Alignment in Large Language Models",
+     "authors": [
+      "Bryan E. Tuck",
+      "Rakesh M. Verma"
+     ],
+     "venue": "LREC",
+     "year": 2026,
+     "url": "https://doi.org/10.63317/3erhoom72odv"
+    },
+    {
+     "title": "Unmasking the Imposters: How Censorship and Domain Adaptation Affect the Detection of Machine-Generated Tweets",
+     "authors": [
+      "Bryan E. Tuck",
+      "Rakesh M. Verma"
+     ],
+     "venue": "COLING",
+     "year": 2025,
+     "url": "https://aclanthology.org/2025.coling-main.607/"
+    }
+   ]
+  },
+  {
+   "id": "panruo-wu",
+   "name": "Panruo Wu",
+   "sort_name": "Wu, Panruo",
+   "url": "https://www.uh.edu/nsm/computer-science/people/faculty/profiles/panruowu.php",
+   "scholar": "https://scholar.google.com/citations?user=3o2441cAAAAJ",
+   "summary": "Panruo Wu works on high-performance computing and numerical linear algebra, with recent emphasis on accelerating matrix factorizations (QR, symmetric eigenvalue decomposition) on GPU Tensor Cores and other low-precision neural-engine hardware. Wu also applies Tensor Core and randomized linear algebra techniques to scalable kernel SVM training and GPU-accelerated data analysis such as dynamic mode decomposition for flow visualization. Earlier work centers on algorithm-based fault tolerance (ABFT) against soft errors and failures in dense and iterative linear algebra, along with energy efficiency and memory-system design for HPC.",
+   "groups": [
+    "AI & ML",
+    "Systems & HPC",
+    "Theory"
+   ],
+   "topics": [
+    "Tensor Core / neural engine accelerated matrix factorizations",
+    "Algorithm-based fault tolerance for linear algebra and FFT",
+    "Scalable kernel machine training with randomized linear algebra",
+    "Task-based parallel dense linear algebra libraries",
+    "Energy efficiency and resilience in HPC systems",
+    "Hybrid NVM/DRAM memory data placement for HPC",
+    "GPU-accelerated scientific data analytics"
+   ],
+   "keywords": [
+    "high-performance computing",
+    "Tensor Cores",
+    "GPU acceleration",
+    "mixed precision",
+    "QR factorization",
+    "eigenvalue decomposition",
+    "numerical linear algebra",
+    "algorithm-based fault tolerance",
+    "soft errors",
+    "silent data corruption",
+    "resilience",
+    "energy-efficient computing",
+    "kernel SVM",
+    "randomized linear algebra",
+    "parallel and distributed computing"
+   ],
+   "papers": [
+    {
+     "title": "High Performance Householder QR Factorization on Emerging GPU Architectures Using Tensor Cores",
+     "authors": [
+      "Yuhan Leng",
+      "Gaoyuan Zou",
+      "Hansheng Wang",
+      "Panruo Wu",
+      "Shaoshuai Zhang"
+     ],
+     "venue": "IEEE Trans. Parallel Distributed Syst.",
+     "year": 2025,
+     "url": "https://doi.org/10.1109/TPDS.2024.3522776"
+    },
+    {
+     "title": "Fast Symmetric Eigenvalue Decomposition via WY Representation on Tensor Core",
+     "authors": [
+      "Shaoshuai Zhang",
+      "Ruchi Shah",
+      "Hiroyuki Ootomo",
+      "Rio Yokota",
+      "Panruo Wu"
+     ],
+     "venue": "PPoPP",
+     "year": 2023,
+     "url": "https://doi.org/10.1145/3572848.3577516"
+    },
+    {
+     "title": "Dynamic Mode Decomposition for Large-Scale Coherent Structure Extraction in Shear Flows",
+     "authors": [
+      "Duong B. Nguyen",
+      "Panruo Wu",
+      "Rodolfo Ostilla Monico",
+      "Guoning Chen"
+     ],
+     "venue": "IEEE Trans. Vis. Comput. Graph.",
+     "year": 2023,
+     "url": "https://doi.org/10.1109/TVCG.2021.3124729"
+    },
+    {
+     "title": "Recursion Brings Speedup to Out-of-Core TensorCore-based Linear Algebra Algorithms: A Case Study of Classic Gram-Schmidt QR Factorization",
+     "authors": [
+      "Shaoshuai Zhang",
+      "Panruo Wu"
+     ],
+     "venue": "ICPP",
+     "year": 2021,
+     "url": "https://doi.org/10.1145/3472456.3473522"
+    },
+    {
+     "title": "High Accuracy Matrix Computations on Neural Engines: A Study of QR Factorization and its Applications",
+     "authors": [
+      "Shaoshuai Zhang",
+      "Elaheh Baharlouei",
+      "Panruo Wu"
+     ],
+     "venue": "HPDC",
+     "year": 2020,
+     "url": "https://doi.org/10.1145/3369583.3392685"
+    }
+   ]
+  },
+  {
+   "id": "feng-yan",
+   "name": "Feng Yan",
+   "sort_name": "Yan, Feng",
+   "url": "https://www.uh.edu/nsm/computer-science/people/faculty/profiles/fengyan.php",
+   "scholar": "https://scholar.google.com/citations?user=iLE0_VAAAAAJ",
+   "summary": "Feng Yan works at the intersection of machine learning and computer systems, building systems that make ML training and inference faster, cheaper, and more automated. Recent work covers distributed and large-model training (communication compression, memory-saving parallelism, adaptive batching), ML inference serving on cloud and serverless platforms, federated learning under heterogeneity, neural architecture search, and LLM benchmarking for data science tasks. Yan also builds serverless storage, distributed file system, and HPC systems, and applies data-driven methods to domains such as wildfire smoke detection, recommender systems, and scientific computing.",
+   "groups": [
+    "AI & ML",
+    "Systems & HPC"
+   ],
+   "topics": [
+    "Communication- and memory-efficient distributed training of large DNNs and LLMs",
+    "ML inference serving on cloud and serverless platforms (MLaaS)",
+    "Federated learning systems under resource and data heterogeneity",
+    "Neural architecture search and AutoML",
+    "Serverless cloud storage and distributed file system metadata management",
+    "LLM benchmarking for data science and instruction fidelity",
+    "Cloud resource management and performance modeling",
+    "Blockchain-based provenance and resiliency for HPC",
+    "Automated consistency analysis for geo-replicated applications",
+    "AI for science and interdisciplinary applications"
+   ],
+   "keywords": [
+    "machine learning systems",
+    "large model training",
+    "LLM",
+    "federated learning",
+    "inference serving",
+    "serverless computing",
+    "MLaaS",
+    "AutoML",
+    "neural architecture search",
+    "distributed deep learning",
+    "gradient compression",
+    "cloud resource management",
+    "HPC",
+    "edge computing",
+    "data science benchmarks"
+   ],
+   "papers": [
+    {
+     "title": "DARE-bench: Evaluating Modeling and Instruction Fidelity of LLMs in Data Science",
+     "authors": [
+      "Fan Shu",
+      "Yite Wang",
+      "Ruofan Wu",
+      "Boyi Liu",
+      "Zhewei Yao",
+      "Yuxiong He",
+      "Feng Yan"
+     ],
+     "venue": "ICLR",
+     "year": 2026,
+     "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/f72d4fdfd5eb425cd81df9fe6272a533-Abstract-Conference.html"
+    },
+    {
+     "title": "A survey on self-supervised learning: Recent advances and open problems",
+     "authors": [
+      "Jianping Zhang",
+      "Lei Yang",
+      "Seyed Mahmoud Sajjadi Mohammadabadi",
+      "Feng Yan"
+     ],
+     "venue": "Neurocomputing",
+     "year": 2025,
+     "url": "https://doi.org/10.1016/j.neucom.2025.131409"
+    },
+    {
+     "title": "Speed Up Federated Learning in Heterogeneous Environments: A Dynamic Tiering Approach",
+     "authors": [
+      "Seyed Mahmoud Sajjadi Mohammadabadi",
+      "Syed Zawad",
+      "Feng Yan",
+      "Lei Yang"
+     ],
+     "venue": "IEEE Internet Things J.",
+     "year": 2025,
+     "url": "https://doi.org/10.1109/JIOT.2024.3487473"
+    },
+    {
+     "title": "Towards Agile and Judicious Metadata Load Balancing for Ceph File System via Matrix-based Modeling",
+     "authors": [
+      "Xinyang Shao",
+      "Yiduo Wang",
+      "Cheng Li",
+      "Hengyu Liang",
+      "Chenhan Wang",
+      "Feng Yan",
+      "Yinlong Xu"
+     ],
+     "venue": "ACM Trans. Storage",
+     "year": 2025,
+     "url": "https://doi.org/10.1145/3721483"
+    },
+    {
+     "title": "A Generic, High-Performance, Compression-Aware Framework for Data Parallel DNN Training",
+     "authors": [
+      "Hao Wu",
+      "Shiyi Wang",
+      "Youhui Bai",
+      "Cheng Li",
+      "Quan Zhou",
+      "Jun Yi",
+      "Feng Yan",
+      "Ruichuan Chen",
+      "Yinlong Xu"
+     ],
+     "venue": "IEEE Trans. Parallel Distributed Syst.",
+     "year": 2025,
+     "url": "https://doi.org/10.1109/TPDS.2023.3266246"
+    }
+   ]
+  },
+  {
+   "id": "jianyi-yang",
+   "name": "Jianyi Yang",
+   "sort_name": "Yang, Jianyi",
+   "url": "https://www.uh.edu/nsm/computer-science/people/faculty/profiles/jianyiyang.php",
+   "scholar": "https://scholar.google.com/citations?user=n7UUdJQAAAAJ",
+   "summary": "Jianyi Yang studies decision making under uncertainty with provable guarantees, centered on learning-augmented online algorithms that combine machine learning predictions with expert algorithms to get both good average performance and worst-case (competitive ratio) robustness. The work covers online budgeted matching and allocation, smoothed online convex optimization with switching costs, constrained reinforcement learning, and contextual bandits with imperfect context. Yang applies these methods to sustainable and carbon-aware computing, AI data centers and inference, energy and battery management, cloud and edge resource management, and online advertising. Recent work also addresses responsible AI, including fairness of public models and the water footprint of AI.",
+   "groups": [
+    "AI & ML",
+    "Theory"
+   ],
+   "topics": [
+    "Learning-augmented online algorithms with worst-case robustness guarantees",
+    "Online matching and budgeted resource allocation",
+    "Smoothed online convex optimization with switching and memory costs",
+    "Safe and constrained reinforcement learning",
+    "Sustainable AI and AI data center resource management",
+    "Contextual bandits with imperfect or predicted context",
+    "Learning to optimize and algorithm unrolling",
+    "Fairness and responsible AI for decision making",
+    "Theory of informed (knowledge-integrated) deep learning",
+    "Efficient DNN deployment on edge devices"
+   ],
+   "keywords": [
+    "learning-augmented algorithms",
+    "algorithms with predictions",
+    "online matching",
+    "online resource allocation",
+    "competitive ratio",
+    "smoothed online convex optimization",
+    "switching costs",
+    "safe reinforcement learning",
+    "contextual bandits",
+    "robust machine learning",
+    "sustainable AI",
+    "carbon-aware computing",
+    "AI water footprint",
+    "responsible AI",
+    "decision intelligence"
+   ],
+   "papers": [
+    {
+     "title": "Making AI Less 'Thirsty'",
+     "authors": [
+      "Pengfei Li",
+      "Jianyi Yang",
+      "Mohammad A. Islam",
+      "Shaolei Ren"
+     ],
+     "venue": "Commun. ACM",
+     "year": 2025,
+     "url": "https://doi.org/10.1145/3724499"
+    },
+    {
+     "title": "Building Socially-Equitable Public Models",
+     "authors": [
+      "Yejia Liu",
+      "Jianyi Yang",
+      "Pengfei Li",
+      "Tongxin Li",
+      "Shaolei Ren"
+     ],
+     "venue": "ICML",
+     "year": 2024,
+     "url": "https://proceedings.mlr.press/v235/liu24bw.html"
+    },
+    {
+     "title": "Online Budgeted Matching with General Bids",
+     "authors": [
+      "Jianyi Yang",
+      "Pengfei Li",
+      "Adam Wierman",
+      "Shaolei Ren"
+     ],
+     "venue": "NeurIPS",
+     "year": 2024,
+     "url": "http://papers.nips.cc/paper_files/paper/2024/hash/1326b385e39647c733e4e81edc1d6670-Abstract-Conference.html"
+    },
+    {
+     "title": "Learning-Augmented Decentralized Online Convex Optimization in Networks",
+     "authors": [
+      "Pengfei Li",
+      "Jianyi Yang",
+      "Adam Wierman",
+      "Shaolei Ren"
+     ],
+     "venue": "SIGMETRICS",
+     "year": 2024,
+     "url": "https://doi.org/10.1145/3700420"
+    },
+    {
+     "title": "Online Allocation with Replenishable Budgets: Worst Case and Beyond",
+     "authors": [
+      "Jianyi Yang",
+      "Pengfei Li",
+      "Mohammad Jaminur Islam",
+      "Shaolei Ren"
+     ],
+     "venue": "SIGMETRICS",
+     "year": 2024,
+     "url": "https://doi.org/10.1145/3639030"
+    }
+   ]
+  },
+  {
+   "id": "chengming-zhang",
+   "name": "Chengming Zhang",
+   "sort_name": "Zhang, Chengming",
+   "url": "https://www.uh.edu/nsm/computer-science/people/faculty/profiles/chengmingzhang.php",
+   "scholar": "https://scholar.google.com/citations?user=F4TtJZEAAAAJ",
+   "summary": "Chengming Zhang builds efficient and scalable deep learning systems. Recent work focuses on distributed training of large language models and vision transformers, especially sequence parallelism for long contexts and communication quantization, along with memory-efficient LLM inference through KV cache compression. Zhang also works on compression in a broad sense: error-bounded lossy compression of scientific data on FPGAs and GPUs, AI-based image compression, and model compression through pruning and low-rank or tensor decomposition. Application areas include HPC scientific data, climate modeling, and mobile and accelerator deployment.",
+   "groups": [
+    "AI & ML",
+    "Systems & HPC"
+   ],
+   "topics": [
+    "Distributed training of large language models and transformers (sequence parallelism, long-context training)",
+    "Communication compression and quantization for distributed LLM training",
+    "Memory-efficient LLM inference via KV cache compression",
+    "Error-bounded lossy compression for scientific data on FPGAs and HPC I/O",
+    "Model compression: pruning, low-rank and Tucker decomposition",
+    "High-performance AI-based scientific image compression",
+    "Memory-efficient DNN training using lossy compression of activations",
+    "Hardware accelerators for graph neural networks",
+    "Efficient training systems for recommendation on CPUs",
+    "Long video understanding and geometric deep learning"
+   ],
+   "keywords": [
+    "machine learning systems",
+    "LLM training",
+    "LLM inference",
+    "sequence parallelism",
+    "DeepSpeed",
+    "KV cache compression",
+    "gradient compression",
+    "lossy compression",
+    "scientific data reduction",
+    "FPGA acceleration",
+    "GPU computing",
+    "model compression",
+    "neural network pruning",
+    "high-performance computing",
+    "exascale I/O"
+   ],
+   "papers": [
+    {
+     "title": "Accelerating AI Compression through Lightweight Lossless Encoding and Pipelined Workflows",
+     "authors": [
+      "Boyuan Zhang",
+      "Luanzheng Guo",
+      "Jiannan Tian",
+      "Jinyang Liu",
+      "Daoce Wang",
+      "Chengming Zhang",
+      "Bo Fang",
+      "Fengguang Song",
+      "Jan Strube",
+      "Nathan R. Tallent",
+      "Dingwen Tao"
+     ],
+     "venue": "IPDPS",
+     "year": 2026,
+     "url": "https://doi.org/10.1109/IPDPS65963.2026.00056"
+    },
+    {
+     "title": "Near-Zero Cost KV Cache Compression for Large Language Model Inference",
+     "authors": [
+      "Boyuan Zhang",
+      "Ding Zhou",
+      "Yafan Huang",
+      "Shihui Song",
+      "Hao Feng",
+      "Jinda Jia",
+      "Chengming Zhang",
+      "Zhi Zhang"
+     ],
+     "venue": "IPDPS",
+     "year": 2026,
+     "url": "https://doi.org/10.1109/IPDPS65963.2026.00058"
+    },
+    {
+     "title": "Sequence length scaling in vision transformers for scientific images on frontier",
+     "authors": [
+      "Aristeidis Tsaris",
+      "Chengming Zhang",
+      "Xiao Wang",
+      "Junqi Yin",
+      "Siyan Liu",
+      "Moetasim Ashfaq",
+      "Ming Fan",
+      "Jong-Youl Choi",
+      "Mohamed Wahib",
+      "Dan Lu",
+      "Prasanna Balaprakash",
+      "Feiyi Wang"
+     ],
+     "venue": "Int. J. High Perform. Comput. Appl.",
+     "year": 2026,
+     "url": "https://doi.org/10.1177/10943420251394758"
+    },
+    {
+     "title": "AdaCM^2: On Understanding Extremely Long-Term Video with Adaptive Cross-Modality Memory Reduction",
+     "authors": [
+      "Yuanbin Man",
+      "Ying Huang",
+      "Chengming Zhang",
+      "Bingzhe Li",
+      "Wei Niu",
+      "Miao Yin"
+     ],
+     "venue": "CVPR",
+     "year": 2025,
+     "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Man_AdaCM2_On_Understanding_Extremely_Long-Term_Video_with_Adaptive_Cross-Modality_Memory_CVPR_2025_paper.html"
+    },
+    {
+     "title": "SDP4Bit: Toward 4-bit Communication Quantization in Sharded Data Parallelism for LLM Training",
+     "authors": [
+      "Jinda Jia",
+      "Cong Xie",
+      "Hanlin Lu",
+      "Daoce Wang",
+      "Hao Feng",
+      "Chengming Zhang",
+      "Baixi Sun",
+      "Haibin Lin",
+      "Zhi Zhang",
+      "Xin Liu",
+      "Dingwen Tao"
+     ],
+     "venue": "NeurIPS",
+     "year": 2024,
+     "url": "http://papers.nips.cc/paper_files/paper/2024/hash/10826a1a80f816ea98d559d7c7a97973-Abstract-Conference.html"
+    }
+   ]
+  }
+ ]
+}

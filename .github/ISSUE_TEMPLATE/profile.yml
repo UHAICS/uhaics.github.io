@@ -1,0 +1,20 @@
+name: Correct a faculty profile
+description: Report a mistake on the People page.
+title: "[Profile] "
+labels: ["profile"]
+body:
+  - type: markdown
+    attributes:
+      value: Issues here are public, so please don't include private information.
+  - type: input
+    id: name
+    attributes:
+      label: Whose profile?
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What is wrong, and what should it say?
+    validations:
+      required: true

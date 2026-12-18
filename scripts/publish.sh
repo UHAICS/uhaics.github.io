@@ -29,6 +29,16 @@ if [ "$rc" -ne 0 ] && [ "$rc" -ne 2 ]; then
 fi
 [ "$rc" -eq 2 ] && echo "WARN: some sources are unhealthy, see state/last_status.json" >&2
 
+# People page: take the latest profiles from the Research Hub on this machine. If that fails, the
+# page keeps its current people.json and the events are published as usual.
+HUB_DIR="${HUB_DIR:-/opt/research-hub}"
+if [ -r "$HUB_DIR/util/profiles/export_people.py" ]; then
+  python3 "$HUB_DIR/util/profiles/export_people.py" docs/data/people.json \
+    || echo "WARN: People page not updated" >&2
+else
+  echo "WARN: People page not updated: no export script in $HUB_DIR" >&2
+fi
+
 git add docs/data
 # Skip the commit when only timestamps changed, to keep history readable.
 # Not grep -q: it exits at the first match, the writers get SIGPIPE, and with pipefail a big

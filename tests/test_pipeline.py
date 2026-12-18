@@ -576,5 +576,22 @@ class EvaluateTest(unittest.TestCase):
         self.assertEqual(r["recall"], round(1 / 11, 3))
 
 
+class PeopleTest(unittest.TestCase):
+    def test_public_profiles_hold_only_the_agreed_fields(self):
+        people = json.loads((ROOT / "docs" / "data" / "people.json").read_text(encoding="utf-8"))["people"]
+        self.assertTrue(people)
+        for p in people:
+            # No paper totals or venue ranks on the public site.
+            self.assertEqual(set(p), {"id", "name", "sort_name", "url", "scholar", "summary", "groups",
+                                      "topics", "keywords", "papers"}, p["name"])
+            self.assertLessEqual(len(p["papers"]), 5, p["name"])
+            for x in p["papers"]:
+                self.assertEqual(set(x), {"title", "authors", "venue", "year", "url"}, x["title"])
+                self.assertRegex(x["url"], r"^https?://")
+            self.assertTrue(p["summary"] and p["groups"], p["name"])
+            self.assertTrue(p["url"].startswith("https://www.uh.edu/"), p["name"])
+        self.assertEqual(len({p["id"] for p in people}), len(people))
+
+
 if __name__ == "__main__":
     unittest.main()
