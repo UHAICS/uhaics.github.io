@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UH Computer Science Faculty: who works on what</title>
+  <meta name="description" content="Research interests of computer science faculty at the University of Houston, searchable by topic.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <nav class="site-nav" aria-label="Site">
+        <a href="./">Events</a>
+        <a href="people.html" aria-current="page">People</a>
+      </nav>
+      <h1>UH Computer Science Faculty</h1>
+      <p class="lede">Who works on what in the Department of Computer Science. Lists faculty with a paper in the last five years in the conferences and journals we track; other departments are not covered yet.</p>
+      <p class="notice">These summaries were written by AI from each person's publications and university page, and may be incomplete or wrong.
+        Paper lists show up to five of the latest papers from selected conferences and journals, not everything a person has published.
+        <a href="https://github.com/UHAICS/uhaics.github.io/issues/new?template=profile.yml">Suggest a correction</a>.</p>
+      <p class="updated" id="updated"></p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="controls" aria-label="Filters">
+      <label class="search">
+        <span class="sr-only">Search people</span>
+        <input id="q" type="search" placeholder="Search names, topics and papers…" autocomplete="off">
+      </label>
+      <div class="chips" id="groups" role="group" aria-label="Research area"></div>
+    </section>
+
+    <p class="count" id="count" aria-live="polite"></p>
+    <div id="list"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>An unofficial, AI-maintained listing. The official source is the
+        <a href="https://www.uh.edu/nsm/computer-science/people/faculty/">department's faculty directory</a>.</p>
+    </div>
+  </footer>
+  <script src="people.js"></script>
+</body>
+</html>

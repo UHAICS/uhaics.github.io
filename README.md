@@ -146,6 +146,20 @@ It reads the form with `scripts/submission.py` and opens a pull request that add
 babylon run. Editing the issue updates the pull request. If the date or time can't be read, the bot
 comments on the issue instead.
 
+## People page
+
+`docs/people.html` lists CS faculty, their research topics and latest papers from `docs/data/people.json`. The profiles
+come from the Research Hub, a separate, private project on babylon; its code does not belong in this
+repository. `scripts/publish.sh` runs the Hub's export every time and publishes the result if it changed.
+`HUB_DIR` in `state/env` says where the Hub is.
+
+- If the export fails or would lose many people at once, the page stays as it was and
+  `state/publish.log` has a `WARN: People page not updated` line.
+- People with no paper in the last five years, in the venues the Hub tracks, are left out.
+- The public file leaves out paper totals and venue ranks on purpose, and a test here checks that.
+- Corrections arrive as issues (form `profile.yml`, label `profile`) and are made in the Hub (see its
+  deploy notes). Don't edit `people.json` here, because the next run overwrites it.
+
 ## Measuring the filter
 
 ```bash
