@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18",
+ "generated": "2026-12-19",
  "people": [
   {
    "id": "amin-alipour",
@@ -1176,38 +1176,39 @@
    "sort_name": "Kakadiaris, Ioannis A.",
    "url": "https://www.uh.edu/nsm/computer-science/people/faculty/profiles/ioanniskakadiaris.php",
    "scholar": "https://scholar.google.com/citations?user=36SCzI0AAAAJ",
-   "summary": "Kakadiaris directs the Computational Biomedicine Lab and works on AI/ML for health and biometrics. Recent work centers on AI-derived opportunistic imaging biomarkers from coronary artery calcium CT scans (cardiac chamber volumes, liver steatosis, myosteatosis) for predicting heart failure, atrial fibrillation, COPD and cardiovascular events, alongside clinical decision-support systems, machine learning risk models, and responsible-AI evaluation frameworks (System Cards). Earlier and sustained work covers 3D and 3D-aided 2D face recognition, face detection and reconstruction, human pose and activity analysis, and biomedical image segmentation (intravascular ultrasound, cardiac MR/CT, mouse brain gene expression, neuron reconstruction). Application areas include cardiology, pediatrics, transplantation, public health, food insecurity, and security/surveillance.",
+   "summary": "Kakadiaris directs the Computational Biomedicine Lab and works on AI/ML for health, biometrics, and computer vision. Recent work applies AI to coronary artery calcium CT scans (AI-CVD) to opportunistically quantify cardiac chamber volumes, myosteatosis, liver steatosis and other biomarkers for predicting heart failure, atrial fibrillation, COPD and mortality. The lab also builds clinical decision-support systems (e.g., pediatric febrile illness), responsible AI evaluation frameworks (System Cards), and AI platforms for public health and food insecurity. Earlier and sustained work covers 3D and 3D-aided 2D face recognition, face detection, landmarking and 3D face reconstruction, along with medical image segmentation (IVUS, cardiac CT/MR, mouse brain gene expression images) and human motion and activity analysis.",
    "groups": [
     "AI & ML",
     "Vision & Robotics",
     "Health & Bio"
    ],
    "topics": [
-    "AI opportunistic imaging biomarkers from coronary artery calcium CT",
-    "Clinical decision support and machine learning risk prediction",
-    "Responsible and accountable AI evaluation frameworks",
+    "AI-derived imaging biomarkers from coronary artery calcium CT scans for cardiovascular risk prediction",
+    "Clinical decision support and machine learning for healthcare and population health",
+    "Responsible and accountable AI: system cards, data assessment, and AI policy",
     "3D and 3D-aided 2D face recognition",
-    "Face detection, alignment, and 3D face reconstruction",
-    "AI platforms for public health and community food insecurity",
-    "Human activity, pose and pedestrian analysis in video",
-    "Biomedical image segmentation and analysis"
+    "Face detection, facial landmarking, alignment and 3D face reconstruction",
+    "AI platforms for public health information, food insecurity and social good",
+    "Surveillance, pedestrian detection, human activity and behavior recognition",
+    "Medical image segmentation and analysis (cardiovascular imaging)",
+    "Biomedical image analysis for neuroscience and gene expression"
    ],
    "keywords": [
-    "AI-CVD",
     "coronary artery calcium",
+    "AI-CVD",
     "heart failure prediction",
+    "opportunistic CT screening",
     "clinical decision support",
     "responsible AI",
     "system cards",
+    "algorithmic accountability",
     "face recognition",
     "3D face reconstruction",
-    "biometrics",
     "face detection",
+    "biometrics",
     "medical image segmentation",
-    "computer vision",
-    "machine learning in healthcare",
-    "algorithmic accountability",
-    "health disparities"
+    "health equity",
+    "public health informatics"
    ],
    "papers": [
     {
@@ -1301,7 +1302,7 @@
       "Nathan D. Wong",
       "Morteza Naghavi"
      ],
-     "venue": "Radiology Cardiothoracic Imaging",
+     "venue": "Radiology: Cardiothoracic Imaging",
      "year": 2026,
      "url": "https://doi.org/10.1148/ryct.250205"
     },
@@ -1385,7 +1386,7 @@
       "Nathan D. Wong",
       "Morteza Naghavi"
      ],
-     "venue": "Radiology Cardiothoracic Imaging",
+     "venue": "Radiology: Cardiothoracic Imaging",
      "year": 2026,
      "url": "https://doi.org/10.1148/ryct.250214"
     }
