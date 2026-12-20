@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T12:07:02.595156-06:00",
+ "generated": "2026-12-19T18:07:02.564039-06:00",
  "sources": {
   "uh-calendar": {
    "ok": true,
@@ -28,7 +28,7 @@
   "cs-seminars": {
    "ok": true,
    "fetched": 14,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "kept": 14
   },
   "math-colloquium": {
@@ -70,7 +70,7 @@
   "economics-seminars": {
    "ok": true,
    "fetched": 20,
-   "seconds": 0.4,
+   "seconds": 0.3,
    "kept": 0
   },
   "bauer-finance-seminars": {
@@ -88,7 +88,7 @@
   "eas-seminars": {
    "ok": true,
    "fetched": 11,
-   "seconds": 0.0,
+   "seconds": 0.1,
    "kept": 1
   },
   "bme-seminars": {
@@ -118,7 +118,7 @@
   "ece-seminars": {
    "ok": true,
    "fetched": 0,
-   "seconds": 0.0,
+   "seconds": 0.1,
    "kept": 0
   },
   "cee-beyer-lecture": {
@@ -136,7 +136,7 @@
   "hdcs-foresight": {
    "ok": true,
    "fetched": 4,
-   "seconds": 0.3,
+   "seconds": 0.2,
    "kept": 0
   },
   "bauer-marketing-seminars": {
@@ -174,7 +174,7 @@
  "alerts": [
   {
    "what": "llm",
-   "runs": 4,
+   "runs": 5,
    "detail": "LLM server unreachable or failing (qwen3.6-35b-a3b)"
   }
  ],
