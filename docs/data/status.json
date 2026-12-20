@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-20T06:07:02.249564-06:00",
+ "generated": "2026-12-20T12:07:01.848695-06:00",
  "sources": {
   "uh-calendar": {
    "ok": true,
    "fetched": 439,
-   "seconds": 1.4,
+   "seconds": 1.1,
    "kept": 23
   },
   "cullen-engineering": {
@@ -28,19 +28,19 @@
   "cs-seminars": {
    "ok": true,
    "fetched": 14,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "kept": 14
   },
   "math-colloquium": {
    "ok": true,
    "fetched": 4,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "kept": 0
   },
   "math-data-enabled-science": {
    "ok": true,
    "fetched": 13,
-   "seconds": 0.3,
+   "seconds": 0.2,
    "kept": 8
   },
   "math-statistics-seminar": {
@@ -52,7 +52,7 @@
   "physics-colloquium": {
    "ok": true,
    "fetched": 18,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "kept": 1
   },
   "cnrcs-seminars": {
@@ -106,13 +106,13 @@
   "ise-seminars": {
    "ok": true,
    "fetched": 0,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "kept": 0
   },
   "materials-seminars": {
    "ok": true,
    "fetched": 0,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "kept": 0
   },
   "ece-seminars": {
@@ -142,13 +142,13 @@
   "bauer-marketing-seminars": {
    "ok": true,
    "fetched": 14,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "kept": 2
   },
   "eti-seminars": {
    "ok": true,
    "fetched": 0,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "kept": 0
   },
   "honors-lyceum": {
@@ -174,7 +174,7 @@
  "alerts": [
   {
    "what": "llm",
-   "runs": 7,
+   "runs": 8,
    "detail": "LLM server unreachable or failing (qwen3.6-35b-a3b)"
   }
  ],
