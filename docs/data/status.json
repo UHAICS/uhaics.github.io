@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T00:07:02.461324-06:00",
+ "generated": "2026-12-22T06:07:02.655536-06:00",
  "sources": {
   "uh-calendar": {
    "ok": true,
@@ -22,13 +22,13 @@
   "bauer-disc-seminars": {
    "ok": true,
    "fetched": 17,
-   "seconds": 0.2,
+   "seconds": 0.1,
    "kept": 12
   },
   "cs-seminars": {
    "ok": true,
    "fetched": 14,
-   "seconds": 0.0,
+   "seconds": 0.1,
    "kept": 14
   },
   "math-colloquium": {
@@ -40,7 +40,7 @@
   "math-data-enabled-science": {
    "ok": true,
    "fetched": 14,
-   "seconds": 0.3,
+   "seconds": 0.2,
    "kept": 6
   },
   "math-statistics-seminar": {
@@ -64,7 +64,7 @@
   "chemistry-seminars": {
    "ok": true,
    "fetched": 26,
-   "seconds": 0.5,
+   "seconds": 0.4,
    "kept": 0
   },
   "economics-seminars": {
@@ -76,7 +76,7 @@
   "bauer-finance-seminars": {
    "ok": true,
    "fetched": 0,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "kept": 0
   },
   "biology-seminars": {
@@ -118,7 +118,7 @@
   "ece-seminars": {
    "ok": true,
    "fetched": 0,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "kept": 0
   },
   "cee-beyer-lecture": {
@@ -166,7 +166,7 @@
  },
  "carried_over": 6,
  "llm": {
-  "calls": 5,
+  "calls": 2,
   "errors": 2,
   "model": "qwen3.6-35b-a3b",
   "gave_up": false
