@@ -1,6 +1,6 @@
 {
  "title": "UH Computing & AI Events",
- "generated": "2026-12-21T18:07:02.329166-06:00",
+ "generated": "2026-12-22T00:07:02.461324-06:00",
  "timezone": "America/Chicago",
  "repo_url": "https://github.com/uhaics/uhaics.github.io",
  "site_url": "https://uhaics.github.io/",
@@ -1578,7 +1578,7 @@
    "tags": [],
    "speaker": "",
    "affiliation": "",
-   "summary": "",
+   "summary": "Microsoft experts demonstrate how AI agents in Dynamics 365 can improve customer service efficiency and experiences.",
    "kind": "workshop",
    "topics": [
     "AI & ML"
@@ -1682,7 +1682,7 @@
    "tags": [],
    "speaker": "",
    "affiliation": "",
-   "summary": "",
+   "summary": "Microsoft 365 Copilot and AI agents streamline financial processes through practical demonstrations and real-world examples.",
    "kind": "workshop",
    "topics": [
     "AI & ML"
@@ -1772,32 +1772,6 @@
     "uh-calendar"
    ],
    "first_seen": "2026-12-18T12:07:02.449853-06:00"
-  },
-  {
-   "uid": "math-data-enabled-science:024b0c165758e0d3",
-   "title": "Data-Enabled Science Seminar: Ian Cone",
-   "start": "2027-02-05T12:00:00-06:00",
-   "url": "https://uh-data-enabled-science.github.io/seminar/",
-   "source": "math-data-enabled-science",
-   "unit": "NSM - Math",
-   "end": "2027-02-05T13:00:00-06:00",
-   "all_day": false,
-   "location": "",
-   "description": "Data-Enabled Science Seminar. Speaker: Ian Cone, UT Southwestern's O'Donnell Brain Institute",
-   "tags": [],
-   "speaker": "Ian Cone",
-   "affiliation": "UT Southwestern's O'Donnell Brain Institute",
-   "summary": "",
-   "kind": "seminar",
-   "topics": [
-    "Data Science"
-   ],
-   "relevance": 0.7,
-   "reason": "LLM: Seminar explicitly focuses on data-enabled science.",
-   "sources": [
-    "math-data-enabled-science"
-   ],
-   "first_seen": "2026-12-15T19:16:17.557382-06:00"
   },
   {
    "uid": "uhcal:2a16ff41-e667-446d-b17a-771dccc512a8:20270211T1200",
@@ -2066,32 +2040,6 @@
     "uh-calendar"
    ],
    "first_seen": "2026-12-18T12:07:02.449853-06:00"
-  },
-  {
-   "uid": "math-data-enabled-science:3a60a42413124231",
-   "title": "Data-Enabled Science Seminar: Jonathan Rubin",
-   "start": "2027-03-26T12:00:00-05:00",
-   "url": "https://uh-data-enabled-science.github.io/seminar/",
-   "source": "math-data-enabled-science",
-   "unit": "NSM - Math",
-   "end": "2027-03-26T13:00:00-05:00",
-   "all_day": false,
-   "location": "",
-   "description": "Data-Enabled Science Seminar. Speaker: Jonathan Rubin, Department of Mathematics, University of Pittsburgh",
-   "tags": [],
-   "speaker": "Jonathan Rubin",
-   "affiliation": "University of Pittsburgh",
-   "summary": "",
-   "kind": "seminar",
-   "topics": [
-    "Data Science"
-   ],
-   "relevance": 0.7,
-   "reason": "LLM: Seminar explicitly focuses on data-enabled science.",
-   "sources": [
-    "math-data-enabled-science"
-   ],
-   "first_seen": "2026-12-21T18:07:02.329166-06:00"
   },
   {
    "uid": "bauer-disc:f764f9a1f7ff2423",
