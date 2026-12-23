@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-22T12:07:02.715070-06:00",
+ "generated": "2026-12-22T18:07:02.416923-06:00",
  "sources": {
   "uh-calendar": {
    "ok": true,
-   "fetched": 429,
-   "seconds": 1.4,
+   "fetched": 432,
+   "seconds": 1.3,
    "kept": 22
   },
   "cullen-engineering": {
    "ok": true,
    "fetched": 30,
-   "seconds": 0.0,
+   "seconds": 0.1,
    "kept": 0
   },
   "ece-speaker-series": {
@@ -22,7 +22,7 @@
   "bauer-disc-seminars": {
    "ok": true,
    "fetched": 17,
-   "seconds": 0.0,
+   "seconds": 0.1,
    "kept": 12
   },
   "cs-seminars": {
@@ -70,7 +70,7 @@
   "economics-seminars": {
    "ok": true,
    "fetched": 20,
-   "seconds": 0.3,
+   "seconds": 0.8,
    "kept": 0
   },
   "bauer-finance-seminars": {
@@ -100,13 +100,13 @@
   "me-seminars": {
    "ok": true,
    "fetched": 30,
-   "seconds": 0.1,
+   "seconds": 0.2,
    "kept": 1
   },
   "ise-seminars": {
    "ok": true,
    "fetched": 0,
-   "seconds": 0.1,
+   "seconds": 2.8,
    "kept": 0
   },
   "materials-seminars": {
@@ -118,7 +118,7 @@
   "ece-seminars": {
    "ok": true,
    "fetched": 0,
-   "seconds": 0.0,
+   "seconds": 0.1,
    "kept": 0
   },
   "cee-beyer-lecture": {
@@ -130,19 +130,19 @@
   "ist-seminars": {
    "ok": true,
    "fetched": 0,
-   "seconds": 0.2,
+   "seconds": 1.3,
    "kept": 0
   },
   "hdcs-foresight": {
    "ok": true,
    "fetched": 4,
-   "seconds": 0.2,
+   "seconds": 2.2,
    "kept": 0
   },
   "bauer-marketing-seminars": {
    "ok": true,
    "fetched": 14,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "kept": 2
   },
   "eti-seminars": {
@@ -167,17 +167,11 @@
  "carried_over": 6,
  "llm": {
   "calls": 3,
-  "errors": 3,
+  "errors": 2,
   "model": "qwen3.6-35b-a3b",
-  "gave_up": true
+  "gave_up": false
  },
- "alerts": [
-  {
-   "what": "llm",
-   "runs": 2,
-   "detail": "LLM server unreachable or failing (qwen3.6-35b-a3b)"
-  }
- ],
+ "alerts": [],
  "total": 81,
  "upcoming": 22
 }
