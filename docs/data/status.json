@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T00:07:02.490739-06:00",
+ "generated": "2026-12-24T06:07:02.226353-06:00",
  "sources": {
   "uh-calendar": {
    "ok": true,
@@ -22,7 +22,7 @@
   "bauer-disc-seminars": {
    "ok": true,
    "fetched": 17,
-   "seconds": 0.3,
+   "seconds": 0.0,
    "kept": 12
   },
   "cs-seminars": {
@@ -40,7 +40,7 @@
   "math-data-enabled-science": {
    "ok": true,
    "fetched": 14,
-   "seconds": 0.2,
+   "seconds": 0.3,
    "kept": 6
   },
   "math-statistics-seminar": {
@@ -58,13 +58,13 @@
   "cnrcs-seminars": {
    "ok": true,
    "fetched": 12,
-   "seconds": 0.0,
+   "seconds": 0.1,
    "kept": 8
   },
   "chemistry-seminars": {
    "ok": true,
    "fetched": 26,
-   "seconds": 0.3,
+   "seconds": 0.4,
    "kept": 0
   },
   "economics-seminars": {
@@ -76,19 +76,19 @@
   "bauer-finance-seminars": {
    "ok": true,
    "fetched": 0,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "kept": 0
   },
   "biology-seminars": {
    "ok": true,
    "fetched": 14,
-   "seconds": 0.0,
+   "seconds": 0.1,
    "kept": 0
   },
   "eas-seminars": {
    "ok": true,
    "fetched": 11,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "kept": 1
   },
   "bme-seminars": {
@@ -118,7 +118,7 @@
   "ece-seminars": {
    "ok": true,
    "fetched": 0,
-   "seconds": 0.2,
+   "seconds": 0.1,
    "kept": 0
   },
   "cee-beyer-lecture": {
@@ -142,7 +142,7 @@
   "bauer-marketing-seminars": {
    "ok": true,
    "fetched": 14,
-   "seconds": 0.2,
+   "seconds": 0.0,
    "kept": 2
   },
   "eti-seminars": {
@@ -174,7 +174,7 @@
  "alerts": [
   {
    "what": "llm",
-   "runs": 2,
+   "runs": 3,
    "detail": "LLM server unreachable or failing (qwen3.6-35b-a3b)"
   }
  ],
