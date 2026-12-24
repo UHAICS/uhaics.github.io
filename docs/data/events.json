@@ -1,6 +1,6 @@
 {
  "title": "UH Computing & AI Events",
- "generated": "2026-12-23T12:07:02.340846-06:00",
+ "generated": "2026-12-23T18:07:02.475706-06:00",
  "timezone": "America/Chicago",
  "repo_url": "https://github.com/uhaics/uhaics.github.io",
  "site_url": "https://uhaics.github.io/",
@@ -1055,7 +1055,7 @@
    "first_seen": "2026-12-15T10:02:20.729794-06:00"
   },
   {
-   "uid": "cs-seminars:32a279d38e385eaa",
+   "uid": "cs-seminars:76e36d43226e6756",
    "title": "Enforcing 3D Inductive Bias via Network Design and Regularization Losses",
    "start": "2026-11-20T11:00:00-06:00",
    "url": "https://www.uh.edu/nsm/computer-science/events/calendar/index.php#event-details/8cd53b22-1fc1-41bc-8338-f22196710cd8",
@@ -1064,7 +1064,7 @@
    "end": "2026-11-20T12:00:00-06:00",
    "all_day": false,
    "location": "PGH 232",
-   "description": "Computer Science Seminar. Speaker: Qixing Huang, The University of Texas at Austin",
+   "description": "Computer Science Seminar. Speaker: Qixing Huang, Dept. of Computer Science, The University of Texas at Austin",
    "tags": [],
    "speaker": "Qixing Huang",
    "affiliation": "The University of Texas at Austin",
@@ -1617,7 +1617,7 @@
    "first_seen": "2026-12-18T12:07:02.449853-06:00"
   },
   {
-   "uid": "cs-seminars:f651a79ced19af1b",
+   "uid": "cs-seminars:0d48e0f1e8d777b4",
    "title": "Computer Science Distinguished Seminar: Jian Pei",
    "start": "2027-01-22T11:00:00-06:00",
    "url": "https://www.uh.edu/nsm/computer-science/events/seminars/",
@@ -1625,8 +1625,8 @@
    "unit": "NSM - CS",
    "end": "2027-01-22T12:00:00-06:00",
    "all_day": false,
-   "location": "PGH 232",
-   "description": "Computer Science Distinguished Seminar. Speaker: Jian Pei, Department of Electrical & Computer Engineering, Duke University",
+   "location": "PGH 563",
+   "description": "Computer Science Distinguished Seminar. Speaker: Jian Pei, Dept. of Electrical & Computer Engineering, Duke University",
    "tags": [],
    "speaker": "Jian Pei",
    "affiliation": "Duke University",
@@ -1638,7 +1638,31 @@
    "sources": [
     "cs-seminars"
    ],
-   "first_seen": "2026-12-15T10:07:09.806419-06:00"
+   "first_seen": "2026-12-23T18:07:02.475706-06:00"
+  },
+  {
+   "uid": "cs-seminars:688ac15a2655e086",
+   "title": "Computer Science Seminar: Farzaneh Derakhshan",
+   "start": "2027-01-25T11:00:00-06:00",
+   "url": "https://www.uh.edu/nsm/computer-science/events/seminars/",
+   "source": "cs-seminars",
+   "unit": "NSM - CS",
+   "end": "2027-01-25T12:00:00-06:00",
+   "all_day": false,
+   "location": "PGH 563",
+   "description": "Computer Science Seminar. Speaker: Farzaneh Derakhshan, Dept. of Computer Science, Northwestern University",
+   "tags": [],
+   "speaker": "Farzaneh Derakhshan",
+   "affiliation": "Northwestern University",
+   "summary": "",
+   "kind": "seminar",
+   "topics": [],
+   "relevance": 0.8,
+   "reason": "posted by NSM - CS",
+   "sources": [
+    "cs-seminars"
+   ],
+   "first_seen": "2026-12-23T18:07:02.475706-06:00"
   },
   {
    "uid": "uhcal:099b27b7-1ddc-4ba9-be88-1d376ac18043:20270127T1215",
@@ -1693,6 +1717,30 @@
     "uh-calendar"
    ],
    "first_seen": "2026-12-18T12:07:02.449853-06:00"
+  },
+  {
+   "uid": "cs-seminars:d1aa3f2381f23d91",
+   "title": "Computer Science Seminar: Nik Sultana",
+   "start": "2027-01-29T11:00:00-06:00",
+   "url": "https://www.uh.edu/nsm/computer-science/events/seminars/",
+   "source": "cs-seminars",
+   "unit": "NSM - CS",
+   "end": "2027-01-29T12:00:00-06:00",
+   "all_day": false,
+   "location": "PGH 563",
+   "description": "Computer Science Seminar. Speaker: Nik Sultana, School of Computing, Illinois Institute of Technology",
+   "tags": [],
+   "speaker": "Nik Sultana",
+   "affiliation": "Illinois Institute of Technology",
+   "summary": "",
+   "kind": "seminar",
+   "topics": [],
+   "relevance": 0.8,
+   "reason": "posted by NSM - CS",
+   "sources": [
+    "cs-seminars"
+   ],
+   "first_seen": "2026-12-23T18:07:02.475706-06:00"
   },
   {
    "uid": "math-data-enabled-science:131bcde64cc9a807",
