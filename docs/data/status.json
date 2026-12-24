@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-23T12:07:02.340846-06:00",
+ "generated": "2026-12-23T18:07:02.475706-06:00",
  "sources": {
   "uh-calendar": {
    "ok": true,
    "fetched": 425,
-   "seconds": 1.4,
+   "seconds": 1.0,
    "kept": 21
   },
   "cullen-engineering": {
    "ok": true,
    "fetched": 30,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "kept": 0
   },
   "ece-speaker-series": {
@@ -27,9 +27,9 @@
   },
   "cs-seminars": {
    "ok": true,
-   "fetched": 14,
-   "seconds": 0.1,
-   "kept": 14
+   "fetched": 16,
+   "seconds": 0.0,
+   "kept": 16
   },
   "math-colloquium": {
    "ok": true,
@@ -51,7 +51,7 @@
   },
   "physics-colloquium": {
    "ok": true,
-   "fetched": 18,
+   "fetched": 17,
    "seconds": 0.0,
    "kept": 1
   },
@@ -88,7 +88,7 @@
   "eas-seminars": {
    "ok": true,
    "fetched": 11,
-   "seconds": 0.0,
+   "seconds": 0.1,
    "kept": 1
   },
   "bme-seminars": {
@@ -124,13 +124,13 @@
   "cee-beyer-lecture": {
    "ok": true,
    "fetched": 0,
-   "seconds": 0.1,
+   "seconds": 0.2,
    "kept": 0
   },
   "ist-seminars": {
    "ok": true,
    "fetched": 0,
-   "seconds": 0.3,
+   "seconds": 0.2,
    "kept": 0
   },
   "hdcs-foresight": {
@@ -142,7 +142,7 @@
   "bauer-marketing-seminars": {
    "ok": true,
    "fetched": 14,
-   "seconds": 0.0,
+   "seconds": 0.1,
    "kept": 2
   },
   "eti-seminars": {
@@ -164,14 +164,14 @@
    "kept": 0
   }
  },
- "carried_over": 7,
+ "carried_over": 15,
  "llm": {
-  "calls": 4,
+  "calls": 2,
   "errors": 2,
   "model": "qwen3.6-35b-a3b",
   "gave_up": false
  },
  "alerts": [],
- "total": 81,
- "upcoming": 22
+ "total": 83,
+ "upcoming": 24
 }
