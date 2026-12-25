@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-24T18:07:02.831357-06:00",
+ "generated": "2026-12-25T00:07:01.883355-06:00",
  "sources": {
   "uh-calendar": {
    "ok": true,
-   "fetched": 416,
-   "seconds": 1.8,
-   "kept": 18
+   "fetched": 406,
+   "seconds": 1.7,
+   "kept": 16
   },
   "cullen-engineering": {
    "ok": true,
@@ -16,19 +16,19 @@
   "ece-speaker-series": {
    "ok": true,
    "fetched": 11,
-   "seconds": 0.1,
+   "seconds": 0.2,
    "kept": 7
   },
   "bauer-disc-seminars": {
    "ok": true,
    "fetched": 17,
-   "seconds": 0.1,
+   "seconds": 0.3,
    "kept": 12
   },
   "cs-seminars": {
    "ok": true,
    "fetched": 16,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "kept": 16
   },
   "math-colloquium": {
@@ -40,7 +40,7 @@
   "math-data-enabled-science": {
    "ok": true,
    "fetched": 14,
-   "seconds": 0.3,
+   "seconds": 0.2,
    "kept": 6
   },
   "math-statistics-seminar": {
@@ -64,13 +64,13 @@
   "chemistry-seminars": {
    "ok": true,
    "fetched": 26,
-   "seconds": 0.4,
+   "seconds": 0.3,
    "kept": 0
   },
   "economics-seminars": {
    "ok": true,
    "fetched": 20,
-   "seconds": 0.3,
+   "seconds": 0.5,
    "kept": 0
   },
   "bauer-finance-seminars": {
@@ -82,7 +82,7 @@
   "biology-seminars": {
    "ok": true,
    "fetched": 14,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "kept": 0
   },
   "eas-seminars": {
@@ -130,7 +130,7 @@
   "ist-seminars": {
    "ok": true,
    "fetched": 0,
-   "seconds": 0.3,
+   "seconds": 0.2,
    "kept": 0
   },
   "hdcs-foresight": {
@@ -142,13 +142,13 @@
   "bauer-marketing-seminars": {
    "ok": true,
    "fetched": 14,
-   "seconds": 0.1,
+   "seconds": 0.2,
    "kept": 2
   },
   "eti-seminars": {
    "ok": true,
    "fetched": 0,
-   "seconds": 0.0,
+   "seconds": 0.1,
    "kept": 0
   },
   "honors-lyceum": {
@@ -164,7 +164,7 @@
    "kept": 0
   }
  },
- "carried_over": 17,
+ "carried_over": 19,
  "llm": {
   "calls": 2,
   "errors": 2,
@@ -174,7 +174,7 @@
  "alerts": [
   {
    "what": "llm",
-   "runs": 5,
+   "runs": 6,
    "detail": "LLM server unreachable or failing (qwen3.6-35b-a3b)"
   }
  ],
