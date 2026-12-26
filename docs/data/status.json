@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-25T18:07:02.032375-06:00",
+ "generated": "2026-12-26T00:07:01.796295-06:00",
  "sources": {
   "uh-calendar": {
    "ok": true,
-   "fetched": 406,
-   "seconds": 1.7,
+   "fetched": 402,
+   "seconds": 1.6,
    "kept": 16
   },
   "cullen-engineering": {
    "ok": true,
    "fetched": 30,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "kept": 0
   },
   "ece-speaker-series": {
@@ -22,7 +22,7 @@
   "bauer-disc-seminars": {
    "ok": true,
    "fetched": 17,
-   "seconds": 0.1,
+   "seconds": 0.2,
    "kept": 12
   },
   "cs-seminars": {
@@ -52,13 +52,13 @@
   "physics-colloquium": {
    "ok": true,
    "fetched": 17,
-   "seconds": 0.0,
+   "seconds": 0.1,
    "kept": 1
   },
   "cnrcs-seminars": {
    "ok": true,
    "fetched": 12,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "kept": 8
   },
   "chemistry-seminars": {
@@ -76,13 +76,13 @@
   "bauer-finance-seminars": {
    "ok": true,
    "fetched": 0,
-   "seconds": 0.0,
+   "seconds": 0.1,
    "kept": 0
   },
   "biology-seminars": {
    "ok": true,
    "fetched": 14,
-   "seconds": 0.0,
+   "seconds": 0.1,
    "kept": 0
   },
   "eas-seminars": {
@@ -100,7 +100,7 @@
   "me-seminars": {
    "ok": true,
    "fetched": 29,
-   "seconds": 0.2,
+   "seconds": 0.1,
    "kept": 1
   },
   "ise-seminars": {
@@ -118,7 +118,7 @@
   "ece-seminars": {
    "ok": true,
    "fetched": 0,
-   "seconds": 0.0,
+   "seconds": 0.1,
    "kept": 0
   },
   "cee-beyer-lecture": {
@@ -136,13 +136,13 @@
   "hdcs-foresight": {
    "ok": true,
    "fetched": 4,
-   "seconds": 0.2,
+   "seconds": 0.3,
    "kept": 0
   },
   "bauer-marketing-seminars": {
    "ok": true,
    "fetched": 14,
-   "seconds": 0.0,
+   "seconds": 0.2,
    "kept": 2
   },
   "eti-seminars": {
@@ -154,7 +154,7 @@
   "honors-lyceum": {
    "ok": true,
    "fetched": 7,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "kept": 0
   },
   "manual": {
@@ -174,7 +174,7 @@
  "alerts": [
   {
    "what": "llm",
-   "runs": 9,
+   "runs": 10,
    "detail": "LLM server unreachable or failing (qwen3.6-35b-a3b)"
   }
  ],
