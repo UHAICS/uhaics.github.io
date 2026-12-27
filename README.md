@@ -96,7 +96,7 @@ Judgements are cached in `state/llm_cache.json`, so each event is only sent once
 ```toml
 [classifier.llm]
 enabled = true
-base_url = "http://llm-server:8000/v1"   # any OpenAI-compatible server (vLLM, Ollama, llama.cpp)
+base_url = "http://localhost:8000/v1"   # any OpenAI-compatible server (vLLM, Ollama, llama.cpp)
 model = "qwen3.6-35b-a3b"
 api_key_env = "OPENAI_API_KEY"                  # env var holding the bearer token
 mode = "borderline"                             # or "all" to also re-tag topics of kept events
@@ -199,10 +199,11 @@ and a failed source's upcoming events are carried over from the previous run, so
   36 hours old. `publish.sh` commits a daily heartbeat, so a quiet week doesn't look like a dead updater.
   The workflow closes the issue on recovery. The LLM gives up for the rest of a run after 3 failures in
   a row (5 min timeout each).
-- **LLM:** vLLM on `llm-server:8000` (Qwen3.6-35B-A3B), reached from babylon. The key is
+- **LLM:** a vLLM server (Qwen3.6-35B-A3B), reached from babylon. The key is
   `OPENAI_API_KEY`, exported in babylon's `~/.bashrc`, past its non-interactive guard, so cron doesn't
   see it. `state/env` (not committed, sourced by `publish.sh`) loads that line from `~/.bashrc`.
-  `LLM_BASE_URL` / `LLM_MODEL` in `state/env` override the config.
+  `LLM_BASE_URL` in `state/env` sets the server address (required: it is not in the config);
+  `LLM_MODEL` there overrides the config.
 - Because babylon commits data to `main`, run `git pull` before editing elsewhere.
 
 ## Maintenance
