@@ -1,6 +1,6 @@
 {
  "title": "UH Computing & AI Events",
- "generated": "2026-12-26T12:07:02.396628-06:00",
+ "generated": "2026-12-26T18:07:02.649624-06:00",
  "timezone": "America/Chicago",
  "repo_url": "https://github.com/uhaics/uhaics.github.io",
  "site_url": "https://uhaics.github.io/",
@@ -1617,26 +1617,31 @@
    "first_seen": "2026-12-18T12:07:02.449853-06:00"
   },
   {
-   "uid": "cs-seminars:0d48e0f1e8d777b4",
-   "title": "Computer Science Distinguished Seminar: Jian Pei",
+   "uid": "uhcal:2fd2a556-ebc1-44b5-9c73-dbf02e5b12b8:20270122T1100",
+   "title": "[Distinguished Seminar] Beyond the Observed: AI for Understanding",
    "start": "2027-01-22T11:00:00-06:00",
-   "url": "https://www.uh.edu/nsm/computer-science/events/seminars/",
-   "source": "cs-seminars",
+   "url": "https://www.uh.edu/nsm/computer-science/events/calendar/index.php#event-details/2fd2a556-ebc1-44b5-9c73-dbf02e5b12b8",
+   "source": "uh-calendar",
    "unit": "NSM - CS",
    "end": "2027-01-22T12:00:00-06:00",
    "all_day": false,
-   "location": "PGH 563",
-   "description": "Computer Science Distinguished Seminar. Speaker: Jian Pei, Dept. of Electrical & Computer Engineering, Duke University",
-   "tags": [],
+   "location": "PGH - Philip Guthrie Hoffman Hall 563",
+   "description": "Details Friday, January 22, 2027 11:00 AM - 12:00 PM PGH 563 Speaker Jian Pei, Duke University Abstract: AI has become remarkably powerful at learning from what we observe. Yet, understanding often begins with a simple question: *What if things were different?* What if we looked at the same data from a different perspective? What if some of the contributing factors were absent? What if we changed certain conditions to achieve a different outcome? These questions reveal a common principle: to understand what we observe, we need to reason about alternatives. In this talk, I explore this principle through three interconnected research directions: discovering and explaining Simpson’s paradox by examining patterns across different populations, quantifying contributions through Shapley value computation across alternative coalitions, and exploring meaningful changes through data-centric counterfactual analysis. At the heart of these problems lies a fundamental computational challenge: how to efficiently explore vast spaces of alternatives and derive meaningful and trustworthy insights. Drawing on our recent research, I discuss the computational principles and techniques for addressing this challenge, as well as emerging opportunities in multi-agent AI systems and scientific discovery. Ultimately, I advocate a broader vision of AI that harnesses the power of alternatives to move beyond prediction and generation toward understanding, discovery, and informed action. About the Speaker: Jian Pei is the Arthur S. Pearse Distinguished Professor at Duke University, with joint appointments in Computer Science, Electrical and Computer Engineering, and Biostatistics and Bioinformatics. His research spans data science, data mining, data management, and artificial intelligence, with a particular interest in developing computational principles and practical methods to transform data into understanding, discovery, and informed decisions. His pioneering work on pattern mining, including ",
+   "tags": [
+    "Lectures and Conferences"
+   ],
    "speaker": "Jian Pei",
    "affiliation": "Duke University",
    "summary": "",
    "kind": "seminar",
-   "topics": [],
-   "relevance": 0.8,
-   "reason": "posted by NSM - CS",
+   "topics": [
+    "AI & ML"
+   ],
+   "relevance": 0.95,
+   "reason": "AI term in title",
    "sources": [
-    "cs-seminars"
+    "cs-seminars",
+    "uh-calendar"
    ],
    "first_seen": "2026-12-23T18:07:02.475706-06:00"
   },
