@@ -198,7 +198,7 @@ and a failed source's upcoming events are carried over from the previous run, so
   then opens a GitHub issue labelled `site-health`, and it does the same if `status.json` is more than
   36 hours old. `publish.sh` commits a daily heartbeat, so a quiet week doesn't look like a dead updater.
   The workflow closes the issue on recovery. The LLM gives up for the rest of a run after 3 failures in
-  a row (30 s timeout each).
+  a row (5 min timeout each).
 - **LLM:** vLLM on `llm-server:8000` (Qwen3.6-35B-A3B), reached from babylon. The key is
   `OPENAI_API_KEY`, exported in babylon's `~/.bashrc`, past its non-interactive guard, so cron doesn't
   see it. `state/env` (not committed, sourced by `publish.sh`) loads that line from `~/.bashrc`.
