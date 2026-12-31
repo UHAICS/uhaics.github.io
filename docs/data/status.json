@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-30T18:07:02.089379-06:00",
+ "generated": "2026-12-31T00:07:02.673933-06:00",
  "sources": {
   "uh-calendar": {
    "ok": true,
-   "fetched": 393,
+   "fetched": 385,
    "seconds": 1.5,
-   "kept": 16
+   "kept": 15
   },
   "cullen-engineering": {
    "ok": true,
@@ -40,7 +40,7 @@
   "math-data-enabled-science": {
    "ok": true,
    "fetched": 14,
-   "seconds": 0.4,
+   "seconds": 0.2,
    "kept": 6
   },
   "math-statistics-seminar": {
@@ -100,7 +100,7 @@
   "me-seminars": {
    "ok": true,
    "fetched": 29,
-   "seconds": 0.2,
+   "seconds": 0.1,
    "kept": 1
   },
   "ise-seminars": {
@@ -118,7 +118,7 @@
   "ece-seminars": {
    "ok": true,
    "fetched": 0,
-   "seconds": 0.0,
+   "seconds": 0.1,
    "kept": 0
   },
   "cee-beyer-lecture": {
@@ -142,7 +142,7 @@
   "bauer-marketing-seminars": {
    "ok": true,
    "fetched": 14,
-   "seconds": 0.0,
+   "seconds": 0.1,
    "kept": 2
   },
   "eti-seminars": {
@@ -164,7 +164,7 @@
    "kept": 0
   }
  },
- "carried_over": 23,
+ "carried_over": 24,
  "llm": {
   "calls": 0,
   "errors": 0,
