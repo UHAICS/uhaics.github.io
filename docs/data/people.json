@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19",
+ "generated": "2027-01-01",
  "people": [
   {
    "id": "amin-alipour",
@@ -1135,7 +1135,7 @@
       "Jamal S. Rana",
       "Rozemarijn Vliegenthart",
       "David Joel Maron",
-      "Jagat Narula",
+      "Jagat P. Narula",
       "Kim Allan Williams Sr.",
       "Prediman K. Shah",
       "Matthew Jay Budoff",
@@ -1177,7 +1177,7 @@
       "George S. Abela",
       "Rozemarijn Vliegenthart",
       "David Joel Maron",
-      "Jagat Narula",
+      "Jagat P. Narula",
       "Kim Allan Williams Sr.",
       "Prediman K. Shah",
       "Matthew Jay Budoff",
@@ -1222,7 +1222,7 @@
       "George S. Abela",
       "Rozemarijn Vliegenthart",
       "David Joel Maron",
-      "Jagat Narula",
+      "Jagat P. Narula",
       "Kim Allan Williams Sr.",
       "Prediman K. Shah",
       "Matthew Jay Budoff",
@@ -1263,7 +1263,7 @@
       "George S. Abela",
       "Rozemarijn Vliegenthart",
       "David Joel Maron",
-      "Jagat Narula",
+      "Jagat P. Narula",
       "Kim Allan Williams Sr.",
       "Prediman K. Shah",
       "Matthew Jay Budoff",
@@ -2627,7 +2627,7 @@
    "sort_name": "Tsekos, Nikolaos",
    "url": "https://www.uh.edu/nsm/computer-science/people/faculty/profiles/nikolaostsekos.php",
    "scholar": "https://scholar.google.com/citations?user=hNpIWJAAAAAJ",
-   "summary": "Tsekos works on MRI-guided minimally invasive interventions, combining MR-compatible robotic manipulators, real-time MRI processing, and human-machine interfaces such as force-feedback and holographic augmented reality for procedure planning and guidance. Recent work applies deep learning (UNets, GANs, diffusion models) to enhance low-field and low-quality MRI, and builds cloud-based, multi-user extended reality platforms for interacting with 3D imaging data and digital twins. Earlier work developed cardiac and brain MRI acquisition methods such as perfusion imaging, myocardial tagging, and coronary angiography. Applications include cardiac, prostate, and neurosurgical procedures, as well as astronaut training and VR locomotion.",
+   "summary": "Tsekos leads the Medical Robotics and Imaging Laboratory and works on MRI-guided interventions, combining MRI-compatible robotic manipulators, real-time image processing, and human-machine interfaces for minimally invasive procedures. Recent work centers on deep learning for enhancing low-field and low-quality MRI (UNets, GANs, diffusion models) and on holographic augmented/extended reality interfaces for visualizing medical imaging data and planning procedures such as prostate biopsy and neurosurgery. Tsekos also works on cloud-based multi-user XR frameworks, AR digital twins for astronaut training, and redirected walking in virtual reality. Earlier work covered cardiac and cerebral MRI pulse sequence development, perfusion imaging, and robotics for beating-heart cardiac interventions.",
    "groups": [
     "AI & ML",
     "Vision & Robotics",
@@ -2635,30 +2635,30 @@
    ],
    "topics": [
     "Deep learning enhancement of low-field and low-quality MRI",
-    "Holographic augmented reality interfaces for image-guided interventions",
-    "Cloud-based multi-user extended reality and digital twins",
-    "MRI-compatible robotic manipulators for minimally invasive interventions",
-    "Real-time MRI-guided robot control and force-feedback guidance",
-    "MRI-actuated untethered millirobots",
-    "Redirected walking in virtual reality",
-    "MRI acquisition methods for cardiac and brain imaging"
+    "Holographic augmented reality interfaces for medical imaging and intervention planning",
+    "MRI-compatible robotic manipulators for image-guided interventions",
+    "Cloud-based multi-user extended reality and AR digital twins",
+    "Redirected walking and human perception in virtual reality",
+    "Real-time MRI guidance and force-feedback for robot-assisted cardiac interventions",
+    "MRI-actuated tetherless millirobots",
+    "MR pulse sequence development for cardiac and perfusion imaging"
    ],
    "keywords": [
-    "medical robotics",
     "MRI-guided interventions",
-    "MR-compatible robot",
+    "medical robotics",
+    "MRI-compatible robots",
+    "low-field MRI",
+    "image super-resolution",
+    "diffusion models",
     "augmented reality",
     "HoloLens",
     "extended reality",
     "digital twins",
-    "low-field MRI",
-    "MRI super-resolution",
-    "diffusion models",
-    "image-guided therapy",
-    "minimally invasive surgery",
+    "image-guided surgery",
+    "surgical planning",
     "haptic feedback",
-    "cyber-physical systems",
-    "redirected walking"
+    "redirected walking",
+    "cyber-physical systems"
    ],
    "papers": [
     {
