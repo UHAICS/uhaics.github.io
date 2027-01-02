@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T06:07:01.956896-06:00",
+ "generated": "2027-01-01T18:07:02.413055-06:00",
  "sources": {
   "uh-calendar": {
    "ok": true,
@@ -40,7 +40,7 @@
   "math-data-enabled-science": {
    "ok": true,
    "fetched": 14,
-   "seconds": 0.3,
+   "seconds": 0.2,
    "kept": 6
   },
   "math-statistics-seminar": {
@@ -52,7 +52,7 @@
   "physics-colloquium": {
    "ok": true,
    "fetched": 16,
-   "seconds": 0.1,
+   "seconds": 0.0,
    "kept": 0
   },
   "cnrcs-seminars": {
@@ -64,7 +64,7 @@
   "chemistry-seminars": {
    "ok": true,
    "fetched": 25,
-   "seconds": 0.4,
+   "seconds": 0.3,
    "kept": 0
   },
   "economics-seminars": {
@@ -99,8 +99,8 @@
   },
   "me-seminars": {
    "ok": true,
-   "fetched": 29,
-   "seconds": 0.2,
+   "fetched": 28,
+   "seconds": 0.1,
    "kept": 1
   },
   "ise-seminars": {
@@ -142,7 +142,7 @@
   "bauer-marketing-seminars": {
    "ok": true,
    "fetched": 14,
-   "seconds": 0.0,
+   "seconds": 0.1,
    "kept": 2
   },
   "eti-seminars": {
